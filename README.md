@@ -71,5 +71,5 @@ python3 corte_33d_cierre_z8.py
 ## Cita
 
 Si usas este corte, cita la release `v1.0.0` del repositorio
-`https://github.com/alexisromtz-lab/costura-dag` y el DOI de Zenodo (pendiente
-de depósito; ver `zenodo.md`).
+`https://github.com/alexisromtz-lab/costura-dag` y el DOI de Zenodo
+`10.5281/zenodo.25538056`.

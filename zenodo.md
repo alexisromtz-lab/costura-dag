@@ -12,7 +12,8 @@
 - **Idioma:** Español (`spa`)
 - **Fecha:** 2026-12-22
 - **Licencia del registro:** CC BY 4.0 (nota, testigos, tablas y manifiesto); el código/scripts/verificadores se distribuyen bajo **GPLv3 (GPL-3.0-or-later)**. Ver `LICENSES.md`.
-- **DOI:** `[DOI]`
+- **DOI:** `10.5281/zenodo.25538056`
+- **Registro Zenodo:** https://zenodo.org/records/25538056
 - **Repositorio:** https://github.com/alexisromtz-lab/costura-dag (tag `v1.0.0`)
 
 ## Abstract
