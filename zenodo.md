@@ -13,7 +13,8 @@
 - **Fecha:** 2026-12-22
 - **Licencia del registro:** CC BY 4.0 (nota, testigos, tablas y manifiesto); el código/scripts/verificadores se distribuyen bajo **GPLv3 (GPL-3.0-or-later)**. Ver `LICENSES.md`.
 - **DOI v1.0.0:** `10.5281/zenodo.25538056` (https://zenodo.org/records/25538056)
-- **DOI v1.1.0:** `[DOI v1.1.0]`
+- **DOI v1.1.0:** `10.5281/zenodo.25544114`
+- **Registro Zenodo v1.1.0:** https://zenodo.org/records/25544114
 - **Repositorio:** https://github.com/alexisromtz-lab/costura-dag (tag `v1.1.0`)
 
 ## Abstract

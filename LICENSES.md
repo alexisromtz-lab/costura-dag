@@ -30,5 +30,4 @@ Aplica a:
 
 La atribución requerida por CC BY 4.0 es: **José Alexis Román Martínez
 (ORCID 0009-0001-9116-075X), Platino Labs**, obra `costura-dag` v1.1.0,
-con enlace al repositorio y al DOI de Zenodo `10.5281/zenodo.25538056`
-(v1.0.0; nueva versión v1.1.0 en depósito).
+con enlace al repositorio y al DOI de Zenodo `10.5281/zenodo.25544114` (v1.1.0; v1.0.0: `10.5281/zenodo.25538056`).

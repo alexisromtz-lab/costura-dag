@@ -96,4 +96,4 @@ python3 corte_33e_z9_s20_cpsat_m4.py C 600
 
 Si usas este corte, cita la release `v1.1.0` del repositorio
 `https://github.com/alexisromtz-lab/costura-dag` y el DOI de Zenodo
-`10.5281/zenodo.25538056` (v1.0.0; nueva versión v1.1.0 en depósito).
+`10.5281/zenodo.25544114` (v1.1.0; v1.0.0: `10.5281/zenodo.25538056`).

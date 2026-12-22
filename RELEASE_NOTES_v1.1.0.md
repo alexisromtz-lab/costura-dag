@@ -24,3 +24,8 @@
 - `costura_dag/SHA256SUMS.txt`: 227/227 entradas OK.
 - Licencia dual: código GPL-3.0-or-later (`LICENSE`); nota, testigos, tablas y
   manifiesto CC BY 4.0 (`LICENSE-CC-BY-4.0.txt`).
+
+## DOI
+
+- Zenodo v1.1.0: `10.5281/zenodo.25544114` — https://zenodo.org/records/25544114
+- Zenodo v1.0.0: `10.5281/zenodo.25538056`
