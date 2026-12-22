@@ -1,0 +1,13 @@
+{
+  "total_candidatos": 52,
+  "estados": {
+    "factible": 46,
+    "descartado_tau": 6
+  },
+  "n_tau3_6_probados": 46,
+  "n_box_le_6_factibles": 46,
+  "n_falsadores": 0,
+  "falsadores": [],
+  "indeterminados": 0,
+  "nota": "cubierta la busqueda en 16 aristas: aleatorias + 1-borrado de las 10 clases; 0 falsadores si n_falsadores=0"
+}

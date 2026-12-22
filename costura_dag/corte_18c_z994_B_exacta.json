@@ -1,0 +1,613 @@
+{
+  "objetivo": "decidir z(9,9;4,4) en B=1-Z (minimo de ceros w que corta toda caja 4x4)",
+  "reduccion": {
+    "equivalencia1": "Z sin 4x4 todo-uno <=> B=1-Z sin 4x4 todo-cero",
+    "equivalencia2": "toda 4 filas de B unen >=6 columnas",
+    "equivalencia3": "todo U de 5 columnas contiene <=3 soportes de fila de B",
+    "monotonia": "si existe B con w unos, existe con w+1 (anadir unos preserva); w<=19 imposible si w=19 imposible"
+  },
+  "perfiles": {
+    "19": [
+      [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        5,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        5,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ]
+    ],
+    "18": [
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ]
+    ]
+  },
+  "barrido_exhaustivo": {
+    "19": {
+      "n_perfiles_todos": 297,
+      "n_perfiles_factibles": 9,
+      "soluciones": 0,
+      "perfiles": [
+        {
+          "perfil": [
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "nodes": 639503,
+          "sols": 0,
+          "nodes_five": 639503,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "nodes": 22304384,
+          "sols": 0,
+          "nodes_five": 22304384,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "nodes": 320628487,
+          "sols": 0,
+          "nodes_five": 320628487,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "nodes": 252554938,
+          "sols": 0,
+          "nodes_five": 252554938,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "nodes": 1086446,
+          "sols": 0,
+          "nodes_five": 1086446,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            4,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "nodes": 44597202,
+          "sols": 0,
+          "nodes_five": 44597202,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            4,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "nodes": 32700290,
+          "sols": 0,
+          "nodes_five": 32700290,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            5,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "nodes": 2071989,
+          "sols": 0,
+          "nodes_five": 2071989,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            5,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "nodes": 1484899,
+          "sols": 0,
+          "nodes_five": 1484899,
+          "coinciden_verificadores": true
+        }
+      ]
+    },
+    "18": {
+      "n_perfiles_todos": 251,
+      "n_perfiles_factibles": 6,
+      "soluciones": 0,
+      "perfiles": [
+        {
+          "perfil": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "nodes": 246629,
+          "sols": 0,
+          "nodes_five": 246629,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "nodes": 639503,
+          "sols": 0,
+          "nodes_five": 639503,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "nodes": 26365334,
+          "sols": 0,
+          "nodes_five": 26365334,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "nodes": 19363904,
+          "sols": 0,
+          "nodes_five": 19363904,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "nodes": 1481402,
+          "sols": 0,
+          "nodes_five": 1481402,
+          "coinciden_verificadores": true
+        },
+        {
+          "perfil": [
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "nodes": 1086446,
+          "sols": 0,
+          "nodes_five": 1086446,
+          "coinciden_verificadores": true
+        }
+      ]
+    }
+  },
+  "testigo_w20": {
+    "masks_hex": [
+      "007",
+      "019",
+      "02a",
+      "00c",
+      "041",
+      "060",
+      "082",
+      "090",
+      "100"
+    ],
+    "B20": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "perfil_filas": [
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "perfil_columnas": [
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "min_union_4_filas": 6,
+    "max_soportes_en_5_columnas": 3,
+    "Z_unos": 61,
+    "min_unos_por_caja_4x4": 7,
+    "origen": "busqueda canonica completa en perfil (3,3,3,2,2,2,2,2,1), esta sesion"
+  },
+  "resultado": {
+    "z_9_9_4_4": 61,
+    "tau_box_K9_4": 20,
+    "ceros_minimos_B": 20,
+    "cierre_intervalo_27_1": "61 <= z(9,9;4,4) <= 63  ->  z=61; 18 <= tau_box(K_9^4) <= 20 -> tau_box=20"
+  },
+  "verificacion": {
+    "dos_verificadores_independientes": "mode 1 (union directa de 4 filas) coincide nodo a nodo con mode 0 (contadores de 5-conjuntos) en los 15 perfiles",
+    "agotamiento_completo": true,
+    "perfiles_w19": 9,
+    "perfiles_w18": 6,
+    "soluciones_w19": 0,
+    "soluciones_w18": 0,
+    "compilador": "Apple clang 17 / gcc -O3 -std=c11",
+    "tiempo_total_s": 215.16
+  },
+  "conclusiones": [
+    "No existe B con 19 ceros que corte toda caja 4x4 en Z; por monotonia tampoco con <=19.",
+    "El testigo fresco con 20 ceros da Z con 61 unos y toda caja 4x4 con >=1 uno.",
+    "Por tanto z(9,9;4,4)=61 y tau_box(K_9^4)=20 exactos: cierre completo de 27.1."
+  ]
+}

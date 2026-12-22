@@ -1,0 +1,213 @@
+{
+ "corte": "29c",
+ "fecha": "2026-12-21T13:26:01",
+ "teorema_familia": {
+  "enunciado": "Para todo k>=2, tau_box(K_{2k}^k)=3k+1 y z(2k,2k;k,k)=4k^2-3k-1",
+  "cota_inferior": "filas ordenadas d1<=...<=d_{2k}: union de k filas >= k+1 => d1+...+dk>=k+1 => d_k>=2 => filas k+1..2k suman >=2k => total>=3k+1",
+  "construccion": "k+1 filas = aristas del ciclo C_{k+1} sobre k+1 columnas + k-1 filas singleton sobre las k-1 columnas restantes; total filas 2k, peso 2(k+1)+(k-1)=3k+1",
+  "verificacion_union": "toda k-tupla con r singletons y k-r aristas de C_{k+1} (r<=k-1) cubre >= (k-r+1)+r = k+1 columnas",
+  "verificada_k": [
+   {
+    "k": 2,
+    "n": 4,
+    "w_construccion": 7,
+    "3k+1": 7,
+    "condicion_union_min": 3,
+    "ok": true
+   },
+   {
+    "k": 3,
+    "n": 6,
+    "w_construccion": 10,
+    "3k+1": 10,
+    "condicion_union_min": 4,
+    "ok": true
+   },
+   {
+    "k": 4,
+    "n": 8,
+    "w_construccion": 13,
+    "3k+1": 13,
+    "condicion_union_min": 5,
+    "ok": true
+   },
+   {
+    "k": 5,
+    "n": 10,
+    "w_construccion": 16,
+    "3k+1": 16,
+    "condicion_union_min": 6,
+    "ok": true
+   },
+   {
+    "k": 6,
+    "n": 12,
+    "w_construccion": 19,
+    "3k+1": 19,
+    "condicion_union_min": 7,
+    "ok": true
+   },
+   {
+    "k": 7,
+    "n": 14,
+    "w_construccion": 22,
+    "3k+1": 22,
+    "condicion_union_min": 8,
+    "ok": true
+   },
+   {
+    "k": 8,
+    "n": 16,
+    "w_construccion": 25,
+    "3k+1": 25,
+    "condicion_union_min": 9,
+    "ok": true
+   }
+  ]
+ },
+ "caso_k5": {
+  "n": 10,
+  "k": 5,
+  "w_minimo": 16,
+  "tau_box": 16,
+  "z": 84,
+  "perfil_filas": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "perfil_columnas": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "filas_sets": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    6
+   ],
+   [
+    7
+   ],
+   [
+    8
+   ],
+   [
+    9
+   ]
+  ],
+  "filas_masks": [
+   3,
+   6,
+   12,
+   24,
+   48,
+   33,
+   64,
+   128,
+   256,
+   512
+  ],
+  "union_min_5_filas": 6,
+  "min_unos_Z_caja_5x5": 16,
+  "imposibilidad_w<=15_por_perfiles": 0,
+  "cota_superior_B": "existe B con 16 unos que evita 5x5 todo-cero => z>=84",
+  "cota_inferior_Z": "todo B admite perfil con suma 5 menores>=6; w<=15 imposible por conteo => z<=84"
+ },
+ "coincidencias_previas": [
+  {
+   "k": 2,
+   "n": 4,
+   "tau_15a": 7,
+   "formula": 7,
+   "coincide": true
+  },
+  {
+   "k": 3,
+   "n": 6,
+   "tau_15a": 10,
+   "formula": 10,
+   "coincide": true
+  },
+  {
+   "k": 4,
+   "n": 8,
+   "tau_15a": 13,
+   "formula": 13,
+   "coincide": true
+  }
+ ],
+ "proyeccion": {
+  "valores_familia_k2_a_k6": {
+   "k=2": {
+    "n": 4,
+    "tau_box": 7,
+    "z": 9
+   },
+   "k=3": {
+    "n": 6,
+    "tau_box": 10,
+    "z": 26
+   },
+   "k=4": {
+    "n": 8,
+    "tau_box": 13,
+    "z": 51
+   },
+   "k=5": {
+    "n": 10,
+    "tau_box": 16,
+    "z": 84
+   },
+   "k=6": {
+    "n": 12,
+    "tau_box": 19,
+    "z": 125
+   }
+  },
+  "siguiente_frontera": "n=2k+1 (p.ej. (9,4) ya exacto 61/20; (11,6) abierto) y n no diagonal"
+ },
+ "conclusiones": [
+  "z(10,10;5,5)=84 y tau_box(K_10^5)=16 exactos, sin MILP pesado.",
+  "La ley tau_box(K_{2k}^k)=3k+1 extiende y unifica (4,2)=7, (6,3)=10, (8,4)=13 y (10,5)=16.",
+  "La sugerencia de usar B disperso para solo acotar se queda corta: el conteo de perfiles cierra el valor exacto de inmediato en n=2k."
+ ],
+ "tiempo_s": 0.33
+}

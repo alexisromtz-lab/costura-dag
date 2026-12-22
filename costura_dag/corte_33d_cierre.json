@@ -1,0 +1,131 @@
+{
+ "corte": "33d-cierre",
+ "fecha": "2026-12-22T11:26:45",
+ "Z8": {
+  "testigo_s16": {
+   "q": 8,
+   "s": 16,
+   "S": [
+    24,
+    57,
+    45,
+    6,
+    42,
+    62,
+    5,
+    70,
+    1,
+    59,
+    39,
+    34,
+    36,
+    19,
+    21,
+    68
+   ],
+   "T": [
+    1,
+    7,
+    18,
+    20,
+    21,
+    25,
+    26,
+    31,
+    45,
+    46,
+    49,
+    56,
+    59,
+    62,
+    67,
+    71
+   ],
+   "verified": true
+  },
+  "verificado_s16": true,
+  "s17_imposible": {
+   "ecuaciones": {
+    "sum_n_i": 73,
+    "sum_i_n_i": 153,
+    "sum_C2_n_i": 136
+   },
+   "lp_max_n0": 16.33333333333328,
+   "certificado_elemental": {
+    "desigualdad": "para todo i>=1: (2/3)i - (1/3)C(i,2) <= 1",
+    "max_izquierda": 1.0,
+    "cota_N_meet": 56.66666666666667,
+    "cota_n0": 16.33333333333333,
+    "conclusion": "n0 <= 16.333 < 17, luego K17,17 imposible"
+   }
+  },
+  "max_biclique_Z8": 16
+ },
+ "Z9": {
+  "testigo_s19_verificado": true,
+  "s19": {
+   "q": 9,
+   "s": 19,
+   "S": [
+    82,
+    25,
+    1,
+    79,
+    81,
+    16,
+    51,
+    41,
+    4,
+    26,
+    65,
+    22,
+    50,
+    9,
+    45,
+    64,
+    12,
+    13,
+    38
+   ],
+   "T": [
+    4,
+    5,
+    9,
+    20,
+    24,
+    28,
+    33,
+    36,
+    46,
+    50,
+    53,
+    56,
+    59,
+    63,
+    65,
+    68,
+    83,
+    87,
+    89
+   ],
+   "verified": true,
+   "score": 19
+  },
+  "s20_milp": {
+   "q": 9,
+   "s": 20,
+   "status": 1,
+   "time": 300.0,
+   "nv": 143,
+   "rows": 562,
+   "msg": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)"
+  },
+  "estado_s20": "milp status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)",
+  "max_biclique_Z9_cota": "19 <= s <= 20 (s=21 excluido por BBM; s=20 pendiente/decidido arriba)"
+ },
+ "conclusiones": [
+  "Z_8: K16,16 existe (verificado) y s=17 imposible por doble conteo; max=16.",
+  "Z_8 y Z_6 quedan cerrados; la secuencia exacta suma q=8:16.",
+  "Z_9: K19,19 verificado; s=20 es el unico hueco restante hasta BBM."
+ ]
+}

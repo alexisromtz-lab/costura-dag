@@ -1,0 +1,2861 @@
+{
+  "N": 7,
+  "lema_rigidez": {
+    "enunciado": "E 4-uniforme en [7] con tau(E)=4 => E = K_7^4 (m=35); toda subfamilia propia tiene tau <= 3",
+    "prueba": "para cada 3-conjunto T el unico 4-conjunto disjunto es [7]\\T; tau(E)>=4 obliga a incluir los 35 yforman todo K_7^4",
+    "biyeccion_T_complemento_K74": true,
+    "tau_K74": 4,
+    "n_deleciones_simples": 35,
+    "tas_deleciones_simples": {
+      "3": 35
+    },
+    "todas_las_deleciones_tau_3": true,
+    "todas_las_T_cortan": true,
+    "min_m_con_tau_4": 35,
+    "existe_subfamilia_propia_tau_4": false,
+    "verificacion_deleciones": [
+      {
+        "arista_borrada": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "transversal_T": [
+          4,
+          5,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "transversal_T": [
+          3,
+          5,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "transversal_T": [
+          3,
+          4,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "transversal_T": [
+          3,
+          4,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "transversal_T": [
+          2,
+          5,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "transversal_T": [
+          2,
+          4,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          3,
+          6
+        ],
+        "transversal_T": [
+          2,
+          4,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "transversal_T": [
+          2,
+          3,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "transversal_T": [
+          2,
+          3,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "transversal_T": [
+          2,
+          3,
+          4
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "transversal_T": [
+          1,
+          5,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "transversal_T": [
+          1,
+          4,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          3,
+          6
+        ],
+        "transversal_T": [
+          1,
+          4,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "transversal_T": [
+          1,
+          3,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "transversal_T": [
+          1,
+          3,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          5,
+          6
+        ],
+        "transversal_T": [
+          1,
+          3,
+          4
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "transversal_T": [
+          1,
+          2,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          3,
+          4,
+          6
+        ],
+        "transversal_T": [
+          1,
+          2,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          3,
+          5,
+          6
+        ],
+        "transversal_T": [
+          1,
+          2,
+          4
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "transversal_T": [
+          1,
+          2,
+          3
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "transversal_T": [
+          0,
+          5,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "transversal_T": [
+          0,
+          4,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "transversal_T": [
+          0,
+          4,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "transversal_T": [
+          0,
+          3,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "transversal_T": [
+          0,
+          3,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "transversal_T": [
+          0,
+          3,
+          4
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "transversal_T": [
+          0,
+          2,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "transversal_T": [
+          0,
+          2,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "transversal_T": [
+          0,
+          2,
+          4
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "transversal_T": [
+          0,
+          2,
+          3
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "transversal_T": [
+          0,
+          1,
+          6
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "transversal_T": [
+          0,
+          1,
+          5
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "transversal_T": [
+          0,
+          1,
+          4
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "transversal_T": [
+          0,
+          1,
+          3
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      },
+      {
+        "arista_borrada": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "transversal_T": [
+          0,
+          1,
+          2
+        ],
+        "T_corta_E": true,
+        "tau": 3
+      }
+    ]
+  },
+  "K74_exacto": {
+    "m": 35,
+    "tau": 4,
+    "tau_3": 6,
+    "tau_box": 7,
+    "estado": "optimo",
+    "D": 1,
+    "segundos": 0.9
+  },
+  "borrado_representante": {
+    "arista_borrada": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "m": 34,
+    "tau": 3,
+    "tau_3": 6,
+    "tau_box": 7,
+    "estado": "optimo",
+    "D": 1,
+    "segundos": 2.0,
+    "nota": "las 35 deleciones simples de K_7^4 son isomorfas bajo S_7; todas tau=3, tau_3=6, tau_box=7, D=1"
+  },
+  "E17_exacto": {
+    "m": 17,
+    "E": [
+      [
+        0,
+        1,
+        2,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        5
+      ],
+      [
+        0,
+        1,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        3,
+        6
+      ],
+      [
+        0,
+        1,
+        5,
+        6
+      ],
+      [
+        0,
+        2,
+        3,
+        6
+      ],
+      [
+        0,
+        2,
+        4,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        6
+      ],
+      [
+        0,
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        3,
+        5,
+        6
+      ],
+      [
+        0,
+        4,
+        5,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        1,
+        2,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        4,
+        6
+      ],
+      [
+        1,
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        3,
+        4,
+        6
+      ],
+      [
+        2,
+        3,
+        4,
+        6
+      ]
+    ],
+    "tau": 3,
+    "tau_3": 6,
+    "tau_box": 7,
+    "estado": "optimo",
+    "D": 1,
+    "segundos": 9.2
+  },
+  "cadena_ablacion_a_E17": {
+    "n_borrados": 18,
+    "m_inicial": 35,
+    "m_final": 17,
+    "cadena": [
+      {
+        "arista_borrada": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "m": 34,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "m": 33,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "m": 32,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "m": 31,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "m": 30,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "m": 29,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "m": 28,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "m": 27,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "m": 26,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "m": 25,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "m": 24,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "m": 23,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "m": 22,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "m": 21,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "m": 20,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "m": 19,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "m": 18,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      },
+      {
+        "arista_borrada": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "m": 17,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 7,
+        "D": 1,
+        "justificacion": "E17 subset E subset K_7^4 + monotonia; techos tau_3<=tau_3(K_7^4)=6 y tau_box<=7 (diagonal)"
+      }
+    ]
+  },
+  "colapso_m16": {
+    "n_deleciones": 17,
+    "dist_tau_tau3_taubox_D": {
+      "tau=2,tau_3=6,tau_box=4,D=-2": 3,
+      "tau=3,tau_3=6,tau_box=6,D=0": 14
+    },
+    "n_con_D_positivo": 0,
+    "n_con_D_cero": 14,
+    "n_con_D_negativo": 3,
+    "n_estado_optimo": 17,
+    "deleciones": [
+      {
+        "arista_borrada": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          3,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          3,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "m": 16,
+        "tau": 2,
+        "tau_3": 6,
+        "tau_box": 4,
+        "estado": "optimo",
+        "D": -2,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          2,
+          5,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          3,
+          4,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          3,
+          5,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "m": 16,
+        "tau": 2,
+        "tau_3": 6,
+        "tau_box": 4,
+        "estado": "optimo",
+        "D": -2,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "m": 16,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_box": 6,
+        "estado": "optimo",
+        "D": 0,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "arista_borrada": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "m": 16,
+        "tau": 2,
+        "tau_3": 6,
+        "tau_box": 4,
+        "estado": "optimo",
+        "D": -2,
+        "E": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ]
+        ]
+      }
+    ],
+    "segundos": 29.0
+  },
+  "lectura": "Lema de rigidez: tau=4 en 4-uniformes n=7 obliga E=K_7^4 (m=35); no existe m<35 con tau=4. El primer borrado ya baja tau a 3 pero conserva D=1 (3,6,7,1). La cadena K_7^4 -> E17 mantiene (tau_3,tau_box,D)=(6,7,1) hasta m=17 por monotonia; en m=16 (17 deleciones de E17) D colapsa: ningun caso conserva D>0 (D=0 si tau=3, D<0 si tau=2).",
+  "tiempo_s": 41.1
+}

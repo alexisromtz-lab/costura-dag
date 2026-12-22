@@ -1,0 +1,54 @@
+{
+  "N": 7,
+  "S": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "lema_ancla": {
+    "aristas_Av": 25,
+    "pares_sin_interseccion_en_S": 0,
+    "diagonal_Delta_S": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "cota_tau_box": 5,
+    "tau_3_capa": 5,
+    "conclusion": "tau_box(E) <= 5 = tau_3(E); D <= 0 en toda la capa tau_3=5"
+  },
+  "certificado_tau3_complemento": {
+    "filas": 1485,
+    "patrones_v": 1464,
+    "factible_contraejemplo": false,
+    "estado": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)",
+    "testigo": null,
+    "conclusion": "INFACTIBLE: tau(E)=3, E subset A_v => tau_3(E^c)=6"
+  },
+  "control_muestras": {
+    "n_tau3": 41,
+    "dist_tau3_complemento": {
+      "6": 41
+    }
+  },
+  "tiempo_s": 0.5
+}

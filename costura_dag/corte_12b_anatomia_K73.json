@@ -1,0 +1,2062 @@
+{
+  "N": 7,
+  "metodo": "MILP exacto (scipy.optimize.milp / HiGHS) + canonizacion S_7 (5040 permutaciones) + muestreo por objetivos aleatorios",
+  "K73_optimo": {
+    "tau_box": 16,
+    "estado": "optimo",
+    "segundos": 42.7,
+    "mask_bitmask": 309052978813445,
+    "canon": 31890553905492,
+    "aut": 2,
+    "arcos": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "out_profile": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "in_profile": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "diag": 5,
+    "rows_7bit": [
+      5,
+      52,
+      19,
+      8,
+      80,
+      34,
+      70
+    ],
+    "verifica_caja": true,
+    "verifica_vecindad_salida": true,
+    "unos_B": 16,
+    "unos_Z": 33,
+    "z_7_7_3_3": 33,
+    "matriz_Z": [
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "identidad_zarankiewicz": {
+    "enunciado": "tau_box(K_7^3) = 49 - z(7,7;3,3): B corta todo e x f sii Z=1-B no contiene un 3x3 todo-uno",
+    "tau_box": 16,
+    "z_7_7_3_3": 33,
+    "verificado": true
+  },
+  "perfiles_out": {
+    "cota_cubos": "sum |A_i| = 33 y sum C(|A_i|,3) <= 2*C(7,3) = 70",
+    "candidatos": [
+      {
+        "A_sizes": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4
+        ],
+        "cubos": 58,
+        "out_profile": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "test": {
+          "status": 2,
+          "factible": false,
+          "segundos": 2.2
+        }
+      },
+      {
+        "A_sizes": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          3
+        ],
+        "cubos": 61,
+        "out_profile": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          4
+        ],
+        "test": {
+          "status": 2,
+          "factible": false,
+          "segundos": 7.4
+        }
+      },
+      {
+        "A_sizes": [
+          6,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4
+        ],
+        "cubos": 62,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "test": {
+          "status": 0,
+          "factible": true,
+          "segundos": 0.3
+        }
+      },
+      {
+        "A_sizes": [
+          6,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3
+        ],
+        "cubos": 65,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4
+        ],
+        "test": {
+          "status": 2,
+          "factible": false,
+          "segundos": 9.1
+        }
+      },
+      {
+        "A_sizes": [
+          6,
+          6,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "cubos": 66,
+        "out_profile": [
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        "test": {
+          "status": 2,
+          "factible": false,
+          "segundos": 4.4
+        }
+      },
+      {
+        "A_sizes": [
+          6,
+          6,
+          5,
+          5,
+          4,
+          4,
+          3
+        ],
+        "cubos": 69,
+        "out_profile": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4
+        ],
+        "test": {
+          "status": 2,
+          "factible": false,
+          "segundos": 2.1
+        }
+      },
+      {
+        "A_sizes": [
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          2
+        ],
+        "cubos": 70,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5
+        ],
+        "test": {
+          "status": 2,
+          "factible": false,
+          "segundos": 3.1
+        }
+      }
+    ],
+    "perfiles_factibles": [
+      [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ]
+    ]
+  },
+  "espectro_diagonal": {
+    "perfil_forzado": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "tests": [
+      {
+        "diag": 0,
+        "status": 0,
+        "factible": true,
+        "segundos": 0.6
+      },
+      {
+        "diag": 1,
+        "status": 0,
+        "factible": true,
+        "segundos": 0.6
+      },
+      {
+        "diag": 2,
+        "status": 0,
+        "factible": true,
+        "segundos": 1.7
+      },
+      {
+        "diag": 3,
+        "status": 0,
+        "factible": true,
+        "segundos": 1.1
+      },
+      {
+        "diag": 4,
+        "status": 0,
+        "factible": true,
+        "segundos": 0.6
+      },
+      {
+        "diag": 5,
+        "status": 0,
+        "factible": true,
+        "segundos": 0.5
+      },
+      {
+        "diag": 6,
+        "status": 0,
+        "factible": true,
+        "segundos": 0.5
+      },
+      {
+        "diag": 7,
+        "status": 0,
+        "factible": true,
+        "segundos": 0.1
+      }
+    ],
+    "nota": "factible=True significa que existe un optimo con exactamente k pares diagonales"
+  },
+  "muestra_optimos": {
+    "n_muestras": 48,
+    "n_validas": 48,
+    "n_orbitas_S7_distintas": 48,
+    "n_soluciones_distintas": 48,
+    "todas_en_orbitas_distintas": true,
+    "out_profile_dist": {
+      "(1, 2, 2, 2, 3, 3, 3)": 48
+    },
+    "in_profile_dist": {
+      "(1, 2, 2, 2, 3, 3, 3)": 48
+    },
+    "diag_dist": {
+      "0": 4,
+      "1": 12,
+      "2": 15,
+      "3": 6,
+      "4": 8,
+      "5": 3
+    },
+    "aut_dist": {
+      "1": 48
+    },
+    "deg1_en_loop": {
+      "False": 41,
+      "True": 7
+    },
+    "nota": "muestreo NO exhaustivo: objetivos aleatorios sobre {sum x=16, caja}; cada muestra factible es un optimo exacto de tau_box=16",
+    "registros": [
+      {
+        "ok": true,
+        "mask": 371155541693064,
+        "canon": 4615148735824,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 59666504945681,
+        "canon": 4905508145444,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 38496904700677,
+        "canon": 5572339513368,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 4,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 422638925398341,
+        "canon": 14299073489221,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 5,
+        "deg1_loop": true
+      },
+      {
+        "ok": true,
+        "mask": 158780797022406,
+        "canon": 14299190920902,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": true
+      },
+      {
+        "ok": true,
+        "mask": 304178180752433,
+        "canon": 4611277336904,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 3,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 46507038869639,
+        "canon": 4615099197468,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 334819026399396,
+        "canon": 5572301858828,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 3,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 46386133929552,
+        "canon": 4610752981600,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 146928978004288,
+        "canon": 4901145743684,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 4,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 295830926985254,
+        "canon": 5571798480940,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 4,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 150311180199180,
+        "canon": 4617296095816,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 36859993457061,
+        "canon": 5571798054938,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 4,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 177197792986560,
+        "canon": 5580455487768,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 5,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 82464465513539,
+        "canon": 5571818529892,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 3,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 18778037603432,
+        "canon": 4617263002154,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 246931025723913,
+        "canon": 4611269466722,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 142991444577428,
+        "canon": 4615148316240,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 0,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 316716332921144,
+        "canon": 4610849581388,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 3,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 439980294448144,
+        "canon": 4615110599986,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 77147429142825,
+        "canon": 14299073487502,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 3,
+        "deg1_loop": true
+      },
+      {
+        "ok": true,
+        "mask": 178219676624026,
+        "canon": 4617804099608,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 83022137330883,
+        "canon": 14299190928141,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 4,
+        "deg1_loop": true
+      },
+      {
+        "ok": true,
+        "mask": 188021329380568,
+        "canon": 5571819483704,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 71832331371714,
+        "canon": 4615110993506,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 116137929509004,
+        "canon": 4611286111842,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 158405054655041,
+        "canon": 5571702039340,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 4,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 352945703062211,
+        "canon": 14299172201229,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 5,
+        "deg1_loop": true
+      },
+      {
+        "ok": true,
+        "mask": 142972532614413,
+        "canon": 4611269401168,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 3,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 163899209818134,
+        "canon": 4615631575068,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 426782957507609,
+        "canon": 4617837749544,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 220246339750488,
+        "canon": 4615148316748,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 0,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 81475559115460,
+        "canon": 4611390969900,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 369530740433976,
+        "canon": 4617829263896,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 160531455691576,
+        "canon": 4615148742224,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 147448946361188,
+        "canon": 4610849413714,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 299142433960993,
+        "canon": 5571797561938,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 4,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 39733049339971,
+        "canon": 4611286312034,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 41853994537488,
+        "canon": 4615689741340,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 0,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 40081205813924,
+        "canon": 4615681907224,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 0,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 156200599294993,
+        "canon": 4611336050274,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 109410418467372,
+        "canon": 4611285658184,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 5361819228232,
+        "canon": 4611294925904,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 27494392881362,
+        "canon": 14299072537682,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 4,
+        "deg1_loop": true
+      },
+      {
+        "ok": true,
+        "mask": 23303553341450,
+        "canon": 4615681419544,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 112430437389936,
+        "canon": 4617262992996,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 11142524834889,
+        "canon": 4623705902640,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 1,
+        "deg1_loop": false
+      },
+      {
+        "ok": true,
+        "mask": 123472964043056,
+        "canon": 13610830114858,
+        "aut": 1,
+        "out_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "in_profile": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "diag": 2,
+        "deg1_loop": true
+      }
+    ]
+  },
+  "comparacion_niveles": {
+    "clase_1": {
+      "clase": 1,
+      "m_complemento": 17,
+      "tau": 3,
+      "tau_3": 7,
+      "tau_box": 9,
+      "estado": "optimo",
+      "D": 2,
+      "segundos": 5.2,
+      "C_triples": [
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          6
+        ]
+      ],
+      "mask_bitmask": 115591,
+      "arcos": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "out_profile": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3
+      ],
+      "in_profile": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3
+      ],
+      "diag": 3,
+      "rows_7bit": [
+        7,
+        7,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verifica_caja": true
+    },
+    "clase_0": {
+      "clase": 0,
+      "m_complemento": 17,
+      "tau": 4,
+      "tau_3": 7,
+      "tau_box": 11,
+      "estado": "optimo",
+      "D": 4,
+      "segundos": 14.9,
+      "C_triples": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          6
+        ]
+      ],
+      "mask_bitmask": 152832938420240,
+      "arcos": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "out_profile": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "in_profile": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "diag": 3,
+      "rows_7bit": [
+        16,
+        80,
+        4,
+        8,
+        3,
+        96,
+        34
+      ],
+      "verifica_caja": true
+    }
+  },
+  "lectura": "K_7^3 tiene tau_box=16 = 49 - z(7,7;3,3) con z=33. El optimo es una matriz 7x7 de 16 unos que corta todo 3x3 sin ceros (complemento Zarankiewicz sin 3x3 todo-uno). Cota de cubos + MILP: de los 7 perfiles de grado de salida que permite sum C(|A_i|,3)<=70, solo (1,2,2,2,3,3,3) es factible. La diagonal no es invariante: los 0..7 pares diagonales son realizables. Las muestras de optimos caen todas en orbitas S_7 distintas (gran fragmentacion) y tienen |Aut|=1; el optimo determinista inicial tiene |Aut|=2. Niveles: tau_c=3 -> 9 (cuadrado T x T, |T|=3); tau_c=4 -> 11 (digrafo irregular, perfil (1,1,1,2,2,2,2)); tau_c=5 -> 16 (K_7^3, perfil (1,2,2,2,3,3,3)). El salto 9 -> 11 -> 16 no es lineal: 9 = tau^2; 11 < 16 = tau^2; y el techo de 16 es la forma Zarankiewicz bipartita."
+}

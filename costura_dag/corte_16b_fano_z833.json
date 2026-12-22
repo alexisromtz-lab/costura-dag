@@ -1,0 +1,379 @@
+{
+  "N": 8,
+  "K": 3,
+  "Z_unos": 42,
+  "perfil_filas_observado": [
+    7,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "perfil_columnas_observado": [
+    7,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "r0_grado7": 0,
+  "c0_grado7": 4,
+  "bloque_7x7": {
+    "Z_prima_regular": "4-regular, 28 unos",
+    "B_prima_regular": "3-regular, 21 unos = Fano 2-(7,3,1)",
+    "Fano_row_pair_intersections": {
+      "1": 21
+    },
+    "Fano_pair_cobertura": "cada par de columnas en exactamente 1 fila"
+  },
+  "aut_Fano": 168,
+  "aut_Fano_order_dist": {
+    "1": 1,
+    "2": 21,
+    "3": 56,
+    "4": 42,
+    "7": 48
+  },
+  "orbita_S8xS8": 9676800,
+  "conteo_estructural": 9676800,
+  "orbitas_S8xS8": 1,
+  "espectro_diagonal": {
+    "0": 24,
+    "1": 168,
+    "2": 924,
+    "3": 3192,
+    "4": 7308,
+    "5": 10584,
+    "6": 10500,
+    "7": 6024,
+    "8": 1596
+  },
+  "diag_dist_suma": 40320,
+  "perfiles_Z_suma42": [
+    [
+      6,
+      6,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      7,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      5,
+      5,
+      5,
+      5,
+      4
+    ],
+    [
+      6,
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      4
+    ],
+    [
+      6,
+      6,
+      6,
+      6,
+      5,
+      5,
+      5,
+      3
+    ],
+    [
+      6,
+      6,
+      6,
+      6,
+      6,
+      4,
+      4,
+      4
+    ],
+    [
+      7,
+      6,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4
+    ]
+  ],
+  "perfiles_B_suma42": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    [
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      5
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4
+    ],
+    [
+      1,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ]
+  ],
+  "eliminatoria_perfiles": {
+    "con_4_o_mas_grado2_B": "imposible: ternas de grado2 disjuntas + fila grado>=3 contradice union>=6",
+    "D_1_2_3^5_4": "imposible: fila grado1 y grado2 disjuntas; grado3 viven en 5 columnas; tres cubren <=5",
+    "C_2^3_3^4_4": "imposible: U de 6 columnas; cotas de incidencias <=14 frente a >=15",
+    "A_2^2_3^6": "imposible: 28 ternas candidatas, clique maxima 4 < 6",
+    "B_1_3^7": "unico perfil posible; fuerza Fano en el bloque 7x7"
+  },
+  "conexion_14": "Los 21 unos de B'=J-Z' son la incidencia del plano de Fano, el extremal unico C4-free de z(7,7;2,2)=21 (grafo de Heawood). El extremal z(8,8;3,3)=42 contiene a Fano en sus ceros; su complemento Z' es el complemento bipartito de Heawood.",
+  "representante_canonico": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "witness_original": [
+    [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  ],
+  "lecturas": [
+    "z(8,8;3,3)=42 tiene orbita unica S8xS8, Aut=PGL(3,2) de orden 168, orbita 9.676.800; la prueba de perfiles es puramente combinatoria.",
+    "El bloque 7x7 de ceros es Fano/Heawood: reaparece el 21 de z(7,7;2,2)=21 y el grupo 168 de PG(2,2) de secciones previas.",
+    "La diagonal no es invariante (espectro completo 0..8) y la estructura en bloques 1+7 es el analogo de z(8,8;4,4) con C5."
+  ]
+}

@@ -1,0 +1,478 @@
+{
+ "corte": "30a",
+ "fecha": "2026-12-21T13:44:19",
+ "H29a_disenos_simetricos": {
+  "2-(19,9,4)": {
+   "p": 19,
+   "v": 19,
+   "k": 9,
+   "lambda": 4,
+   "residuos_cuadraticos": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    16,
+    17
+   ],
+   "perfil": {
+    "taus": [
+     4,
+     6,
+     8,
+     9,
+     12,
+     15,
+     17,
+     18,
+     19,
+     23,
+     25,
+     27,
+     28,
+     31,
+     34,
+     36,
+     37,
+     38
+    ],
+    "gaps": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     2,
+     2,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     2,
+     2,
+     1,
+     0
+    ],
+    "drops": []
+   },
+   "gaps_periodo_k": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0
+   ],
+   "deriva_t1_9_ok": true
+  },
+  "2-(23,11,5)": {
+   "p": 23,
+   "v": 23,
+   "k": 11,
+   "lambda": 5,
+   "residuos_cuadraticos": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    12,
+    13,
+    16,
+    18
+   ],
+   "perfil": {
+    "taus": [
+     4,
+     6,
+     8,
+     10,
+     11,
+     15,
+     17,
+     19,
+     21,
+     22,
+     23,
+     27,
+     29,
+     31,
+     33,
+     34,
+     38,
+     40,
+     42,
+     44,
+     45,
+     46
+    ],
+    "gaps": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ],
+    "drops": []
+   },
+   "gaps_periodo_k": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    2,
+    2,
+    2,
+    2,
+    1,
+    0
+   ],
+   "deriva_t1_11_ok": true
+  }
+ },
+ "estado_H29a": {
+  "disenos_simetricos_sin_salto_acumulados": 9,
+  "lista": [
+   "PG(2,2) Fano",
+   "2-(7,4,2)",
+   "PG(2,3)",
+   "2-(11,5,2)",
+   "2-(16,6,2)",
+   "Hadamard 2-(15,7,3)",
+   "PG(2,4)",
+   "Paley 2-(19,9,4)",
+   "Paley 2-(23,11,5)"
+  ],
+  "saltos_en_simetricos": 0
+ },
+ "minimidad_salto_regular": {
+  "exhaustivo_v6_k3": {
+   "v": 6,
+   "k": 3,
+   "total_3_uniformes": 1048576,
+   "regulares": 3435,
+   "por_r": {
+    "1": 10,
+    "2": 75,
+    "3": 330,
+    "4": 780,
+    "5": 1044,
+    "6": 780,
+    "7": 330,
+    "8": 75,
+    "9": 10,
+    "10": 1
+   },
+   "t_hasta": 8,
+   "saltos_encontrados": 0,
+   "lista_saltos": [],
+   "timeouts": 0,
+   "nota": "enumeracion completa de los 2^20 hipergrafos 3-uniformes simples sobre 6 vertices"
+  },
+  "aleatorio_v4_8": {
+   "semilla": 20261221,
+   "intentos_por_caso": 12,
+   "muestras_validas": 251,
+   "casos": [
+    {
+     "v": 4,
+     "k": 2,
+     "r": 1,
+     "muestras": 12
+    },
+    {
+     "v": 4,
+     "k": 2,
+     "r": 2,
+     "muestras": 12
+    },
+    {
+     "v": 4,
+     "k": 2,
+     "r": 3,
+     "muestras": 12
+    },
+    {
+     "v": 4,
+     "k": 3,
+     "r": 3,
+     "muestras": 12
+    },
+    {
+     "v": 5,
+     "k": 2,
+     "r": 2,
+     "muestras": 12
+    },
+    {
+     "v": 5,
+     "k": 2,
+     "r": 4,
+     "muestras": 4
+    },
+    {
+     "v": 5,
+     "k": 3,
+     "r": 3,
+     "muestras": 10
+    },
+    {
+     "v": 6,
+     "k": 2,
+     "r": 1,
+     "muestras": 12
+    },
+    {
+     "v": 6,
+     "k": 2,
+     "r": 2,
+     "muestras": 12
+    },
+    {
+     "v": 6,
+     "k": 2,
+     "r": 3,
+     "muestras": 12
+    },
+    {
+     "v": 6,
+     "k": 2,
+     "r": 4,
+     "muestras": 6
+    },
+    {
+     "v": 6,
+     "k": 2,
+     "r": 5,
+     "muestras": 1
+    },
+    {
+     "v": 6,
+     "k": 4,
+     "r": 2,
+     "muestras": 12
+    },
+    {
+     "v": 6,
+     "k": 4,
+     "r": 4,
+     "muestras": 1
+    },
+    {
+     "v": 7,
+     "k": 2,
+     "r": 2,
+     "muestras": 12
+    },
+    {
+     "v": 7,
+     "k": 2,
+     "r": 4,
+     "muestras": 4
+    },
+    {
+     "v": 7,
+     "k": 2,
+     "r": 6,
+     "muestras": 1
+    },
+    {
+     "v": 7,
+     "k": 3,
+     "r": 3,
+     "muestras": 12
+    },
+    {
+     "v": 8,
+     "k": 2,
+     "r": 1,
+     "muestras": 12
+    },
+    {
+     "v": 8,
+     "k": 2,
+     "r": 2,
+     "muestras": 12
+    },
+    {
+     "v": 8,
+     "k": 2,
+     "r": 3,
+     "muestras": 12
+    },
+    {
+     "v": 8,
+     "k": 2,
+     "r": 4,
+     "muestras": 4
+    },
+    {
+     "v": 8,
+     "k": 3,
+     "r": 3,
+     "muestras": 12
+    },
+    {
+     "v": 8,
+     "k": 3,
+     "r": 6,
+     "muestras": 1
+    },
+    {
+     "v": 8,
+     "k": 4,
+     "r": 1,
+     "muestras": 12
+    },
+    {
+     "v": 8,
+     "k": 4,
+     "r": 2,
+     "muestras": 12
+    },
+    {
+     "v": 8,
+     "k": 4,
+     "r": 3,
+     "muestras": 10
+    },
+    {
+     "v": 8,
+     "k": 4,
+     "r": 4,
+     "muestras": 3
+    },
+    {
+     "v": 8,
+     "k": 4,
+     "r": 5,
+     "muestras": 2
+    }
+   ],
+   "saltos_encontrados": 0,
+   "lista_saltos": [],
+   "nota": "muestreo por configuracion aleatoria; los casos con r alto pueden tener pocas muestras"
+  },
+  "ejemplo_v9_conocido": {
+   "v": 9,
+   "k": 3,
+   "r": 3,
+   "bloques": [
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     3,
+     4,
+     7
+    ],
+    [
+     1,
+     4,
+     6
+    ],
+    [
+     0,
+     6,
+     8
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     3,
+     5,
+     8
+    ],
+    [
+     2,
+     3,
+     8
+    ],
+    [
+     1,
+     2,
+     7
+    ]
+   ],
+   "gaps": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "deriva_falla": [
+    {
+     "t": 1,
+     "tau_t": 4,
+     "tau_tk_esperado": 13,
+     "tau_tk_real": 12
+    },
+    {
+     "t": 2,
+     "tau_t": 7,
+     "tau_tk_esperado": 16,
+     "tau_tk_real": 15
+    }
+   ]
+  },
+  "conclusion": "No se hallo salto transitorio en v<=8 (exhaustivo para v=6,k=3 y muestreo regular para el resto); v=9,k=r=3 sigue siendo el minimo conocido."
+ },
+ "nueva_hipotesis": {
+  "H30a": "Todo diseno simetrico 2-(v,k,lambda) tiene g_t afin-periodico desde t=1, sin salto transitorio; el minimo regular no-diseno con salto conocido es v=9,k=r=3.",
+  "H30b": "Los patrones de gap de Paley p=19 y p=23 (maximo gap 2 para lambda=4,5) sugieren estructura aritmetica segun lambda, a comparar con biplanos y PG(2,q)."
+ },
+ "conclusiones": [
+  "Paley 2-(19,9,4) y 2-(23,11,5) cumplen deriva exacta y gap periodico de periodo k en t=1..2k; refuerzan H29a (9 disenos simetricos sin salto).",
+  "En v=6,k=3 se evaluaron los 3435 hipergrafos 3-uniformes simples regulares (de 2^20): cero saltos transitorios.",
+  "La busqueda aleatoria regular en v=4..8 tampoco encontro saltos; el ejemplo v=9 de 29a sigue siendo el minimo conocido.",
+  "Queda abierto probar H29a o hallar un contraejemplo en disenos simetricos con lambda mayor."
+ ],
+ "tiempo_s": 42.36
+}

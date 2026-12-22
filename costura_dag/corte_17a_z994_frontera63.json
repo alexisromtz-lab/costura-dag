@@ -1,0 +1,364 @@
+{
+  "N": 9,
+  "K": 4,
+  "cota_perfiles": {
+    "suma64": {
+      "perfiles": [
+        [
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          8,
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6
+        ]
+      ],
+      "estado": "imposibles"
+    },
+    "suma65": {
+      "perfiles": [],
+      "estado": "sin perfiles KST+top4"
+    },
+    "suma63": {
+      "n_perfiles": 6,
+      "perfiles": [
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6
+        ],
+        [
+          8,
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          5
+        ],
+        [
+          9,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6
+        ],
+        [
+          9,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          5
+        ]
+      ]
+    },
+    "suma62": {
+      "n_perfiles": 9,
+      "perfiles": [
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6
+        ],
+        [
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6
+        ],
+        [
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          5
+        ],
+        [
+          8,
+          8,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          5
+        ],
+        [
+          8,
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          4
+        ],
+        [
+          9,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6,
+          6
+        ],
+        [
+          9,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          5
+        ],
+        [
+          9,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          4
+        ]
+      ]
+    }
+  },
+  "prueba_64_imposible": {
+    "P1_B_1_2^8": "Delta(Q)<=2; enumeracion de descomposiciones camino/ciclo de 8 aristas y V<=9",
+    "P1_decomps_verificadas": 24,
+    "P1_min_vertices_en_4_aristas": 4,
+    "P1_estado": "toda descomposicion tiene 4 aristas con union <=5 => imposible",
+    "P2_B_1_1_2^6_3": "1+1+2+2=6 fuerza disjuncion; >=13 columnas necesarias >9"
+  },
+  "testigo_20_ceros": {
+    "B20": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "suma_ceros": 20,
+    "unos_Z": 61,
+    "min_ceros_por_caja_4x4": 1,
+    "perfil_filas_B": [
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "perfil_columnas_B": [
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ]
+  },
+  "resultado": {
+    "z_9_9_4_4": [
+      61,
+      63
+    ],
+    "tau_box_K9_4": [
+      18,
+      20
+    ],
+    "formula": "tau_box(K_n^k)=n^2 - z(n,n;k,k)",
+    "abierto": "decidir si z=61,62 o 63; busqueda local para 19 ceros queda en violacion 2"
+  },
+  "lecturas": [
+    "z(9,9;4,4)<=63: la suma 64 no es viable por perfiles KST+top4 y los dos perfiles que quedan caen por argumentos de grafos de grado acotado.",
+    "Testigo explicito con 20 ceros => z>=61 y tau_box(K9^4)<=20; junto con z<=63 => tau_box(K9^4)>=18. Frontera 18<=tau_box<=20.",
+    "Los perfiles de suma 63 y 62 quedan tabulados para futuros cortes; decidir 61/62/63 sigue abierto (MILP exacto lento por simetria)."
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "N": 7,
+  "fuente": "corte_12b_anatomia_K73.json",
+  "grupo": "S7 x S7 (filas y columnas independientes)",
+  "n_objetos": 49,
+  "n_orbitas_S7xS7": 1,
+  "canon_S7_distintas_entre_objetos": 49,
+  "colapso": "49 objetos en 49 orbitas S7 -> 1 orbita S7xS7",
+  "orbita": {
+    "canon_columnas_ordenadas": [
+      1,
+      6,
+      24,
+      42,
+      52,
+      76,
+      96
+    ],
+    "matriz_B": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "filas": [
+      [
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "columnas": [
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "aut_S7xS7": 6,
+    "aut_pares": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          4,
+          3,
+          2,
+          6,
+          5
+        ],
+        [
+          0,
+          6,
+          5,
+          3,
+          4,
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          5,
+          2,
+          4,
+          3,
+          1,
+          6
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          2,
+          5,
+          6
+        ]
+      ],
+      [
+        [
+          0,
+          5,
+          3,
+          4,
+          2,
+          6,
+          1
+        ],
+        [
+          1,
+          6,
+          5,
+          3,
+          2,
+          4,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          6,
+          3,
+          2,
+          4,
+          5,
+          1
+        ],
+        [
+          6,
+          1,
+          2,
+          3,
+          5,
+          4,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          6,
+          4,
+          2,
+          3,
+          1,
+          5
+        ],
+        [
+          6,
+          0,
+          4,
+          3,
+          5,
+          2,
+          1
+        ]
+      ]
+    ],
+    "aut_es_diagonal": false,
+    "aut_tipos_ciclo": {
+      "(1, 1, 1, 1, 1, 1, 1) | (1, 1, 1, 1, 1, 1, 1)": 1,
+      "(1, 1, 1, 2, 2) | (1, 1, 1, 2, 2)": 3,
+      "(1, 3, 3) | (1, 3, 3)": 2
+    },
+    "tamano_orbita_bipartita": 4233600,
+    "espectro_diagonal_alcanzable": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "diag_representante": 5,
+    "arco_aislado_0_0": true,
+    "bloque_6x6_unos": 15,
+    "bloque_6x6_sumas_fila": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "bloque_6x6_sumas_columna": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "orbitas_S7_dentro_de_la_orbita_bipartita": 870,
+    "nota_estructura": "representante canonico = arco aislado (0,0) + bloque 6x6 de 15 unos (perfiles 2,2,2,3,3,3 en filas y columnas); Aut_{S7xS7} de orden 6"
+  },
+  "muestras": {
+    "n": 49,
+    "en_orbita_unica": 49,
+    "diag_dist_muestras_49": {
+      "0": 4,
+      "1": 12,
+      "2": 15,
+      "3": 6,
+      "4": 8,
+      "5": 4
+    },
+    "aut_S7_dist": {
+      "1": 48,
+      "2": 1
+    }
+  },
+  "verificaciones": {
+    "canon_invariante_bajo_pq_aleatorios": true,
+    "suma_burnside_numerador": 5220,
+    "orbitas_S7_entero_exacto": true
+  },
+  "lectura": "Las 48 muestras S7-distintas de 12b y el optimo determinista son la MISMA orbita bajo S7xS7: la configuracion extremal de z(7,7;3,3)=33 tiene un unico tipo bipartito (|Aut_{S7xS7}|=6, tamano de orbita 4.233.600) consistente en un arco aislado y un bloque 6x6 de 15 unos. La diagonal no es invariante: al permutar filas y columnas por separado se barren todos los valores 0..7. La accion diagonal S7 parte esa orbita bipartita unica en exactamente 870 orbitas S7 (Burnside), de las cuales 49 aparecen en 12b; por eso 12b veia siete/aut triviales distintas que en realidad son un solo objeto bipartito."
+}

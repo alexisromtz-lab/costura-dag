@@ -1,0 +1,32 @@
+{
+  "casos": [
+    {
+      "caso": "K7_3",
+      "m": 35,
+      "tau": 5,
+      "tau_3": 7,
+      "tau_box": 16,
+      "estado": "optimo",
+      "D": 9,
+      "sol_2tau_mas_3": 13,
+      "tau_cuadrado": 25,
+      "tiempo_s": 31.8
+    },
+    {
+      "caso": "K7_4",
+      "m": 35,
+      "tau": 4,
+      "tau_3": 6,
+      "tau_box": 7,
+      "estado": "optimo",
+      "D": 1,
+      "sol_2tau_mas_3": 11,
+      "tau_cuadrado": 16,
+      "tiempo_s": 2.4
+    }
+  ],
+  "test_2tau_mas_3": {
+    "K7_3": false,
+    "K7_4": false
+  }
+}

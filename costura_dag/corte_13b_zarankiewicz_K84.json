@@ -1,0 +1,376 @@
+{
+  "N": 8,
+  "K": 4,
+  "cota_KST": {
+    "enunciado": "sin K_{4,4} en 8x8: sum_i C(d_i,4) <= 3*C(8,4)=210",
+    "max_suma_solo_KST": 52,
+    "perfiles_max_solo_KST": [
+      [
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5
+      ],
+      [
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6
+      ]
+    ],
+    "nota": "el perfil (7,7,7,7,6,6,6,6) viola ademas la cota top-4; 4 filas de grado 7 en 8 columnas comparten >=4 columnas (K_{4,4} inmediato)"
+  },
+  "cota_top4": {
+    "enunciado": "para 4 filas: |interseccion| >= sum d_i - 24 <= 3 => d1+d2+d3+d4 <= 27",
+    "max_suma_con_KST_y_top4": 51,
+    "perfiles_max": [
+      [
+        8,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    ],
+    "perfiles_suma_51_con_KST": [
+      [
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      [
+        8,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        4
+      ],
+      [
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        5,
+        5
+      ],
+      [
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5
+      ],
+      [
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    ]
+  },
+  "test_perfil_7_4_6_4": {
+    "profile": [
+      7,
+      7,
+      7,
+      7,
+      6,
+      6,
+      6,
+      6
+    ],
+    "status": 2,
+    "success": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)",
+    "sec": 6.6
+  },
+  "test_perfil_7_3_6_5": {
+    "profile": [
+      7,
+      7,
+      7,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "status": 0,
+    "success": true,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "sec": 0.9
+  },
+  "Z_extrema": {
+    "matriz_Z": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "filas_suma": [
+      7,
+      7,
+      7,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "unos": 51,
+    "violaciones_4x4_todo_uno": 0
+  },
+  "B_transversal_caja": {
+    "matriz_B": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "filas_suma": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "unos": 13,
+    "perfil_filas_B_ordenado": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "pares_e_f_cortados": 4900,
+    "pares_e_f_totales": 4900
+  },
+  "K84": {
+    "tau": 5,
+    "tau_3": 7,
+    "tau_3_testigo": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "resultado": {
+    "z_8_8_4_4": 51,
+    "cota_superior": 51,
+    "cota_inferior": 51,
+    "tau_box_K84": 13,
+    "formula": "tau_box(K8^4) = 64 - z(8,8;4,4) = 64 - 51 = 13"
+  },
+  "lectura": "La cota KST da z<=52 pero el perfil extremo (7^4,6^4) es infactible: cuatro filas de grado 7 en 8 columnas comparten al menos 4 columnas, formando un K_{4,4}; la cota top-4 (d1+d2+d3+d4<=27) elimina todo perfil de suma 52. El MILP confirma (7^4,6^4) INFACTIBLE y encuentra (7,7,7,6,6,6,6,6) factible con 51 unos sin 4x4 todo-uno. Por tanto z(8,8;4,4)=51 y su complemento de 13 pares corta todo e x f: tau_box(K_8^4)=13 exacto (cota inferior 64-51=13 + construccion)."
+}

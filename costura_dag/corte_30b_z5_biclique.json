@@ -1,0 +1,98 @@
+{
+ "corte": "30b",
+ "fecha": "2026-12-21T13:31:25",
+ "campo": "PG(2,5) sobre F5, v=31, rectas de tamano 6",
+ "resultados_por_s": {
+  "s=6": {
+   "max_rectas_exteriores": 10,
+   "subconjuntos_max": 3100,
+   "subconjuntos_examinados": 736281,
+   "ejemplo_puntos": [
+    0,
+    1,
+    6,
+    12,
+    19,
+    25
+   ],
+   "ejemplo_rectas": [
+    12,
+    13,
+    17,
+    19,
+    20,
+    23,
+    24,
+    25,
+    27,
+    30
+   ],
+   "existe_K_s_s": true,
+   "K_s_s_verificado": true
+  },
+  "s=7": {
+   "max_rectas_exteriores": 8,
+   "subconjuntos_max": 46500,
+   "subconjuntos_examinados": 2629575,
+   "ejemplo_puntos": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    20,
+    23
+   ],
+   "ejemplo_rectas": [
+    12,
+    13,
+    17,
+    18,
+    22,
+    24,
+    28,
+    29
+   ],
+   "existe_K_s_s": true,
+   "K_s_s_verificado": true
+  },
+  "s=8": {
+   "max_rectas_exteriores": 7,
+   "subconjuntos_max": 46500,
+   "subconjuntos_examinados": 7888725,
+   "ejemplo_puntos": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    14,
+    20,
+    23
+   ],
+   "ejemplo_rectas": [
+    13,
+    17,
+    18,
+    22,
+    24,
+    28,
+    29
+   ],
+   "existe_K_s_s": false
+  }
+ },
+ "cota_cauchy": {
+  "formula": "floor((q+1)*sqrt(q)-q)",
+  "valor_q5": 8
+ },
+ "max_biclique_Z5": 7,
+ "conclusiones": [
+  "Para s=6 max_rectas_exteriores=10: K_{6,6} en Z5 (coincide con la conica).",
+  "Para s=7 max_rectas_exteriores=8>=7: existe K_{7,7} en Z5 (46500 subconjuntos maximos).",
+  "Para s=8 max_rectas_exteriores=7<8: no existe K_{8,8} en Z5; Cauchy ya limita s<=8.",
+  "Por tanto max biclique de Z5 = 7, y la secuencia exacta es q=2:2, q=3:3, q=4:6, q=5:7; la cota Cauchy no siempre es ajustada (q=5 da 8)."
+ ],
+ "verificacion": "C exhaustivo sobre todos los subconjuntos (no hay poda) + reconstruccion independiente Python de PG(2,5) y chequeo de no-incidencia de cada ejemplo",
+ "tiempo_s": 1.52
+}

@@ -1,0 +1,1503 @@
+{
+  "n": 7,
+  "m_borrado": 16,
+  "clases": [
+    {
+      "clase": 0,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 14
+      },
+      "tiempo_s": 236.3
+    },
+    {
+      "clase": 1,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 14
+      },
+      "tiempo_s": 263.7
+    },
+    {
+      "clase": 2,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 14
+      },
+      "tiempo_s": 233.7
+    },
+    {
+      "clase": 3,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 13
+      },
+      "tiempo_s": 203.6
+    },
+    {
+      "clase": 4,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 15
+      },
+      "tiempo_s": 230.5
+    },
+    {
+      "clase": 5,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 13
+      },
+      "tiempo_s": 254.5
+    },
+    {
+      "clase": 6,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 15
+      },
+      "tiempo_s": 263.7
+    },
+    {
+      "clase": 7,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 14
+      },
+      "tiempo_s": 231.8
+    },
+    {
+      "clase": 8,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 15
+      },
+      "tiempo_s": 253.7
+    },
+    {
+      "clase": 9,
+      "deleciones_tau3": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau_box": 6,
+          "D": 0
+        }
+      ],
+      "conteo_tau_box": {
+        "6": 13
+      },
+      "tiempo_s": 187.1
+    }
+  ],
+  "conteo_global_tau_box": {
+    "6": 140
+  },
+  "D_valores": {
+    "0": 140
+  },
+  "nota": "todo borrado con tau=3 mantiene tau_3=6; tau_box <= 6"
+}

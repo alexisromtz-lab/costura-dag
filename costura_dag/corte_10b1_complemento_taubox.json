@@ -1,0 +1,89 @@
+{
+  "clases": [
+    {
+      "clase": 0,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 11,
+      "D_complemento": 4,
+      "estado": "ok",
+      "tiempo_s": 41.1
+    },
+    {
+      "clase": 1,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 9,
+      "D_complemento": 2,
+      "estado": "ok",
+      "tiempo_s": 12.2
+    },
+    {
+      "clase": 2,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 11,
+      "D_complemento": 4,
+      "estado": "ok",
+      "tiempo_s": 42.0
+    },
+    {
+      "clase": 3,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 11,
+      "D_complemento": 4,
+      "estado": "ok",
+      "tiempo_s": 24.2
+    },
+    {
+      "clase": 4,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 11,
+      "D_complemento": 4,
+      "estado": "ok",
+      "tiempo_s": 31.5
+    },
+    {
+      "clase": 5,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 9,
+      "D_complemento": 2,
+      "estado": "ok",
+      "tiempo_s": 9.2
+    },
+    {
+      "clase": 6,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 11,
+      "D_complemento": 4,
+      "estado": "ok",
+      "tiempo_s": 28.7
+    },
+    {
+      "clase": 7,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 9,
+      "D_complemento": 2,
+      "estado": "ok",
+      "tiempo_s": 9.8
+    },
+    {
+      "clase": 8,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 9,
+      "D_complemento": 2,
+      "estado": "ok",
+      "tiempo_s": 10.4
+    },
+    {
+      "clase": 9,
+      "tau_3_complemento": 7,
+      "tau_box_complemento": 9,
+      "D_complemento": 2,
+      "estado": "ok",
+      "tiempo_s": 6.4
+    }
+  ],
+  "dist_tau_box_D": {
+    "tau_box=11,D=4": 5,
+    "tau_box=9,D=2": 5
+  },
+  "n_con_D_positivo": 10
+}

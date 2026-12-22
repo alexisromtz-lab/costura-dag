@@ -1,0 +1,102 @@
+{
+  "patron_2_1x4_0_0": {
+    "A_size": 75,
+    "nodes": 380381,
+    "sizes_rec": {
+      "7": 2310,
+      "8": 80950
+    },
+    "ext8": 127140,
+    "total_families": 202788,
+    "matrices_v": 168,
+    "hard_fail_v_matrices": 98919,
+    "hard_verified": {
+      "greedy": 98367,
+      "exact": 552
+    },
+    "num_hits": 0,
+    "hits": [],
+    "elapsed_s": 107.0
+  },
+  "patron_1x6_0_le7": {
+    "A_size": 83,
+    "nodes": 933393,
+    "sizes_rec_le7": {
+      "6": 1080,
+      "7": 200457
+    },
+    "ext7_from_size6": 70200,
+    "total_le7": 262170,
+    "perm_cache_size": 4200,
+    "perm_fail_le7": 0,
+    "num_hits_le7": 0,
+    "elapsed_s": 2.4
+  },
+  "testigo_8_aristas_n7": {
+    "E": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        4,
+        6
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4,
+        6
+      ]
+    ],
+    "t": 3,
+    "tau_t": 6,
+    "tau_box": 7,
+    "D": 1,
+    "optimal_covers": {
+      "sum": 6,
+      "count": 1,
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "q": 8,
+ "s": 17,
+ "status": 1,
+ "msg": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)"
+}

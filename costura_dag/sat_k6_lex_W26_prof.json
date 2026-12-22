@@ -1,0 +1,9 @@
+{
+ "W": 26,
+ "profile": "2,2,2,2,2,2,2,2,2,2,2,2,2",
+ "sat": false,
+ "solver": "glucose42",
+ "solve_s": 0.1,
+ "vars": 99437,
+ "clauses": 316376
+}

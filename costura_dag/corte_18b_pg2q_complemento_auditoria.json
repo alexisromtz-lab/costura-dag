@@ -1,0 +1,213 @@
+{
+  "casos": {
+    "2": {
+      "v": 7,
+      "s": 3,
+      "unos_Z": 28,
+      "cota_conteo_puntos_libres_max": 1,
+      "necesita_libres": 3,
+      "conteo_prohibe_K": true,
+      "max_rectas_disjuntas_exhaustivo": 1,
+      "conica": null
+    },
+    "3": {
+      "v": 13,
+      "s": 4,
+      "unos_Z": 117,
+      "cota_conteo_puntos_libres_max": 3,
+      "necesita_libres": 4,
+      "conteo_prohibe_K": true,
+      "max_rectas_disjuntas_exhaustivo": 3,
+      "conica": null
+    },
+    "4": {
+      "v": 21,
+      "s": 5,
+      "unos_Z": 336,
+      "cota_conteo_puntos_libres_max": 6,
+      "necesita_libres": 5,
+      "conteo_prohibe_K": false,
+      "max_rectas_disjuntas_exhaustivo": null,
+      "conica": {
+        "C_idx": [
+          0,
+          5,
+          10,
+          16,
+          19
+        ],
+        "distribucion_rectas_por_incidencia_con_C": {
+          "1": 5,
+          "2": 10,
+          "0": 6
+        },
+        "n_exteriores": 6,
+        "K_s_s_elegido": {
+          "puntos": [
+            0,
+            5,
+            10,
+            16,
+            19
+          ],
+          "rectas": [
+            11,
+            12,
+            14,
+            15,
+            18
+          ]
+        },
+        "conica_da_K": true
+      }
+    },
+    "5": {
+      "v": 31,
+      "s": 6,
+      "unos_Z": 775,
+      "cota_conteo_puntos_libres_max": 10,
+      "necesita_libres": 6,
+      "conteo_prohibe_K": false,
+      "max_rectas_disjuntas_exhaustivo": null,
+      "conica": {
+        "C_idx": [
+          0,
+          6,
+          12,
+          20,
+          25,
+          27
+        ],
+        "distribucion_rectas_por_incidencia_con_C": {
+          "1": 6,
+          "2": 15,
+          "0": 10
+        },
+        "n_exteriores": 10,
+        "K_s_s_elegido": {
+          "puntos": [
+            0,
+            6,
+            12,
+            20,
+            25,
+            27
+          ],
+          "rectas": [
+            8,
+            9,
+            12,
+            13,
+            19,
+            20
+          ]
+        },
+        "conica_da_K": true
+      }
+    },
+    "7": {
+      "v": 57,
+      "s": 8,
+      "unos_Z": 2793,
+      "cota_conteo_puntos_libres_max": 21,
+      "necesita_libres": 8,
+      "conteo_prohibe_K": false,
+      "max_rectas_disjuntas_exhaustivo": null,
+      "conica": {
+        "C_idx": [
+          0,
+          8,
+          16,
+          26,
+          31,
+          38,
+          47,
+          51
+        ],
+        "distribucion_rectas_por_incidencia_con_C": {
+          "1": 8,
+          "2": 28,
+          "0": 21
+        },
+        "n_exteriores": 21,
+        "K_s_s_elegido": {
+          "puntos": [
+            0,
+            8,
+            16,
+            26,
+            31,
+            38,
+            47,
+            51
+          ],
+          "rectas": [
+            9,
+            10,
+            12,
+            18,
+            19,
+            21,
+            24,
+            25
+          ]
+        },
+        "conica_da_K": true
+      }
+    }
+  },
+  "algebra": {
+    "desigualdad_correcta": "q(q-1)/2 >= q+1 <=> q^2-3q-2 >= 0, raiz positiva (3+sqrt17)/2 = 3.561553, umbral entero q>=4",
+    "desigualdad_fase17_erronea": "q^2-5q-2 >= 0, raiz positiva (5+sqrt33)/2 = 5.372281, umbral q>=6 -> algebra incorrecta",
+    "PG2_6_no_existe": "6 no es potencia de primo; PG(2,q) solo para q potencia de primo",
+    "primeros_q_validos_ge4": [
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "potencias_primo_2_9": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ]
+  },
+  "cotas_zarankiewicz": {
+    "validas_por_Z_q": {
+      "q=2": {
+        "n": 7,
+        "s": 3,
+        "cota": 28,
+        "nota": "z(7,7;3,3)=33 es mayor"
+      },
+      "q=3": {
+        "n": 13,
+        "s": 4,
+        "cota": 117,
+        "nota": "valida: Z_3 no tiene K_4,4"
+      }
+    },
+    "invalidas": {
+      "q=4": {
+        "cota_afirmada": 336,
+        "motivo": "Z_4 contiene K_5,5 (conica 5-arco + 6 exteriores)"
+      },
+      "q=5": {
+        "cota_afirmada": 775,
+        "motivo": "Z_5 contiene K_6,6 (conica 6-arco + 10 exteriores)"
+      }
+    },
+    "familia_PG_se_detiene_en_q=3": true
+  },
+  "conclusiones": [
+    "El conteo prohibe K_{q+1,q+1} en Z_q solo para q=2,3 (umbral correcto q>=4).",
+    "Para q=4,5,7 la conica da un K_{q+1,q+1} explicito en Z_q: Z_q no es libre.",
+    "Las cotas z(21,21;5,5)>=336 y z(31,31;6,6)>=775 no se siguen de Z_4/Z_5.",
+    "PG(2,6) no existe: el umbral q>=4 es el relevante, no una pregunta en q=6."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "testigo": "E20 (m=20, tau=4, tau_3=6, tau_box=10)",
+  "N": 16,
+  "m": 20,
+  "cubrimientos_optimos_suma6": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "optimo_unico_es_w6": true,
+  "subconjuntos_ceros": {
+    "probados": 1023,
+    "dist_tau3_tau_h": [
+      {
+        "tau_3": 9,
+        "tau_h": 4,
+        "cuenta": 1023
+      }
+    ],
+    "tiempo_s": 4.9
+  },
+  "muestra_aleatoria": {
+    "n": 1200,
+    "violaciones_ley": 0,
+    "max_tau_3": 9,
+    "max_tau_h": 4,
+    "dist_w6_tau3_tau_h": [
+      {
+        "w6": 0,
+        "tau_3": 9,
+        "tau_h": 4,
+        "cuenta": 19
+      },
+      {
+        "w6": 1,
+        "tau_3": 8,
+        "tau_h": 4,
+        "cuenta": 107
+      },
+      {
+        "w6": 2,
+        "tau_3": 7,
+        "tau_h": 4,
+        "cuenta": 253
+      },
+      {
+        "w6": 3,
+        "tau_3": 6,
+        "tau_h": 4,
+        "cuenta": 364
+      },
+      {
+        "w6": 4,
+        "tau_3": 6,
+        "tau_h": 4,
+        "cuenta": 305
+      },
+      {
+        "w6": 5,
+        "tau_3": 6,
+        "tau_h": 4,
+        "cuenta": 134
+      },
+      {
+        "w6": 6,
+        "tau_3": 6,
+        "tau_h": 4,
+        "cuenta": 18
+      }
+    ],
+    "tiempo_s": 5.4
+  },
+  "ley_observada": "tau_3(E U S) = min(9, 6 + max(0, 3 - w6(S)))",
+  "cota_general": "tau_t(E U S) <= tau_t(E) + t (elevar el optimo en S)",
+  "nota_techo": "en tau=4 el techo 9 no es 3*tau=12 sino tau_3(E)+3=9"
+}

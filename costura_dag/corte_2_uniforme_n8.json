@@ -1,0 +1,40 @@
+{
+  "n7": {
+    "n": 7,
+    "active_counts": {
+      "5": 21,
+      "6": 29204,
+      "7": 3390
+    },
+    "tau_on_active7": {
+      "3": 3390
+    },
+    "elapsed_s": 0.7
+  },
+  "n8": {
+    "n": 8,
+    "active_counts": {
+      "5": 56,
+      "6": 116816,
+      "7": 27120
+    },
+    "tau_on_active7": {
+      "3": 27120
+    },
+    "elapsed_s": 4.2
+  },
+  "n9": {
+    "n": 9,
+    "active_counts": {
+      "5": 126,
+      "6": 350448,
+      "7": 122040
+    },
+    "tau_on_active7": {
+      "3": 122040
+    },
+    "elapsed_s": 18.6
+  },
+  "teorema": "3-uniforme intersecante con tau=3 implica |V| <= 7",
+  "conclusion": "no existe falsador 3-uniforme en n=8 (ni en n>=8)"
+}

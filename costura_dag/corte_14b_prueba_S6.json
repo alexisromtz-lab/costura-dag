@@ -1,0 +1,151 @@
+{
+  "N": 8,
+  "n_vectores_sum6": 1428,
+  "patrones_sum6": {
+    "(3, 3, 0, 0, 0, 0, 0, 0)": 28,
+    "(3, 2, 1, 0, 0, 0, 0, 0)": 336,
+    "(3, 1, 1, 1, 0, 0, 0, 0)": 280,
+    "(2, 2, 2, 0, 0, 0, 0, 0)": 56,
+    "(2, 2, 1, 1, 0, 0, 0, 0)": 420,
+    "(2, 1, 1, 1, 1, 0, 0, 0)": 280,
+    "(1, 1, 1, 1, 1, 1, 0, 0)": 28
+  },
+  "caracterizaciones": {
+    "S6a_equivale_patron_1_1_1_1_1_1_0_0": true,
+    "S6a_n": 28,
+    "S6b_equivale_max_w_3": true,
+    "S6b_n": 644,
+    "S6b_desglose_patrones": {
+      "(3, 3, 0, 0, 0, 0, 0, 0)": 28,
+      "(3, 2, 1, 0, 0, 0, 0, 0)": 336,
+      "(3, 1, 1, 1, 0, 0, 0, 0)": 280
+    },
+    "S6a_mas_S6b": 672
+  },
+  "testigos_tau3_comp_Ew_6": {
+    "(1, 1, 1, 1, 1, 1, 0, 0)": {
+      "clase": "S6a",
+      "w": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "m_E_w": 55,
+      "m_comp_E_w": 55,
+      "u_testigo": [
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum_u": 6,
+      "u_cubre_comp_E_w": true,
+      "ningun_u_sum_le_5_cubre": true,
+      "n_u_sum_le_5_probados": 1215
+    },
+    "(3, 3, 0, 0, 0, 0, 0, 0)": {
+      "clase": "S6b",
+      "w": [
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "m_E_w": 55,
+      "m_comp_E_w": 55,
+      "u_testigo": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sum_u": 6,
+      "u_cubre_comp_E_w": true,
+      "ningun_u_sum_le_5_cubre": true,
+      "n_u_sum_le_5_probados": 1215
+    },
+    "(3, 2, 1, 0, 0, 0, 0, 0)": {
+      "clase": "S6b",
+      "w": [
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "m_E_w": 45,
+      "m_comp_E_w": 45,
+      "u_testigo": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sum_u": 6,
+      "u_cubre_comp_E_w": true,
+      "ningun_u_sum_le_5_cubre": true,
+      "n_u_sum_le_5_probados": 1215
+    },
+    "(3, 1, 1, 1, 0, 0, 0, 0)": {
+      "clase": "S6b",
+      "w": [
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "m_E_w": 39,
+      "m_comp_E_w": 39,
+      "u_testigo": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sum_u": 6,
+      "u_cubre_comp_E_w": true,
+      "ningun_u_sum_le_5_cubre": true,
+      "n_u_sum_le_5_probados": 1215
+    }
+  },
+  "prueba": {
+    "S6a": "w(T)+min_{x notin T} w(x) <= 3 para toda terna T. Si w tiene un 3 o un 2 con patron (2,2,2),(2,2,1,1),(2,1,1,1,1), se elige T con suma >=4 dejando un 0 fuera; solo (1^6,0^2) cumple.",
+    "S6b": "w(T)+max_{x notin T} w(x) >= 3 para toda terna T. Si max w=3, toda T contiene un 3 o lo deja fuera; si max w<=2, con >=3 ceros se toma T de tres ceros, y el unico caso con 2 ceros es (1^6,0^2), donde T = dos ceros + un 1 da 1+1=2<3.",
+    "tau3_comp_S6a": "comp(E_w) = bloques que tocan a o b (los dos ceros de w). u=(3,3,0^6) cubre. Si u cubre, u(a)+m3>=3 y u(b)+m3>=3 con m3 <= (1/2) sum_{S6} u (media de 3 menores), luego sum u >=6.",
+    "tau3_comp_S6b": "comp(E_w) contiene K_7^4 sobre las 7 columnas que evitan el vertice a de peso 3; contando 35 bloques x 3 = 105 y 20 bloques por vertice, sum_{v!=a}u(v) >= 105/20 >5 -> >=6. Testigos explicitos con sum 6 en la tabla.",
+    "consecuencia": "En 13c: si tau(E)=4 y tau3(E)<=6, w de E cae en S6a y tau3(E^c)<=6; si tau3(E^c)<=6, w cae en S6b y tau3(E)<=6. Por tanto tau(E)=4 => suma dual 14 (ambos 7) o <=12, nunca 13."
+  },
+  "lectura": "La clasificacion S6a/S6b y tau3(comp(E_w))=6 tienen prueba corta sin MILP: 7 patrones de peso, dos caracterizaciones por max/min, testigos 0/1 explicitos y dos cotas inferiores por conteo. Con esto el teorema de la frontera mixta de 13c queda autocontenido y citable."
+}

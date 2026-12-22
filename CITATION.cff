@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Si usas este corte, cita la release v1.0.0 y el DOI de Zenodo."
+title: "Corte 23: cota exacta de Zarankiewicz para k ≤ 6 y bicliques máximos en planos proyectivos q ≤ 8"
+abstract: >-
+  Cierre exacto de dos bloques de la línea costura_dag y frontera abierta
+  declarada. (1) Zarankiewicz diagonal K_{2k+1}^k hasta k=6: τ_box(K_13^6)=27
+  exacto (z=142), con poda de perfiles 2164→451→32, 32/32 UNSAT en Glucose42
+  con ruptura lexicográfica y testigo w=27 verificado; refuta H32a asintótica y
+  ya en k=6. (2) Bicliques máximos de Z_q = J − A_{PG(2,q)} para
+  q=2,3,4,5,7,8: secuencia exacta 2,3,6,7,13,16; Z_8=16 por testigo K_{16,16} y
+  doble conteo n_0 ≤ 49/3 = 16.333 < 17; en Z_9 Desarguesiano se excluye s=21
+  por Ball–Blokhuis–Mazzocca. (3) Lema de Paley: g_λ=g_k=0 en todo diseño
+  simétrico 2-(v,k,λ) con 0<λ<k, y g_{k-1}=1 en Paley. Abierto: Z_9 con
+  19 ≤ s ≤ 20 (K_{19,19} verificado; s=20 sin decidir) y Paley 2-(43,21,10)
+  con barrido parcial t=1,11,12,17,18,19,22 (τ_22 = τ_1 + 43), sin cerrar el
+  techo max g_t = 2. Nota, testigos, tablas y manifiesto: CC BY 4.0; código,
+  scripts SAT/MILP y verificadores: GPL-3.0-or-later.
+authors:
+  - family-names: "Román Martínez"
+    given-names: "José Alexis"
+    affiliation: "Platino Labs"
+    orcid: "https://orcid.org/0009-0001-9116-075X"
+    email: "alexis_romtz@hotmail.com"
+type: software
+license: "CC-BY-4.0"
+repository-code: "https://github.com/alexisromtz-lab/costura-dag"
+keywords:
+  - Zarankiewicz
+  - K_{k,k}-free matrices
+  - block designs
+  - Paley designs
+  - symmetric designs
+  - projective planes
+  - bicliques
+  - SAT
+  - MILP
+  - exact computation
+  - combinatorics
+version: 1.0.0
+date-released: "2026-12-22"

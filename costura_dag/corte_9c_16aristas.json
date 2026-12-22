@@ -1,0 +1,2495 @@
+{
+  "n": 7,
+  "m_borrado": 16,
+  "uniformidad": 4,
+  "clases": [
+    {
+      "clase": 0,
+      "semillas": [
+        29,
+        30
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 4,
+        "tau_3": 7,
+        "pares_disjuntos": 19,
+        "intersecante": false,
+        "secuencia_grados": [
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 80.4
+    },
+    {
+      "clase": 1,
+      "semillas": [
+        0
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 3,
+        "tau_3": 7,
+        "pares_disjuntos": 21,
+        "intersecante": false,
+        "secuencia_grados": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 73.8
+    },
+    {
+      "clase": 2,
+      "semillas": [
+        10
+      ],
+      "es_E17": true,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 4,
+        "tau_3": 7,
+        "pares_disjuntos": 18,
+        "intersecante": false,
+        "secuencia_grados": [
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 59.6
+    },
+    {
+      "clase": 3,
+      "semillas": [
+        11
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 4,
+        "tau_3": 7,
+        "pares_disjuntos": 20,
+        "intersecante": false,
+        "secuencia_grados": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          9
+        ]
+      },
+      "tiempo_s": 78.2
+    },
+    {
+      "clase": 4,
+      "semillas": [
+        12
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 4,
+        "tau_3": 7,
+        "pares_disjuntos": 20,
+        "intersecante": false,
+        "secuencia_grados": [
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 84.7
+    },
+    {
+      "clase": 5,
+      "semillas": [
+        19
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 3,
+        "tau_3": 7,
+        "pares_disjuntos": 21,
+        "intersecante": false,
+        "secuencia_grados": [
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 73.1
+    },
+    {
+      "clase": 6,
+      "semillas": [
+        21
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 4,
+        "tau_3": 7,
+        "pares_disjuntos": 19,
+        "intersecante": false,
+        "secuencia_grados": [
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 79.1
+    },
+    {
+      "clase": 7,
+      "semillas": [
+        22
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 3,
+        "tau_3": 7,
+        "pares_disjuntos": 21,
+        "intersecante": false,
+        "secuencia_grados": [
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 75.3
+    },
+    {
+      "clase": 8,
+      "semillas": [
+        27
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 3,
+        "tau_3": 7,
+        "pares_disjuntos": 19,
+        "intersecante": false,
+        "secuencia_grados": [
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 93.2
+    },
+    {
+      "clase": 9,
+      "semillas": [
+        28
+      ],
+      "es_E17": false,
+      "deleciones": [
+        {
+          "edge_deleted": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "tau": 3,
+          "tau_3": 6,
+          "box_le6": "factible_le6",
+          "es_falsador_16": false
+        },
+        {
+          "edge_deleted": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        },
+        {
+          "edge_deleted": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "tau": 2,
+          "tau_3": 6,
+          "box_le6": null,
+          "es_falsador_16": false,
+          "motivo": "tau=2, tau_3=6"
+        }
+      ],
+      "complemento_3uniforme": {
+        "tau": 3,
+        "tau_3": 7,
+        "pares_disjuntos": 21,
+        "intersecante": false,
+        "secuencia_grados": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          8,
+          8
+        ]
+      },
+      "tiempo_s": 54.9
+    }
+  ],
+  "falsadores_16_encontrados": [],
+  "n_falsadores_16": 0,
+  "indeterminados": [],
+  "n_indeterminados": 0,
+  "resumen_complementos": [
+    {
+      "clase": 0,
+      "tau": 4,
+      "tau_3": 7,
+      "pares_disjuntos": 19,
+      "intersecante": false,
+      "secuencia_grados": [
+        6,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "clase": 1,
+      "tau": 3,
+      "tau_3": 7,
+      "pares_disjuntos": 21,
+      "intersecante": false,
+      "secuencia_grados": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "clase": 2,
+      "tau": 4,
+      "tau_3": 7,
+      "pares_disjuntos": 18,
+      "intersecante": false,
+      "secuencia_grados": [
+        6,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "clase": 3,
+      "tau": 4,
+      "tau_3": 7,
+      "pares_disjuntos": 20,
+      "intersecante": false,
+      "secuencia_grados": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        9
+      ]
+    },
+    {
+      "clase": 4,
+      "tau": 4,
+      "tau_3": 7,
+      "pares_disjuntos": 20,
+      "intersecante": false,
+      "secuencia_grados": [
+        6,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "clase": 5,
+      "tau": 3,
+      "tau_3": 7,
+      "pares_disjuntos": 21,
+      "intersecante": false,
+      "secuencia_grados": [
+        6,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "clase": 6,
+      "tau": 4,
+      "tau_3": 7,
+      "pares_disjuntos": 19,
+      "intersecante": false,
+      "secuencia_grados": [
+        6,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "clase": 7,
+      "tau": 3,
+      "tau_3": 7,
+      "pares_disjuntos": 21,
+      "intersecante": false,
+      "secuencia_grados": [
+        6,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "clase": 8,
+      "tau": 3,
+      "tau_3": 7,
+      "pares_disjuntos": 19,
+      "intersecante": false,
+      "secuencia_grados": [
+        6,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "clase": 9,
+      "tau": 3,
+      "tau_3": 7,
+      "pares_disjuntos": 21,
+      "intersecante": false,
+      "secuencia_grados": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8
+      ]
+    }
+  ],
+  "nota_complemento": "E^c 3-uniforme, 17 triples en n=7: tau_3=7 constante en las 10 clases"
+}

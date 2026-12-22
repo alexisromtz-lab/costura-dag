@@ -1,0 +1,1780 @@
+{
+  "objetos": {
+    "biplano_2_11_5_2": [
+      [
+        1,
+        3,
+        4,
+        5,
+        9
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        10
+      ],
+      [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      [
+        2,
+        5,
+        7,
+        8,
+        9
+      ],
+      [
+        3,
+        6,
+        8,
+        9,
+        10
+      ],
+      [
+        0,
+        4,
+        7,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        5,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        6,
+        9
+      ],
+      [
+        1,
+        2,
+        3,
+        7,
+        10
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        8
+      ]
+    ],
+    "fano_2_7_3_1": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ]
+    ],
+    "biplano_2_7_4_2": [
+      [
+        0,
+        1,
+        2,
+        5
+      ],
+      [
+        0,
+        1,
+        4,
+        6
+      ],
+      [
+        0,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        5,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        6
+      ],
+      [
+        1,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        5,
+        6
+      ]
+    ],
+    "PG2_3_lineas": [
+      [
+        1,
+        4,
+        7,
+        10
+      ],
+      [
+        0,
+        4,
+        5,
+        6
+      ],
+      [
+        3,
+        4,
+        9,
+        11
+      ],
+      [
+        2,
+        4,
+        8,
+        12
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        6,
+        9,
+        12
+      ],
+      [
+        1,
+        5,
+        8,
+        11
+      ],
+      [
+        0,
+        10,
+        11,
+        12
+      ],
+      [
+        3,
+        6,
+        8,
+        10
+      ],
+      [
+        2,
+        5,
+        9,
+        10
+      ],
+      [
+        0,
+        7,
+        8,
+        9
+      ],
+      [
+        2,
+        6,
+        7,
+        11
+      ],
+      [
+        3,
+        5,
+        7,
+        12
+      ]
+    ],
+    "corta2_bpl": [
+      [
+        2,
+        55
+      ]
+    ],
+    "arcos4_bpl": [],
+    "s_bloqueante_4": [
+      3,
+      4,
+      5,
+      9
+    ],
+    "max_bloques_cubiertos_por_3_puntos": 10
+  },
+  "perfiles": {
+    "bpl": {
+      "label": "biplano 2-(11,5,2)",
+      "n": 11,
+      "k": 5,
+      "m": 11,
+      "rows": [
+        {
+          "t": 1,
+          "tau": 4,
+          "lp_ceil": 3,
+          "gap": 1,
+          "w": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "t": 2,
+          "tau": 5,
+          "lp_ceil": 5,
+          "gap": 0,
+          "w": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "t": 3,
+          "tau": 8,
+          "lp_ceil": 7,
+          "gap": 1,
+          "w": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 4,
+          "tau": 10,
+          "lp_ceil": 9,
+          "gap": 1,
+          "w": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 5,
+          "tau": 11,
+          "lp_ceil": 11,
+          "gap": 0,
+          "w": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 6,
+          "tau": 15,
+          "lp_ceil": 14,
+          "gap": 1,
+          "w": [
+            2,
+            1,
+            1,
+            1,
+            2,
+            0,
+            0,
+            3,
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "t": 7,
+          "tau": 16,
+          "lp_ceil": 16,
+          "gap": 0,
+          "w": [
+            1,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "t": 8,
+          "tau": 19,
+          "lp_ceil": 18,
+          "gap": 1,
+          "w": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "t": 9,
+          "tau": 21,
+          "lp_ceil": 20,
+          "gap": 1,
+          "w": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 10,
+          "tau": 22,
+          "lp_ceil": 22,
+          "gap": 0,
+          "w": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 11,
+          "tau": 26,
+          "lp_ceil": 25,
+          "gap": 1,
+          "w": [
+            1,
+            4,
+            1,
+            4,
+            4,
+            4,
+            1,
+            1,
+            1,
+            4,
+            1
+          ]
+        },
+        {
+          "t": 12,
+          "tau": 27,
+          "lp_ceil": 27,
+          "gap": 0,
+          "w": [
+            2,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "t": 13,
+          "tau": 30,
+          "lp_ceil": 29,
+          "gap": 1,
+          "w": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "t": 14,
+          "tau": 32,
+          "lp_ceil": 31,
+          "gap": 1,
+          "w": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "t": 15,
+          "tau": 33,
+          "lp_ceil": 33,
+          "gap": 0,
+          "w": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "t": 16,
+          "tau": 37,
+          "lp_ceil": 36,
+          "gap": 1,
+          "w": [
+            3,
+            3,
+            5,
+            2,
+            4,
+            4,
+            5,
+            2,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "t": 17,
+          "tau": 38,
+          "lp_ceil": 38,
+          "gap": 0,
+          "w": [
+            3,
+            4,
+            4,
+            4,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "t": 18,
+          "tau": 41,
+          "lp_ceil": 40,
+          "gap": 1,
+          "w": [
+            4,
+            3,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "t": 19,
+          "tau": 43,
+          "lp_ceil": 42,
+          "gap": 1,
+          "w": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "t": 20,
+          "tau": 44,
+          "lp_ceil": 44,
+          "gap": 0,
+          "w": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "t": 21,
+          "tau": 48,
+          "lp_ceil": 47,
+          "gap": 1,
+          "w": [
+            6,
+            3,
+            3,
+            6,
+            3,
+            6,
+            6,
+            6,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "t": 22,
+          "tau": 49,
+          "lp_ceil": 49,
+          "gap": 0,
+          "w": [
+            4,
+            5,
+            5,
+            5,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            5
+          ]
+        },
+        {
+          "t": 23,
+          "tau": 52,
+          "lp_ceil": 51,
+          "gap": 1,
+          "w": [
+            4,
+            5,
+            5,
+            5,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        {
+          "t": 24,
+          "tau": 54,
+          "lp_ceil": 53,
+          "gap": 1,
+          "w": [
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        {
+          "t": 25,
+          "tau": 55,
+          "lp_ceil": 55,
+          "gap": 0,
+          "w": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    "fano": {
+      "label": "Fano 2-(7,3,1)",
+      "n": 7,
+      "k": 3,
+      "m": 7,
+      "rows": [
+        {
+          "t": 1,
+          "tau": 3,
+          "lp_ceil": 3,
+          "gap": 0,
+          "w": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "t": 2,
+          "tau": 6,
+          "lp_ceil": 5,
+          "gap": 1,
+          "w": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 3,
+          "tau": 7,
+          "lp_ceil": 7,
+          "gap": 0,
+          "w": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 4,
+          "tau": 10,
+          "lp_ceil": 10,
+          "gap": 0,
+          "w": [
+            1,
+            1,
+            2,
+            2,
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "t": 5,
+          "tau": 13,
+          "lp_ceil": 12,
+          "gap": 1,
+          "w": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 6,
+          "tau": 14,
+          "lp_ceil": 14,
+          "gap": 0,
+          "w": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 7,
+          "tau": 17,
+          "lp_ceil": 17,
+          "gap": 0,
+          "w": [
+            2,
+            2,
+            3,
+            3,
+            2,
+            3,
+            2
+          ]
+        },
+        {
+          "t": 8,
+          "tau": 20,
+          "lp_ceil": 19,
+          "gap": 1,
+          "w": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "t": 9,
+          "tau": 21,
+          "lp_ceil": 21,
+          "gap": 0,
+          "w": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "t": 10,
+          "tau": 24,
+          "lp_ceil": 24,
+          "gap": 0,
+          "w": [
+            3,
+            3,
+            4,
+            4,
+            3,
+            4,
+            3
+          ]
+        },
+        {
+          "t": 11,
+          "tau": 27,
+          "lp_ceil": 26,
+          "gap": 1,
+          "w": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "t": 12,
+          "tau": 28,
+          "lp_ceil": 28,
+          "gap": 0,
+          "w": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    "b7": {
+      "label": "biplano 2-(7,4,2)",
+      "n": 7,
+      "k": 4,
+      "m": 7,
+      "rows": [
+        {
+          "t": 1,
+          "tau": 3,
+          "lp_ceil": 2,
+          "gap": 1,
+          "w": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "t": 2,
+          "tau": 4,
+          "lp_ceil": 4,
+          "gap": 0,
+          "w": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 3,
+          "tau": 6,
+          "lp_ceil": 6,
+          "gap": 0,
+          "w": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 4,
+          "tau": 7,
+          "lp_ceil": 7,
+          "gap": 0,
+          "w": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 5,
+          "tau": 10,
+          "lp_ceil": 9,
+          "gap": 1,
+          "w": [
+            1,
+            2,
+            0,
+            2,
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "t": 6,
+          "tau": 11,
+          "lp_ceil": 11,
+          "gap": 0,
+          "w": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 7,
+          "tau": 13,
+          "lp_ceil": 13,
+          "gap": 0,
+          "w": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 8,
+          "tau": 14,
+          "lp_ceil": 14,
+          "gap": 0,
+          "w": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 9,
+          "tau": 17,
+          "lp_ceil": 16,
+          "gap": 1,
+          "w": [
+            2,
+            3,
+            1,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "t": 10,
+          "tau": 18,
+          "lp_ceil": 18,
+          "gap": 0,
+          "w": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 11,
+          "tau": 20,
+          "lp_ceil": 20,
+          "gap": 0,
+          "w": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "t": 12,
+          "tau": 21,
+          "lp_ceil": 21,
+          "gap": 0,
+          "w": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    "pg3": {
+      "label": "PG(2,3) lineas 2-(13,4,1)",
+      "n": 13,
+      "k": 4,
+      "m": 13,
+      "rows": [
+        {
+          "t": 1,
+          "tau": 4,
+          "lp_ceil": 4,
+          "gap": 0,
+          "w": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "t": 2,
+          "tau": 8,
+          "lp_ceil": 7,
+          "gap": 1,
+          "w": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 3,
+          "tau": 12,
+          "lp_ceil": 10,
+          "gap": 2,
+          "w": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "t": 4,
+          "tau": 13,
+          "lp_ceil": 13,
+          "gap": 0,
+          "w": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 5,
+          "tau": 17,
+          "lp_ceil": 17,
+          "gap": 0,
+          "w": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "t": 6,
+          "tau": 21,
+          "lp_ceil": 20,
+          "gap": 1,
+          "w": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 7,
+          "tau": 25,
+          "lp_ceil": 23,
+          "gap": 2,
+          "w": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 8,
+          "tau": 26,
+          "lp_ceil": 26,
+          "gap": 0,
+          "w": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "t": 9,
+          "tau": 30,
+          "lp_ceil": 30,
+          "gap": 0,
+          "w": [
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "t": 10,
+          "tau": 34,
+          "lp_ceil": 33,
+          "gap": 1,
+          "w": [
+            2,
+            4,
+            2,
+            2,
+            2,
+            4,
+            2,
+            2,
+            4,
+            2,
+            2,
+            4,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "deriva": {
+    "bpl": [
+      {
+        "t": 1,
+        "t_k": 6,
+        "tau_t": 4,
+        "tau_tk": 15,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 2,
+        "t_k": 7,
+        "tau_t": 5,
+        "tau_tk": 16,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 3,
+        "t_k": 8,
+        "tau_t": 8,
+        "tau_tk": 19,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 4,
+        "t_k": 9,
+        "tau_t": 10,
+        "tau_tk": 21,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 5,
+        "t_k": 10,
+        "tau_t": 11,
+        "tau_tk": 22,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 6,
+        "t_k": 11,
+        "tau_t": 15,
+        "tau_tk": 26,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 7,
+        "t_k": 12,
+        "tau_t": 16,
+        "tau_tk": 27,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 8,
+        "t_k": 13,
+        "tau_t": 19,
+        "tau_tk": 30,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 9,
+        "t_k": 14,
+        "tau_t": 21,
+        "tau_tk": 32,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 10,
+        "t_k": 15,
+        "tau_t": 22,
+        "tau_tk": 33,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 11,
+        "t_k": 16,
+        "tau_t": 26,
+        "tau_tk": 37,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 12,
+        "t_k": 17,
+        "tau_t": 27,
+        "tau_tk": 38,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 13,
+        "t_k": 18,
+        "tau_t": 30,
+        "tau_tk": 41,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 14,
+        "t_k": 19,
+        "tau_t": 32,
+        "tau_tk": 43,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 15,
+        "t_k": 20,
+        "tau_t": 33,
+        "tau_tk": 44,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 16,
+        "t_k": 21,
+        "tau_t": 37,
+        "tau_tk": 48,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 17,
+        "t_k": 22,
+        "tau_t": 38,
+        "tau_tk": 49,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 18,
+        "t_k": 23,
+        "tau_t": 41,
+        "tau_tk": 52,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 19,
+        "t_k": 24,
+        "tau_t": 43,
+        "tau_tk": 54,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      },
+      {
+        "t": 20,
+        "t_k": 25,
+        "tau_t": 44,
+        "tau_tk": 55,
+        "delta": 11,
+        "deriva_esperada": 11,
+        "cumple": true
+      }
+    ],
+    "fano": [
+      {
+        "t": 1,
+        "t_k": 4,
+        "tau_t": 3,
+        "tau_tk": 10,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 2,
+        "t_k": 5,
+        "tau_t": 6,
+        "tau_tk": 13,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 3,
+        "t_k": 6,
+        "tau_t": 7,
+        "tau_tk": 14,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 4,
+        "t_k": 7,
+        "tau_t": 10,
+        "tau_tk": 17,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 5,
+        "t_k": 8,
+        "tau_t": 13,
+        "tau_tk": 20,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 6,
+        "t_k": 9,
+        "tau_t": 14,
+        "tau_tk": 21,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 7,
+        "t_k": 10,
+        "tau_t": 17,
+        "tau_tk": 24,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 8,
+        "t_k": 11,
+        "tau_t": 20,
+        "tau_tk": 27,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 9,
+        "t_k": 12,
+        "tau_t": 21,
+        "tau_tk": 28,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      }
+    ],
+    "b7": [
+      {
+        "t": 1,
+        "t_k": 5,
+        "tau_t": 3,
+        "tau_tk": 10,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 2,
+        "t_k": 6,
+        "tau_t": 4,
+        "tau_tk": 11,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 3,
+        "t_k": 7,
+        "tau_t": 6,
+        "tau_tk": 13,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 4,
+        "t_k": 8,
+        "tau_t": 7,
+        "tau_tk": 14,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 5,
+        "t_k": 9,
+        "tau_t": 10,
+        "tau_tk": 17,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 6,
+        "t_k": 10,
+        "tau_t": 11,
+        "tau_tk": 18,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 7,
+        "t_k": 11,
+        "tau_t": 13,
+        "tau_tk": 20,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      },
+      {
+        "t": 8,
+        "t_k": 12,
+        "tau_t": 14,
+        "tau_tk": 21,
+        "delta": 7,
+        "deriva_esperada": 7,
+        "cumple": true
+      }
+    ],
+    "pg3": [
+      {
+        "t": 1,
+        "t_k": 5,
+        "tau_t": 4,
+        "tau_tk": 17,
+        "delta": 13,
+        "deriva_esperada": 13,
+        "cumple": true
+      },
+      {
+        "t": 2,
+        "t_k": 6,
+        "tau_t": 8,
+        "tau_tk": 21,
+        "delta": 13,
+        "deriva_esperada": 13,
+        "cumple": true
+      },
+      {
+        "t": 3,
+        "t_k": 7,
+        "tau_t": 12,
+        "tau_tk": 25,
+        "delta": 13,
+        "deriva_esperada": 13,
+        "cumple": true
+      },
+      {
+        "t": 4,
+        "t_k": 8,
+        "tau_t": 13,
+        "tau_tk": 26,
+        "delta": 13,
+        "deriva_esperada": 13,
+        "cumple": true
+      },
+      {
+        "t": 5,
+        "t_k": 9,
+        "tau_t": 17,
+        "tau_tk": 30,
+        "delta": 13,
+        "deriva_esperada": 13,
+        "cumple": true
+      },
+      {
+        "t": 6,
+        "t_k": 10,
+        "tau_t": 21,
+        "tau_tk": 34,
+        "delta": 13,
+        "deriva_esperada": 13,
+        "cumple": true
+      }
+    ]
+  },
+  "gaps_periodicos": {
+    "bpl_mod5": [
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "fano_mod3": [
+      0,
+      1,
+      0
+    ],
+    "b7_mod4": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pg3_mod4": [
+      0,
+      1,
+      2,
+      0
+    ]
+  },
+  "verificaciones": {
+    "deriva_bpl_t1_20": true,
+    "deriva_fano_t1_9": true,
+    "deriva_b7_t1_8": true,
+    "deriva_pg3_t1_6": true,
+    "gap_periodico_k": true,
+    "arcos4_bpl": 0
+  },
+  "teoria": {
+    "cota_superior_siempre": "tau_{t+k}(E) <= tau_t(E)+v (w -> w+1)",
+    "cota_lp_regular": "tau_t(E) >= ceil(v*t/k) si E es r-regular con m bloques (m*k=v*r => m/r=v/k)",
+    "equivalencia_deriva": "tau_{t+k}=tau_t+v <=> existe optimo de t+k con todas las coordenadas >=1",
+    "leccion": "la cota LP no cierra la igualdad: el gap de integralidad g_t debe ser periodico mod k"
+  },
+  "conclusiones": [
+    "El candidato a falsador 2-(11,5,2) NO rompe la deriva: tau_{t+5}=tau_t+11 en t=1..20.",
+    "El gap de integralidad es periodico de periodo k=5: [1,0,1,1,0] (bpl), [0,1,2,0] (PG(2,3)).",
+    "La prueba por dualidad LP propuesta es incompleta: fija el residuo fraccionario pero no el gap entero.",
+    "No hay 4-arco en el biplano (0 de C(11,4)=330); t=6 se alcanza con 1+indicador de un bloqueante de 4 puntos."
+  ]
+}

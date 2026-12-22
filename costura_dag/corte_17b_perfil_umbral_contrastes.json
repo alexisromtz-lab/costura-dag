@@ -1,0 +1,547 @@
+{
+  "invariante": "perfil umbral t -> (tau_t(E), tau_t(E^c), suma, B_t, delta_t)",
+  "formulas_n4_k2": {
+    "matching": "tau_t=2t (autodual)",
+    "triangle": "tau_t=ceil(3t/2)",
+    "estrella_complemento": "tau_t=t",
+    "K4_2": "tau_t=t+2*ceil(t/2)",
+    "contraste": "tau_1(matching)=tau_1(triangle)=2; tau_2=4 vs 3"
+  },
+  "formulas_n6_k3": {
+    "E6": "tau_t=tau_t(K6^3)-[t=1 mod3], tau_t(K6^3)=t+3*ceil(t/3) (autodual)",
+    "K5_3_en6": "tau_t=t+2*ceil(t/3)",
+    "complemento_K5_3_en6": "tau_t=t (todas las ternas contienen el vertice 5)",
+    "K6_3": "tau_t=t+3*ceil(t/3) (autodual)",
+    "contraste": "tau_1(E6)=tau_1(K5^3_en6)=3; tau_2=5 vs 4; tau_3=6 vs 5"
+  },
+  "familias": {
+    "matching": {
+      "n": 4,
+      "k": 2,
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 2,
+          "tau_t_Ec": 2,
+          "suma": 4,
+          "tau_t_K": 3,
+          "B_t": 6,
+          "delta_t": 2
+        },
+        {
+          "t": 2,
+          "tau_t_E": 4,
+          "tau_t_Ec": 4,
+          "suma": 8,
+          "tau_t_K": 4,
+          "B_t": 8,
+          "delta_t": 0
+        },
+        {
+          "t": 3,
+          "tau_t_E": 6,
+          "tau_t_Ec": 6,
+          "suma": 12,
+          "tau_t_K": 7,
+          "B_t": 14,
+          "delta_t": 2
+        },
+        {
+          "t": 4,
+          "tau_t_E": 8,
+          "tau_t_Ec": 8,
+          "suma": 16,
+          "tau_t_K": 8,
+          "B_t": 16,
+          "delta_t": 0
+        },
+        {
+          "t": 5,
+          "tau_t_E": 10,
+          "tau_t_Ec": 10,
+          "suma": 20,
+          "tau_t_K": 11,
+          "B_t": 22,
+          "delta_t": 2
+        },
+        {
+          "t": 6,
+          "tau_t_E": 12,
+          "tau_t_Ec": 12,
+          "suma": 24,
+          "tau_t_K": 12,
+          "B_t": 24,
+          "delta_t": 0
+        },
+        {
+          "t": 7,
+          "tau_t_E": 14,
+          "tau_t_Ec": 14,
+          "suma": 28,
+          "tau_t_K": 15,
+          "B_t": 30,
+          "delta_t": 2
+        },
+        {
+          "t": 8,
+          "tau_t_E": 16,
+          "tau_t_Ec": 16,
+          "suma": 32,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 0
+        },
+        {
+          "t": 9,
+          "tau_t_E": 18,
+          "tau_t_Ec": 18,
+          "suma": 36,
+          "tau_t_K": 19,
+          "B_t": 38,
+          "delta_t": 2
+        }
+      ]
+    },
+    "triangle": {
+      "n": 4,
+      "k": 2,
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 2,
+          "tau_t_Ec": 1,
+          "suma": 3,
+          "tau_t_K": 3,
+          "B_t": 6,
+          "delta_t": 3
+        },
+        {
+          "t": 2,
+          "tau_t_E": 3,
+          "tau_t_Ec": 2,
+          "suma": 5,
+          "tau_t_K": 4,
+          "B_t": 8,
+          "delta_t": 3
+        },
+        {
+          "t": 3,
+          "tau_t_E": 5,
+          "tau_t_Ec": 3,
+          "suma": 8,
+          "tau_t_K": 7,
+          "B_t": 14,
+          "delta_t": 6
+        },
+        {
+          "t": 4,
+          "tau_t_E": 6,
+          "tau_t_Ec": 4,
+          "suma": 10,
+          "tau_t_K": 8,
+          "B_t": 16,
+          "delta_t": 6
+        },
+        {
+          "t": 5,
+          "tau_t_E": 8,
+          "tau_t_Ec": 5,
+          "suma": 13,
+          "tau_t_K": 11,
+          "B_t": 22,
+          "delta_t": 9
+        },
+        {
+          "t": 6,
+          "tau_t_E": 9,
+          "tau_t_Ec": 6,
+          "suma": 15,
+          "tau_t_K": 12,
+          "B_t": 24,
+          "delta_t": 9
+        },
+        {
+          "t": 7,
+          "tau_t_E": 11,
+          "tau_t_Ec": 7,
+          "suma": 18,
+          "tau_t_K": 15,
+          "B_t": 30,
+          "delta_t": 12
+        },
+        {
+          "t": 8,
+          "tau_t_E": 12,
+          "tau_t_Ec": 8,
+          "suma": 20,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 12
+        },
+        {
+          "t": 9,
+          "tau_t_E": 14,
+          "tau_t_Ec": 9,
+          "suma": 23,
+          "tau_t_K": 19,
+          "B_t": 38,
+          "delta_t": 15
+        }
+      ]
+    },
+    "K4_2": {
+      "n": 4,
+      "k": 2,
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 3,
+          "tau_t_Ec": 3,
+          "suma": 6,
+          "tau_t_K": 3,
+          "B_t": 6,
+          "delta_t": 0
+        },
+        {
+          "t": 2,
+          "tau_t_E": 4,
+          "tau_t_Ec": 4,
+          "suma": 8,
+          "tau_t_K": 4,
+          "B_t": 8,
+          "delta_t": 0
+        },
+        {
+          "t": 3,
+          "tau_t_E": 7,
+          "tau_t_Ec": 7,
+          "suma": 14,
+          "tau_t_K": 7,
+          "B_t": 14,
+          "delta_t": 0
+        },
+        {
+          "t": 4,
+          "tau_t_E": 8,
+          "tau_t_Ec": 8,
+          "suma": 16,
+          "tau_t_K": 8,
+          "B_t": 16,
+          "delta_t": 0
+        },
+        {
+          "t": 5,
+          "tau_t_E": 11,
+          "tau_t_Ec": 11,
+          "suma": 22,
+          "tau_t_K": 11,
+          "B_t": 22,
+          "delta_t": 0
+        },
+        {
+          "t": 6,
+          "tau_t_E": 12,
+          "tau_t_Ec": 12,
+          "suma": 24,
+          "tau_t_K": 12,
+          "B_t": 24,
+          "delta_t": 0
+        },
+        {
+          "t": 7,
+          "tau_t_E": 15,
+          "tau_t_Ec": 15,
+          "suma": 30,
+          "tau_t_K": 15,
+          "B_t": 30,
+          "delta_t": 0
+        },
+        {
+          "t": 8,
+          "tau_t_E": 16,
+          "tau_t_Ec": 16,
+          "suma": 32,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 0
+        },
+        {
+          "t": 9,
+          "tau_t_E": 19,
+          "tau_t_Ec": 19,
+          "suma": 38,
+          "tau_t_K": 19,
+          "B_t": 38,
+          "delta_t": 0
+        }
+      ]
+    },
+    "E6": {
+      "n": 6,
+      "k": 3,
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 3,
+          "tau_t_Ec": 3,
+          "suma": 6,
+          "tau_t_K": 4,
+          "B_t": 8,
+          "delta_t": 2
+        },
+        {
+          "t": 2,
+          "tau_t_E": 5,
+          "tau_t_Ec": 5,
+          "suma": 10,
+          "tau_t_K": 5,
+          "B_t": 10,
+          "delta_t": 0
+        },
+        {
+          "t": 3,
+          "tau_t_E": 6,
+          "tau_t_Ec": 6,
+          "suma": 12,
+          "tau_t_K": 6,
+          "B_t": 12,
+          "delta_t": 0
+        },
+        {
+          "t": 4,
+          "tau_t_E": 9,
+          "tau_t_Ec": 9,
+          "suma": 18,
+          "tau_t_K": 10,
+          "B_t": 20,
+          "delta_t": 2
+        },
+        {
+          "t": 5,
+          "tau_t_E": 11,
+          "tau_t_Ec": 11,
+          "suma": 22,
+          "tau_t_K": 11,
+          "B_t": 22,
+          "delta_t": 0
+        },
+        {
+          "t": 6,
+          "tau_t_E": 12,
+          "tau_t_Ec": 12,
+          "suma": 24,
+          "tau_t_K": 12,
+          "B_t": 24,
+          "delta_t": 0
+        },
+        {
+          "t": 7,
+          "tau_t_E": 15,
+          "tau_t_Ec": 15,
+          "suma": 30,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 2
+        },
+        {
+          "t": 8,
+          "tau_t_E": 17,
+          "tau_t_Ec": 17,
+          "suma": 34,
+          "tau_t_K": 17,
+          "B_t": 34,
+          "delta_t": 0
+        },
+        {
+          "t": 9,
+          "tau_t_E": 18,
+          "tau_t_Ec": 18,
+          "suma": 36,
+          "tau_t_K": 18,
+          "B_t": 36,
+          "delta_t": 0
+        }
+      ]
+    },
+    "K5_3_en6": {
+      "n": 6,
+      "k": 3,
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 3,
+          "tau_t_Ec": 1,
+          "suma": 4,
+          "tau_t_K": 4,
+          "B_t": 8,
+          "delta_t": 4
+        },
+        {
+          "t": 2,
+          "tau_t_E": 4,
+          "tau_t_Ec": 2,
+          "suma": 6,
+          "tau_t_K": 5,
+          "B_t": 10,
+          "delta_t": 4
+        },
+        {
+          "t": 3,
+          "tau_t_E": 5,
+          "tau_t_Ec": 3,
+          "suma": 8,
+          "tau_t_K": 6,
+          "B_t": 12,
+          "delta_t": 4
+        },
+        {
+          "t": 4,
+          "tau_t_E": 8,
+          "tau_t_Ec": 4,
+          "suma": 12,
+          "tau_t_K": 10,
+          "B_t": 20,
+          "delta_t": 8
+        },
+        {
+          "t": 5,
+          "tau_t_E": 9,
+          "tau_t_Ec": 5,
+          "suma": 14,
+          "tau_t_K": 11,
+          "B_t": 22,
+          "delta_t": 8
+        },
+        {
+          "t": 6,
+          "tau_t_E": 10,
+          "tau_t_Ec": 6,
+          "suma": 16,
+          "tau_t_K": 12,
+          "B_t": 24,
+          "delta_t": 8
+        },
+        {
+          "t": 7,
+          "tau_t_E": 13,
+          "tau_t_Ec": 7,
+          "suma": 20,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 12
+        },
+        {
+          "t": 8,
+          "tau_t_E": 14,
+          "tau_t_Ec": 8,
+          "suma": 22,
+          "tau_t_K": 17,
+          "B_t": 34,
+          "delta_t": 12
+        },
+        {
+          "t": 9,
+          "tau_t_E": 15,
+          "tau_t_Ec": 9,
+          "suma": 24,
+          "tau_t_K": 18,
+          "B_t": 36,
+          "delta_t": 12
+        }
+      ]
+    },
+    "K6_3": {
+      "n": 6,
+      "k": 3,
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 4,
+          "tau_t_Ec": 4,
+          "suma": 8,
+          "tau_t_K": 4,
+          "B_t": 8,
+          "delta_t": 0
+        },
+        {
+          "t": 2,
+          "tau_t_E": 5,
+          "tau_t_Ec": 5,
+          "suma": 10,
+          "tau_t_K": 5,
+          "B_t": 10,
+          "delta_t": 0
+        },
+        {
+          "t": 3,
+          "tau_t_E": 6,
+          "tau_t_Ec": 6,
+          "suma": 12,
+          "tau_t_K": 6,
+          "B_t": 12,
+          "delta_t": 0
+        },
+        {
+          "t": 4,
+          "tau_t_E": 10,
+          "tau_t_Ec": 10,
+          "suma": 20,
+          "tau_t_K": 10,
+          "B_t": 20,
+          "delta_t": 0
+        },
+        {
+          "t": 5,
+          "tau_t_E": 11,
+          "tau_t_Ec": 11,
+          "suma": 22,
+          "tau_t_K": 11,
+          "B_t": 22,
+          "delta_t": 0
+        },
+        {
+          "t": 6,
+          "tau_t_E": 12,
+          "tau_t_Ec": 12,
+          "suma": 24,
+          "tau_t_K": 12,
+          "B_t": 24,
+          "delta_t": 0
+        },
+        {
+          "t": 7,
+          "tau_t_E": 16,
+          "tau_t_Ec": 16,
+          "suma": 32,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 0
+        },
+        {
+          "t": 8,
+          "tau_t_E": 17,
+          "tau_t_Ec": 17,
+          "suma": 34,
+          "tau_t_K": 17,
+          "B_t": 34,
+          "delta_t": 0
+        },
+        {
+          "t": 9,
+          "tau_t_E": 18,
+          "tau_t_Ec": 18,
+          "suma": 36,
+          "tau_t_K": 18,
+          "B_t": 36,
+          "delta_t": 0
+        }
+      ]
+    }
+  },
+  "lecturas": [
+    "El perfil umbral orientado (tau_t(E),tau_t(E^c)) separa familias con el mismo (n,k,tau_1,tau_1^c): matching vs triangulo en n=4; E6 vs K5^3 embebido en n=6.",
+    "La simetria de complemento conserva la suma tau_t(E)+tau_t(E^c) (triangulo y estrella son duales) pero no el perfil orientado.",
+    "Se obtienen formulas cerradas exactas para las tres familias 2-uniformes en n=4 y para E6/K5^3/K6^3 en n=6 (verificadas t=1..9).",
+    "El perfil umbral se confirma como invariante fino de familia: codifica estructura de diseno mas alla del transversal minimo."
+  ]
+}

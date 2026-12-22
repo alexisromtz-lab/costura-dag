@@ -1,0 +1,516 @@
+{
+ "corte": "30c",
+ "fecha": "2026-12-21T13:33:28",
+ "teoremas": {
+  "banda": "Para k<=n<=2k-1: tau_box(K_n^k)=2n-2k+1; por tanto z(n,n;k,k)=n^2-(2n-2k+1)",
+  "diagonal": "Para n=2k: tau_box(K_{2k}^k)=3k+1; z(2k,2k;k,k)=4k^2-3k-1",
+  "prueba_banda": {
+   "cota": "filas ordenadas d1<=...<=dn; toda k-tupla une >=n-k+1=>d1+...+dk>=n-k+1=>d_k>=1 (n>=k)=>filas k+1..n suman >=n-k=>total>=2n-2k+1",
+   "construccion": "w=2n-2k+1 filas singleton en columnas distintas + e=2k-n-1 filas vacias; toda k-tupla contiene >=k-e=n-k+1 singletons"
+  },
+  "prueba_diagonal": {
+   "cota": "toda k-tupla une >=k+1 => d_k>=2 => total>= (k+1)+2k=3k+1",
+   "construccion": "k+1 aristas de C_{k+1} + k-1 singletons"
+  }
+ },
+ "verificacion_banda": [
+  {
+   "k": 2,
+   "n": 2,
+   "tau_formula": 1,
+   "filas_singleton": 1,
+   "filas_vacias": 1,
+   "union_min_k_filas": 1,
+   "umbral": 1,
+   "ok": true
+  },
+  {
+   "k": 2,
+   "n": 3,
+   "tau_formula": 3,
+   "filas_singleton": 3,
+   "filas_vacias": 0,
+   "union_min_k_filas": 2,
+   "umbral": 2,
+   "ok": true
+  },
+  {
+   "k": 3,
+   "n": 3,
+   "tau_formula": 1,
+   "filas_singleton": 1,
+   "filas_vacias": 2,
+   "union_min_k_filas": 1,
+   "umbral": 1,
+   "ok": true
+  },
+  {
+   "k": 3,
+   "n": 4,
+   "tau_formula": 3,
+   "filas_singleton": 3,
+   "filas_vacias": 1,
+   "union_min_k_filas": 2,
+   "umbral": 2,
+   "ok": true
+  },
+  {
+   "k": 3,
+   "n": 5,
+   "tau_formula": 5,
+   "filas_singleton": 5,
+   "filas_vacias": 0,
+   "union_min_k_filas": 3,
+   "umbral": 3,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 4,
+   "tau_formula": 1,
+   "filas_singleton": 1,
+   "filas_vacias": 3,
+   "union_min_k_filas": 1,
+   "umbral": 1,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 5,
+   "tau_formula": 3,
+   "filas_singleton": 3,
+   "filas_vacias": 2,
+   "union_min_k_filas": 2,
+   "umbral": 2,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 6,
+   "tau_formula": 5,
+   "filas_singleton": 5,
+   "filas_vacias": 1,
+   "union_min_k_filas": 3,
+   "umbral": 3,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 7,
+   "tau_formula": 7,
+   "filas_singleton": 7,
+   "filas_vacias": 0,
+   "union_min_k_filas": 4,
+   "umbral": 4,
+   "ok": true
+  },
+  {
+   "k": 5,
+   "n": 5,
+   "tau_formula": 1,
+   "filas_singleton": 1,
+   "filas_vacias": 4,
+   "union_min_k_filas": 1,
+   "umbral": 1,
+   "ok": true
+  },
+  {
+   "k": 5,
+   "n": 6,
+   "tau_formula": 3,
+   "filas_singleton": 3,
+   "filas_vacias": 3,
+   "union_min_k_filas": 2,
+   "umbral": 2,
+   "ok": true
+  },
+  {
+   "k": 5,
+   "n": 7,
+   "tau_formula": 5,
+   "filas_singleton": 5,
+   "filas_vacias": 2,
+   "union_min_k_filas": 3,
+   "umbral": 3,
+   "ok": true
+  },
+  {
+   "k": 5,
+   "n": 8,
+   "tau_formula": 7,
+   "filas_singleton": 7,
+   "filas_vacias": 1,
+   "union_min_k_filas": 4,
+   "umbral": 4,
+   "ok": true
+  },
+  {
+   "k": 5,
+   "n": 9,
+   "tau_formula": 9,
+   "filas_singleton": 9,
+   "filas_vacias": 0,
+   "union_min_k_filas": 5,
+   "umbral": 5,
+   "ok": true
+  },
+  {
+   "k": 6,
+   "n": 6,
+   "tau_formula": 1,
+   "filas_singleton": 1,
+   "filas_vacias": 5,
+   "union_min_k_filas": 1,
+   "umbral": 1,
+   "ok": true
+  },
+  {
+   "k": 6,
+   "n": 7,
+   "tau_formula": 3,
+   "filas_singleton": 3,
+   "filas_vacias": 4,
+   "union_min_k_filas": 2,
+   "umbral": 2,
+   "ok": true
+  },
+  {
+   "k": 6,
+   "n": 8,
+   "tau_formula": 5,
+   "filas_singleton": 5,
+   "filas_vacias": 3,
+   "union_min_k_filas": 3,
+   "umbral": 3,
+   "ok": true
+  },
+  {
+   "k": 6,
+   "n": 9,
+   "tau_formula": 7,
+   "filas_singleton": 7,
+   "filas_vacias": 2,
+   "union_min_k_filas": 4,
+   "umbral": 4,
+   "ok": true
+  },
+  {
+   "k": 6,
+   "n": 10,
+   "tau_formula": 9,
+   "filas_singleton": 9,
+   "filas_vacias": 1,
+   "union_min_k_filas": 5,
+   "umbral": 5,
+   "ok": true
+  },
+  {
+   "k": 6,
+   "n": 11,
+   "tau_formula": 11,
+   "filas_singleton": 11,
+   "filas_vacias": 0,
+   "union_min_k_filas": 6,
+   "umbral": 6,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "n": 7,
+   "tau_formula": 1,
+   "filas_singleton": 1,
+   "filas_vacias": 6,
+   "union_min_k_filas": 1,
+   "umbral": 1,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "n": 8,
+   "tau_formula": 3,
+   "filas_singleton": 3,
+   "filas_vacias": 5,
+   "union_min_k_filas": 2,
+   "umbral": 2,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "n": 9,
+   "tau_formula": 5,
+   "filas_singleton": 5,
+   "filas_vacias": 4,
+   "union_min_k_filas": 3,
+   "umbral": 3,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "n": 10,
+   "tau_formula": 7,
+   "filas_singleton": 7,
+   "filas_vacias": 3,
+   "union_min_k_filas": 4,
+   "umbral": 4,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "n": 11,
+   "tau_formula": 9,
+   "filas_singleton": 9,
+   "filas_vacias": 2,
+   "union_min_k_filas": 5,
+   "umbral": 5,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "n": 12,
+   "tau_formula": 11,
+   "filas_singleton": 11,
+   "filas_vacias": 1,
+   "union_min_k_filas": 6,
+   "umbral": 6,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "n": 13,
+   "tau_formula": 13,
+   "filas_singleton": 13,
+   "filas_vacias": 0,
+   "union_min_k_filas": 7,
+   "umbral": 7,
+   "ok": true
+  }
+ ],
+ "verificacion_diagonal": [
+  {
+   "k": 2,
+   "n": 4,
+   "tau_formula": 7,
+   "union_min_k_filas": 3,
+   "umbral": 3,
+   "ok": true
+  },
+  {
+   "k": 3,
+   "n": 6,
+   "tau_formula": 10,
+   "union_min_k_filas": 4,
+   "umbral": 4,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 8,
+   "tau_formula": 13,
+   "union_min_k_filas": 5,
+   "umbral": 5,
+   "ok": true
+  },
+  {
+   "k": 5,
+   "n": 10,
+   "tau_formula": 16,
+   "union_min_k_filas": 6,
+   "umbral": 6,
+   "ok": true
+  },
+  {
+   "k": 6,
+   "n": 12,
+   "tau_formula": 19,
+   "union_min_k_filas": 7,
+   "umbral": 7,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "n": 14,
+   "tau_formula": 22,
+   "union_min_k_filas": 8,
+   "umbral": 8,
+   "ok": true
+  },
+  {
+   "k": 8,
+   "n": 16,
+   "tau_formula": 25,
+   "union_min_k_filas": 9,
+   "umbral": 9,
+   "ok": true
+  }
+ ],
+ "coincidencias_15a": [
+  {
+   "k": 2,
+   "n": 3,
+   "tau_15a": 3,
+   "pred": 3,
+   "ok": true
+  },
+  {
+   "k": 2,
+   "n": 4,
+   "tau_15a": 7,
+   "pred": 7,
+   "ok": true
+  },
+  {
+   "k": 3,
+   "n": 4,
+   "tau_15a": 3,
+   "pred": 3,
+   "ok": true
+  },
+  {
+   "k": 3,
+   "n": 5,
+   "tau_15a": 5,
+   "pred": 5,
+   "ok": true
+  },
+  {
+   "k": 3,
+   "n": 6,
+   "tau_15a": 10,
+   "pred": 10,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 4,
+   "tau_15a": 1,
+   "pred": 1,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 5,
+   "tau_15a": 3,
+   "pred": 3,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 6,
+   "tau_15a": 5,
+   "pred": 5,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 7,
+   "tau_15a": 7,
+   "pred": 7,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "n": 8,
+   "tau_15a": 13,
+   "pred": 13,
+   "ok": true
+  }
+ ],
+ "nuevos_exactos": {
+  "z(5,5;5,5)": 24,
+  "z(7,7;4,4)": 42,
+  "z(8,8;5,5)": 57,
+  "z(9,9;5,5)": 72,
+  "z(10,10;5,5)": 84,
+  "z(11,11;6,6)": 110,
+  "z(12,12;6,6)": 125
+ },
+ "tabla_compacta": {
+  "k=2": {
+   "n=2": {
+    "tau": 1,
+    "z": 3
+   },
+   "n=3": {
+    "tau": 3,
+    "z": 6
+   },
+   "n=4": {
+    "tau": 7,
+    "z": 9
+   }
+  },
+  "k=3": {
+   "n=3": {
+    "tau": 1,
+    "z": 8
+   },
+   "n=4": {
+    "tau": 3,
+    "z": 13
+   },
+   "n=5": {
+    "tau": 5,
+    "z": 20
+   },
+   "n=6": {
+    "tau": 10,
+    "z": 26
+   }
+  },
+  "k=4": {
+   "n=4": {
+    "tau": 1,
+    "z": 15
+   },
+   "n=5": {
+    "tau": 3,
+    "z": 22
+   },
+   "n=6": {
+    "tau": 5,
+    "z": 31
+   },
+   "n=7": {
+    "tau": 7,
+    "z": 42
+   },
+   "n=8": {
+    "tau": 13,
+    "z": 51
+   }
+  },
+  "k=5": {
+   "n=5": {
+    "tau": 1,
+    "z": 24
+   },
+   "n=6": {
+    "tau": 3,
+    "z": 33
+   },
+   "n=7": {
+    "tau": 5,
+    "z": 44
+   },
+   "n=8": {
+    "tau": 7,
+    "z": 57
+   },
+   "n=9": {
+    "tau": 9,
+    "z": 72
+   },
+   "n=10": {
+    "tau": 16,
+    "z": 84
+   }
+  }
+ },
+ "conclusiones": [
+  "La frontera k<=n<=2k ya es exacta salvo el caso n=2k que tiene su propia ley 3k+1; no hace falta MILP en toda esa banda.",
+  "Para k<=n<=2k-1, tau_box=2n-2k+1: construccion por singletons y filas vacias, cota por perfiles de fila.",
+  "El cierre n=2k de 29c se integra como la otra pieza de una familia completa; nuevos valores: z(11,11;6,6)=110, z(12,12;6,6)=125, z(9,9;5,5)=72.",
+  "La frontera abierta inmediata es n>=2k+1 (por ejemplo n=11,k=5; n=9,k=4 ya exacto 61 por casco aparte) y n=2k+2."
+ ],
+ "tiempo_s": 0.03
+}

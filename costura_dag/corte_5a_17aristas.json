@@ -1,0 +1,569 @@
+{
+  "total_A3_unicos": 35,
+  "D3_alcanzados": 0,
+  "D2_alcanzados": 35,
+  "D1_alcanzados": 0,
+  "D0": 0,
+  "resultados": [
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        0,
+        1,
+        4
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        0,
+        1,
+        5
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        0,
+        2,
+        3
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        0,
+        2,
+        4
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        0,
+        2,
+        5
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        0,
+        3,
+        4
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        0,
+        3,
+        5
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        0,
+        4,
+        5
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        1,
+        2,
+        3
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        1,
+        2,
+        4
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        1,
+        2,
+        5
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        1,
+        3,
+        4
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        1,
+        3,
+        5
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        1,
+        4,
+        5
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        2,
+        3,
+        4
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        2,
+        3,
+        5
+      ],
+      "A3_size": 17,
+      "N": 13,
+      "m": 17,
+      "zeros": 7,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        2,
+        4,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n14_18aristas",
+      "triple_eliminado": [
+        3,
+        4,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        0,
+        1,
+        4
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        0,
+        1,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        0,
+        2,
+        3
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        0,
+        2,
+        4
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        0,
+        2,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        0,
+        3,
+        4
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        0,
+        3,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        0,
+        4,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        1,
+        2,
+        3
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        1,
+        2,
+        4
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        1,
+        2,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        1,
+        3,
+        4
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        1,
+        3,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        1,
+        4,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        2,
+        3,
+        4
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        2,
+        3,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    },
+    {
+      "base": "n15_18aristas",
+      "triple_eliminado": [
+        2,
+        4,
+        5
+      ],
+      "A3_size": 17,
+      "N": 14,
+      "m": 17,
+      "zeros": 8,
+      "tau": 3,
+      "tau_t": 6,
+      "tau_box": 8,
+      "D": 2
+    }
+  ]
+}

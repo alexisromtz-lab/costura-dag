@@ -1,0 +1,347 @@
+{
+  "familia": {
+    "k2_n4": {
+      "k": 2,
+      "n": 4,
+      "naive_LB": 2,
+      "schoenheim": 2,
+      "m_min": 2,
+      "n_cubrimientos_etiquetados": 3,
+      "n_orbits": 1,
+      "orbita_tamanos": [
+        3
+      ],
+      "aut_representante": 8,
+      "cubrimiento_rep": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "metricas": {
+        "m": 2,
+        "tau": 2,
+        "tau_3": 6,
+        "tau_3_c": 6,
+        "suma_dual": 12,
+        "B_techo": 14,
+        "delta": 2,
+        "tau_box": 4,
+        "D": -2,
+        "W_star_n": 16,
+        "W_star_patrones": {
+          "(2, 2, 1, 1)": 4,
+          "(3, 2, 1, 0)": 8,
+          "(3, 3, 0, 0)": 4
+        },
+        "E_list": [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "k3_n6": {
+      "k": 3,
+      "n": 6,
+      "naive_LB": 5,
+      "schoenheim": 6,
+      "n_cubrimientos_m5": 0,
+      "n_cubrimientos_m6": 30,
+      "m_min": 6,
+      "n_orbits": 1,
+      "orbita_tamanos": [
+        30
+      ],
+      "aut_representante": 24,
+      "aut_order_dist": {
+        "1": 1,
+        "2": 7,
+        "3": 8,
+        "6": 8
+      },
+      "aut_nota": "orden 24; distribucion 1:1,2:7,3:8,6:8 => C2 x A4 (no S4)",
+      "pares_repetidos": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "estructura": "3 pares disjuntos (matching); cada triple = par_i + uno de los dos vertices del par siguiente en un 3-ciclo",
+      "cubrimiento_rep": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "E_isomorfa_a_cubrimiento": true,
+      "metricas": {
+        "m": 6,
+        "tau": 3,
+        "tau_3": 6,
+        "tau_3_c": 6,
+        "suma_dual": 12,
+        "B_techo": 12,
+        "delta": 0,
+        "tau_box": 6,
+        "D": 0,
+        "W_star_n": 1,
+        "W_star_patrones": {
+          "(1, 1, 1, 1, 1, 1)": 1
+        },
+        "E_list": [
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    "k4_n8": {
+      "k": 4,
+      "n": 8,
+      "naive_LB": 14,
+      "schoenheim": 14,
+      "m_min": 14,
+      "SQS8_exacto": true,
+      "complemento_cerrado": true,
+      "aut_representante": 1344,
+      "aut_sec": 0.88,
+      "nota_unicidad": "SQS(8) es unico salvo isomorfismo (AG(3,2)); Aut=AGL(3,2), orden 1344",
+      "metricas": {
+        "m": 14,
+        "tau": 4,
+        "tau_3": 7,
+        "tau_3_c": 7,
+        "suma_dual": 14,
+        "B_techo": 14,
+        "delta": 0,
+        "tau_box": 8,
+        "D": 1,
+        "W_star_n": 8,
+        "W_star_patrones": {
+          "(1, 1, 1, 1, 1, 1, 1, 0)": 8
+        },
+        "E_list": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            6,
+            7
+          ],
+          [
+            0,
+            2,
+            4,
+            7
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            7
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            2,
+            5,
+            7
+          ],
+          [
+            1,
+            3,
+            4,
+            7
+          ],
+          [
+            1,
+            3,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "lecturas": [
+    "n=2k es la linea autodual k <-> n-k: la rigidez tau=k tiene minimo el numero de cubrimiento C(2k,k,k-1) (Schonheim), no la cota ingenua.",
+    "La obstruccion de Steiner aparece en k=3 (S(2,3,6) no existe: exceso 1, minimo 6, unico objeto con Aut de orden 24 (C2 x A4) y estructura de 3-ciclo de pares) y desaparece en k=4 (SQS(8)=AG(3,2) existe: minimo 14, Aut 1344).",
+    "tau3(E) satura el techo individual n-k+3 en los tres minimos (k=3: 6=n; k=4: 7=n-1), y la suma dual satura n+6 (k=3 y k=4: 12 y 14=delta 0); en k=2 el umbral 3>k=2 da caso degenerado (suma 12 < B=14).",
+    "El espectro W* separa familias: K8^4 y E14 comparten |W*|=8 y patron (0,1^7), pero D=6 vs 1 (tau_box 13 vs 8); el par (W*, tau_box, D) es el invariante emparejado de la familia.",
+    "D crece con k en los minimos (D=-2,0,1 para k=2,3,4) y senala el desajuste entre cubrimiento 3-fold y caja transversal."
+  ],
+  "Wstar_K84": {
+    "tau_3": 7,
+    "W_star_n": 8,
+    "W_star_patrones": {
+      "(1, 1, 1, 1, 1, 1, 1, 0)": 8
+    }
+  },
+  "tabla_familia": [
+    {
+      "k": 2,
+      "n": 4,
+      "m_naive": 2,
+      "schoenheim": 2,
+      "m_min": 2,
+      "tau": 2,
+      "tau_3": 6,
+      "tau_3_c": 6,
+      "suma_dual": 12,
+      "B_techo": 14,
+      "delta": 2,
+      "tau_box": 4,
+      "D": -2,
+      "W_star_n": 16
+    },
+    {
+      "k": 3,
+      "n": 6,
+      "m_naive": 5,
+      "schoenheim": 6,
+      "m_min": 6,
+      "tau": 3,
+      "tau_3": 6,
+      "tau_3_c": 6,
+      "suma_dual": 12,
+      "B_techo": 12,
+      "delta": 0,
+      "tau_box": 6,
+      "D": 0,
+      "W_star_n": 1
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "m_naive": 14,
+      "schoenheim": 14,
+      "m_min": 14,
+      "tau": 4,
+      "tau_3": 7,
+      "tau_3_c": 7,
+      "suma_dual": 14,
+      "B_techo": 14,
+      "delta": 0,
+      "tau_box": 8,
+      "D": 1,
+      "W_star_n": 8
+    }
+  ]
+}

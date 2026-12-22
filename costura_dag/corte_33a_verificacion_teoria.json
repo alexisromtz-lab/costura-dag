@@ -1,0 +1,186 @@
+{
+ "corte": "33a",
+ "fecha": "2026-12-21T15:29:29",
+ "z7_testigo": {
+  "puntos": [
+   0,
+   3,
+   6,
+   10,
+   13,
+   17,
+   20,
+   23,
+   25,
+   38,
+   39,
+   51,
+   53
+  ],
+  "rectas": [
+   0,
+   3,
+   7,
+   9,
+   13,
+   17,
+   20,
+   30,
+   35,
+   45,
+   48,
+   52,
+   56
+  ],
+  "verificado_sin_incidencias": true,
+  "espectro_todas_rectas": {
+   "0": 13,
+   "1": 2,
+   "2": 24,
+   "3": 18
+  },
+  "espectro_rectas_T": {
+   "0": 13
+  },
+  "espectro_rectas_fuera_de_T": {
+   "1": 2,
+   "2": 24,
+   "3": 18
+  },
+  "promedio_rectas_fuera_de_T": 2.3636,
+  "max_colineal_m": 3,
+  "estabilizador_PGL3_7_de_S_y_T": 6,
+  "estabilizador_PGL3_7_de_S_sola": 6,
+  "autos_muestra": [
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "paley_identidades": {
+  "31": {
+   "p": 31,
+   "k": 15,
+   "lambda": 7,
+   "g_lambda": 0,
+   "g_k": 0,
+   "g_kmenos1": 1,
+   "g_lambda_eq0": true,
+   "g_k_eq0": true,
+   "g_kmenos1_eq1": true,
+   "ceil_v_lam_over_k": 15,
+   "tau_lambda": 15,
+   "tau_k": 31,
+   "tau_kmenos1": 30
+  },
+  "19": {
+   "p": 19,
+   "k": 9,
+   "lambda": 4,
+   "g_lambda": 0,
+   "g_k": 0,
+   "g_kmenos1": 1,
+   "g_lambda_eq0": true,
+   "g_k_eq0": true,
+   "g_kmenos1_eq1": true
+  },
+  "23": {
+   "p": 23,
+   "k": 11,
+   "lambda": 5,
+   "g_lambda": 0,
+   "g_k": 0,
+   "g_kmenos1": 1,
+   "g_lambda_eq0": true,
+   "g_k_eq0": true,
+   "g_kmenos1_eq1": true
+  }
+ },
+ "cotas_espectrales": {
+  "2": {
+   "n": 7,
+   "d": 3,
+   "spectral_float": 2.2426,
+   "spectral_floor": 2,
+   "cauchy_float": 2.2426,
+   "cauchy_floor": 2
+  },
+  "3": {
+   "n": 13,
+   "d": 4,
+   "spectral_float": 3.9282,
+   "spectral_floor": 3,
+   "cauchy_float": 3.9282,
+   "cauchy_floor": 3
+  },
+  "4": {
+   "n": 21,
+   "d": 5,
+   "spectral_float": 6.0,
+   "spectral_floor": 6,
+   "cauchy_float": 6.0,
+   "cauchy_floor": 6
+  },
+  "5": {
+   "n": 31,
+   "d": 6,
+   "spectral_float": 8.4164,
+   "spectral_floor": 8,
+   "cauchy_float": 8.4164,
+   "cauchy_floor": 8
+  },
+  "7": {
+   "n": 57,
+   "d": 8,
+   "spectral_float": 14.166,
+   "spectral_floor": 14,
+   "cauchy_float": 14.166,
+   "cauchy_floor": 14
+  },
+  "8": {
+   "n": 73,
+   "d": 9,
+   "spectral_float": 17.4558,
+   "spectral_floor": 17,
+   "cauchy_float": 17.4558,
+   "cauchy_floor": 17
+  },
+  "9": {
+   "n": 91,
+   "d": 10,
+   "spectral_float": 21.0,
+   "spectral_floor": 21,
+   "cauchy_float": 21.0,
+   "cauchy_floor": 21
+  },
+  "q9_equality": {
+   "s": 21,
+   "n": 91,
+   "q": 9,
+   "s(q+1)/(n-s)": 3.0,
+   "es_entero_3": true,
+   "conclusion": "s=21 exige (21,3)-arco maximal en PG(2,9); BBM lo excluye (q impar Desarguesiano)"
+  }
+ },
+ "conclusiones": [
+  "g_lambda=0 y g_k=0 son universales en todo 2-(v,k,lambda) simetrico (prueba en nota).",
+  "g_{k-1}=1 vale en Paley 2-(2k+1,k,(k-1)/2) y se verifica en 19,23,31.",
+  "El testigo Z7 tiene max colineal m y estabilizador medidos exactamente.",
+  "s=21 en Z9 Desarguesiano queda excluido: igualdad espectral fuerza (21,3)-arco maximal, prohibido por BBM (q impar)."
+ ],
+ "tiempo_total_s": 3.71
+}

@@ -1,0 +1,471 @@
+{
+ "corte": "32a",
+ "fecha": "2026-12-21T14:52:45",
+ "problema": "z(11,11;5,5) = 121 - w, B=1-Z, toda 5-tupla de filas de B une >=7 columnas",
+ "perfiles_w_le_22": {
+  "19": {
+   "num": 2,
+   "perfiles": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ]
+   ]
+  },
+  "20": {
+   "num": 4,
+   "perfiles": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0
+    ],
+    [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ]
+   ]
+  },
+  "21": {
+   "num": 7,
+   "perfiles": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0
+    ],
+    [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ],
+    [
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ]
+   ]
+  },
+  "22": {
+   "num": 12,
+   "perfiles": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ],
+    [
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0
+    ],
+    [
+     4,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ],
+    [
+     5,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ]
+   ]
+  }
+ },
+ "obstrucciones": {
+  "w=19:2,2,2,2,2,2,2,2,1,1,1": "2^9,1,0: vacia+singleton+3 aristas da suma 7 -> 5 soportes disjuntos; toda terna de las 9 aristas disjunta y ajena al singleton: 9*2+1=19>11",
+  "w=19:2,2,2,2,2,2,2,2,2,1,0": "2^8,1^3: 2 aristas+3 singletons da suma 7 -> toda pareja de las 8 aristas disjunta y ajena a los 3 singletons: 8*2+3=19>11",
+  "w=20:2,2,2,2,2,2,2,2,2,1,1": "3,2^8,1,0: vacia+singleton+3 aristas da suma 7 -> toda terna de las 8 aristas disjunta y ajena al singleton: 8*2+1=17>11",
+  "w=20:2,2,2,2,2,2,2,2,2,2,0": "2^10,0: vacia+4 aristas exige toda 4-tupla de aristas cubra >=7; no hay aristas repetidas (dos repetidas+2 aristas cubririan <=6) y sin 3 aristas conexas en una componente; componentes simples de <=2 aristas dan max 7 aristas <10",
+  "w=20:3,2,2,2,2,2,2,2,1,1,1": "3,2^7,1^3: 2 aristas+3 singletons da suma 7 -> 7 aristas disjuntas y ajenas a 3 singletons: 7*2+3=17>11",
+  "w=20:3,2,2,2,2,2,2,2,2,1,0": "2^9,1^2: 3 aristas+2 singletons obliga toda 3-tupla de aristas a cubrir >=5; sin aristas repetidas ni componente de 3 aristas conexas; max 7 aristas <9",
+  "w=21:2,2,2,2,2,2,2,2,2,2,1": "4,2^8,1,0: vacia+singleton+3 aristas da suma 7 -> toda terna de las 8 aristas disjunta y ajena al singleton: 8*2+1=17>11",
+  "w=21:3,2,2,2,2,2,2,2,2,1,1": "3,3,2^7,1,0: vacia+singleton+3 aristas -> toda terna de las 7 aristas disjunta y ajena al singleton: 7*2+1=15>11",
+  "w=21:3,2,2,2,2,2,2,2,2,2,0": "3,2^9,0: vacia+4 aristas cubre >=7; sin aristas repetidas (2 repetidas+2 aristas cubren <=6) ni componente de 3 aristas conexas; componentes simples de <=2 aristas dan max 7 aristas <9",
+  "w=21:3,3,2,2,2,2,2,2,1,1,1": "4,2^7,1^3: 2 aristas+3 singletons da suma 7 -> 7 aristas disjuntas y ajenas a 3 singletons: 7*2+3=17>11",
+  "w=21:3,3,2,2,2,2,2,2,2,1,0": "3,3,2^6,1^3: 2 aristas+3 singletons da suma 7 -> 6 aristas disjuntas y ajenas a 3 singletons: 6*2+3=15>11",
+  "w=21:4,2,2,2,2,2,2,2,1,1,1": "3,2^8,1^2: 3 aristas+2 singletons obliga toda 3-tupla de aristas a cubrir >=5; sin aristas repetidas ni componente de 3 aristas conexas; max 7 aristas <8",
+  "w=21:4,2,2,2,2,2,2,2,2,1,0": "2^10,1: 4 aristas+singleton exige toda 4-tupla de aristas >=6; aristas repetidas imposibles (dos repetidas+2 aristas forzarian 8 aristas disjuntas ajenas a la pareja: 18 columnas). Si hay 3 aristas conexas T, toda otra arista es disjunta de V(T), |V(T)|=4, el singleton queda fuera de todo, y las otras 7 aristas viven en 6 vertices con toda 4-tupla cubriendo los 6; cada vertice tendria grado >=4 -> 2*7>=24 imposible. Sin componente de 3 aristas conexas, max 7 aristas <10",
+  "w=22:2,2,2,2,2,2,2,2,2,2,2": "5,2^8,1,0: vacia+singleton+3 aristas da suma 7 -> 8 aristas disjuntas y ajenas al singleton: 17>11",
+  "w=22:3,2,2,2,2,2,2,2,2,2,1": "4,3,2^7,1,0: vacia+singleton+3 aristas da suma 7 -> 7 aristas disjuntas y ajenas al singleton: 15>11",
+  "w=22:3,3,2,2,2,2,2,2,2,1,1": "3,3,3,2^6,1,0: vacia+singleton+3 aristas da suma 7 -> 6 aristas disjuntas y ajenas al singleton: 13>11",
+  "w=22:3,3,2,2,2,2,2,2,2,2,0": "4,2^9,0: vacia+4 aristas cubre >=7; sin aristas repetidas ni componente de 3 aristas conexas; max 7 aristas <9",
+  "w=22:3,3,3,2,2,2,2,2,1,1,1": "3,3,2^8,0: vacia+4 aristas cubre >=7; sin aristas repetidas ni componente de 3 aristas conexas; max 7 aristas <8",
+  "w=22:3,3,3,2,2,2,2,2,2,1,0": "5,2^7,1^3: 2 aristas+3 singletons da suma 7 -> 7 aristas disjuntas y ajenas a 3 singletons: 17>11",
+  "w=22:4,2,2,2,2,2,2,2,2,1,1": "4,3,2^6,1^3: 2 aristas+3 singletons da suma 7 -> 6 aristas disjuntas y ajenas a 3 singletons: 15>11",
+  "w=22:4,2,2,2,2,2,2,2,2,2,0": "3,3,3,2^5,1^3: 2 aristas+3 singletons da suma 7 -> 5 aristas disjuntas y ajenas a 3 singletons: 13>11",
+  "w=22:4,3,2,2,2,2,2,2,1,1,1": "4,2^8,1^2: 3 aristas+2 singletons obliga toda 3-tupla de aristas a cubrir >=5; sin repetidas ni componente de 3 aristas conexas; max 7 aristas <8",
+  "w=22:4,3,2,2,2,2,2,2,2,1,0": "3,3,2^7,1^2: 3 aristas+2 singletons obliga toda 3-tupla de aristas a cubrir >=5; grafo simple de 7 aristas tiene como unica posibilidad 3 P3 + K2 (11 vertices); las 3 aristas P3_i+K2 cubren 5 vertices y los 2 singletons deben evitar P3_i+K2 para cada i -> interseccion de complements vacia",
+  "w=22:5,2,2,2,2,2,2,2,1,1,1": "3,2^9,1: 4 aristas+singleton cubre >=6; sin aristas repetidas (dos repetidas+2 aristas forzarian 7 aristas disjuntas ajenas a la pareja: 16 columnas). Si hay 3 aristas conexas T, las otras 6 son disjuntas de V(T), |V(T)|=4, el singleton es columna inutil, y las 6 aristas restantes viven en 6 vertices con toda 4-tupla cubriendo los 6; cada vertice grado >=3 -> 2*6>=18 imposible. Sin componente de 3 aristas conexas, max 7 aristas <9",
+  "w=22:5,2,2,2,2,2,2,2,2,1,0": "2^11: toda 5-tupla de aristas cubre >=7. Una arista no puede repetirse 3 veces; dos soportes repetidos son imposibles (2+2 copias+1 arista cubre <=6). Sin repeticiones: grafo simple de 11 aristas; toda componente tiene <=4 aristas (5 aristas conexas cubren <=6) y una componente de 4 aristas debe tener 5 vertices (si no, 4+1 arista cubre <=6); particiones de 11 con partes <=4 y minimos (4:5, 3:3, 2:3, 1:2) dan >=12 vertices salvo ninguna <=11. Con una arista repetida (grafo simple H de 10 aristas): toda componente <=4 aristas y 4 aristas exigen 5 vertices; las unicas particiones con <=11 vertices son 4+3+3 (arbol5v + 2 triangulos) o 3+3+3+1 (3 triangulos + arista), ambas violan 5 aristas (3 aristas de un triangulo + 2 de otro cubren 6<7)"
+ },
+ "cota_inferior_w": 23,
+ "testigo_w23": {
+  "mascaras_hex": [
+   "0208",
+   "0103",
+   "0020",
+   "00c0",
+   "0108",
+   "0211",
+   "0150",
+   "0410",
+   "0402",
+   "0004",
+   "0081"
+  ],
+  "filas_sets": [
+   [
+    3,
+    9
+   ],
+   [
+    0,
+    1,
+    8
+   ],
+   [
+    5
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    0,
+    4,
+    9
+   ],
+   [
+    4,
+    6,
+    8
+   ],
+   [
+    4,
+    10
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    2
+   ],
+   [
+    0,
+    7
+   ]
+  ],
+  "perfil_filas": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ],
+  "union_min_5_filas": 7,
+  "min_unos_Z_caja_5x5": 14
+ },
+ "exacto": {
+  "tau_box_K11_5": 23,
+  "z_11_11_5_5": 98
+ },
+ "hipotesis_H32a": {
+  "formula_frontera_n_2k_mas_1": "tau_box(K_{2k+1}^k)=3k+8 y z(2k+1,2k+1;k,k)=4k^2+k-7 para k>=4",
+  "datos": "k=4 (n=9): tau=20,z=61; k=5 (n=11): tau=23,z=98; k=3 (n=7) es excepcion: tau=16,z=33 frente a 17,32"
+ },
+ "conclusiones": [
+  "Los 25 perfiles necesarios con w<=22 (2 de w19,4 de w20,7 de w21,12 de w22) son imposibles; luego w>=23.",
+  "El testigo w=23 verifica w<=23 y por tanto tau_box(K_11^5)=23, z(11,11;5,5)=98 exacto.",
+  "Se confirma H31a y se alinea la frontera n=2k+1 con 3k+8 para k=4,5; falta probar el caso general o encontrar la primera excepcion k>=6."
+ ],
+ "tiempo_s": 8.43
+}

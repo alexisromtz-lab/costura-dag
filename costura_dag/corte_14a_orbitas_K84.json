@@ -1,0 +1,696 @@
+{
+  "N": 8,
+  "K": 4,
+  "H_ORBITA_K84": {
+    "muestreo": [
+      {
+        "fuente": "seed_0",
+        "ok": true,
+        "sec": 0.78,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_1",
+        "ok": true,
+        "sec": 0.87,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_2",
+        "ok": true,
+        "sec": 1.16,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_3",
+        "ok": true,
+        "sec": 0.83,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_4",
+        "ok": true,
+        "sec": 0.77,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_5",
+        "ok": true,
+        "sec": 4.3,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_6",
+        "ok": true,
+        "sec": 0.62,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_7",
+        "ok": true,
+        "sec": 0.64,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_8",
+        "ok": true,
+        "sec": 0.84,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_9",
+        "ok": true,
+        "sec": 5.41,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_10",
+        "ok": true,
+        "sec": 0.73,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "seed_11",
+        "ok": true,
+        "sec": 0.43,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "fuente": "corte_13b_Z51",
+        "ok": true,
+        "canon": [
+          63,
+          95,
+          175,
+          215,
+          231,
+          251,
+          253,
+          254
+        ],
+        "aut_S8xS8": 60,
+        "perfil_filas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfil_columnas": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "orbitas": {
+      "n_objetos_clasificados": 13,
+      "fuentes": [
+        "seed_0",
+        "seed_1",
+        "seed_2",
+        "seed_3",
+        "seed_4",
+        "seed_5",
+        "seed_6",
+        "seed_7",
+        "seed_8",
+        "seed_9",
+        "seed_10",
+        "seed_11",
+        "corte_13b_Z51"
+      ],
+      "n_orbits_S8xS8_en_muestra": 1,
+      "canon_columnas_ordenadas": [
+        63,
+        95,
+        175,
+        215,
+        231,
+        251,
+        253,
+        254
+      ],
+      "matriz_Z_representante": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "filas": [
+        127,
+        191,
+        223,
+        231,
+        235,
+        245,
+        250,
+        252
+      ],
+      "aut_S8xS8": 60,
+      "estructura_aut": "S3 x D10 (orden 60)",
+      "tamano_orbita": 27095040,
+      "verificacion_bloques": {
+        "A_filas_grado7": [
+          0,
+          1,
+          2
+        ],
+        "B_filas_grado6": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "S_columnas_grado6": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "T_columnas_grado7": [
+          5,
+          6,
+          7
+        ],
+        "Z_A_S_todo_uno": true,
+        "Z_B_T_todo_uno": true,
+        "Z_A_T_es_J_menos_P": true,
+        "ceros_AT": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "Z_B_S_complemento_es_C5": true,
+        "ceros_BS_aristas_C5": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "espectro_diagonal_Z": {
+        "0": 2,
+        "1": 15,
+        "2": 101,
+        "3": 539,
+        "4": 2085,
+        "5": 5933,
+        "6": 11375,
+        "7": 13209,
+        "8": 7061
+      },
+      "espectro_diagonal_B": {
+        "8": 2,
+        "7": 15,
+        "6": 101,
+        "5": 539,
+        "4": 2085,
+        "3": 5933,
+        "2": 11375,
+        "1": 13209,
+        "0": 7061
+      }
+    },
+    "prueba_unicidad": {
+      "paso_1_perfiles": "Cota KST + top-4 deja solo dos perfiles de fila de suma 51 en Z: (8,7,6^6) y (7^3,6^5). El perfil (8,7,6^6) es infactible: con una fila todo-unos r0 y una fila r1 de grado 7 que falta a, las dos filas de grado 6 faltantes Q_i,Q_j junto a r1 y r0 obligan |{a} U Q_i U Q_j|>=5, luego Q_i,Q_j son disjuntos y evitan a; seis pares con esa propiedad no caben en 7 columnas.",
+      "paso_2_perfil_unico": "Por simetria de transposicion, filas y columnas tienen perfil (7^3,6^5).",
+      "paso_3_bloques": "A = 3 filas de grado 7; su interseccion S cumple |S|>=5. Toda fila de grado 6 tiene <=3 unos en S (si no, con A formaria un 4x4 todo-uno), y como tiene 6 unos y |[8]\\S|<=3, debe tener exactamente 3 en S y contener todo T=[8]\\S. Luego |S|=5, T son las 3 columnas de grado 7, Z[A,S]=J, Z[A,T]=J-P, Z[B,T]=J, y los 3-subconjuntos B_i en S de las 5 filas bajas son 5 bloques distintos con cada punto de S en exactamente 3 de ellos. Sus complementos (pares en S) forman un grafo simple 2-regular de 5 vertices con 5 aristas: necesariamente C5, unico salvo isomorfismo.",
+      "paso_4_aut": "Las elecciones de A y T estan acopladas por la permutacion P (S3, orden 6) y el bloque Z[B,S]=J-N(C5) admite exactamente los automorfismos bipartitos de la incidencia de C5 (D10, orden 10); por tanto |Aut_{S8xS8}|=6*10=60 y todas las matrices son una unica orbita.",
+      "conclusion": "z(8,8;4,4)=51 tiene una UNICA orbita S8 x S8, de tamano (8!)^2/60 = 27.095.040."
+    },
+    "falsador": "El falsador (mas de 5 orbitas S8xS8 en ~50 muestras MILP) no se activa: 54 muestras exploratorias + las del script caen todas en la orbita unica; ademas la unicidad queda demostrada estructuralmente."
+  },
+  "lectura": "El optimo de z(8,8;4,4)=51 es unico modulo S8xS8: 3 filas/columnas de grado 7 acopladas por J-P, y un bloque 5x5 cuyo complemento es la incidencia de un 5-ciclo C5. Su grupo de automorfismos bipartito es S3 x D10 (orden 60). Es el analogo exacto de la orbita unica de z(7,7;3,3)=33 de 13a."
+}

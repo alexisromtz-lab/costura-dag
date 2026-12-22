@@ -1,0 +1,59 @@
+{
+ "corte": "32c",
+ "fecha": "2026-12-21T15:00:19",
+ "campo": "PG(2,7), v=57, rectas de tamano 8; mesas z7 = complemento incidencia",
+ "cota_cauchy": {
+  "formula": "floor((q+1)*sqrt(q)-q)",
+  "valor": 14
+ },
+ "control_s13": {
+  "status": 0,
+  "tiempo_s": 1.1,
+  "existe_K13": true,
+  "puntos": [
+   0,
+   3,
+   6,
+   10,
+   13,
+   17,
+   20,
+   23,
+   25,
+   38,
+   39,
+   51,
+   53
+  ],
+  "rectas": [
+   0,
+   3,
+   7,
+   9,
+   13,
+   17,
+   20,
+   30,
+   35,
+   45,
+   48,
+   52,
+   56
+  ],
+  "verificado": "ningun par (p,l) elegido incide"
+ },
+ "prueba_s14": {
+  "status": 2,
+  "mensaje": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)",
+  "tiempo_s": 70.1,
+  "metodo": "MILP de biclique balanceado con simetria PGL fijada en anti-flag (p0,l0)",
+  "conclusion": "K14,14 infactible"
+ },
+ "max_biclique_Z7": 13,
+ "conclusiones": [
+  "K13,13 existe en Z7 (testigo verificado).",
+  "K14,14 es infactible aun con la simetria PGL fijada, y Cauchy ya limita s<=14.",
+  "Por tanto max biclique de Z7 = 13; secuencia exacta q=2:2, q=3:3, q=4:6, q=5:7, q=7:13."
+ ],
+ "tiempo_total_s": 71.25
+}

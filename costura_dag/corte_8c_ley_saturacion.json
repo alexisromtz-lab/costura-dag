@@ -1,0 +1,324 @@
+{
+  "conjetura": "tau_3(E U {S}) = min(9, tau_3(E) + max(0, 3 - m(S))), m(S)=max_{w in W*(E)} w(S)",
+  "cota_universal": "tau_3 <= 9 cuando tau = 3 (transversal T de tamano 3, pesos 3 en T)",
+  "testigos": [
+    {
+      "nombre": "E7_tau3_7_unico",
+      "N": 11,
+      "m_aristas": 15,
+      "tau_3_base": 7,
+      "cubrimientos_optimos": [
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "subconjuntos_probados": 2047,
+      "violaciones": 0,
+      "ejemplos_violacion": [],
+      "distribucion_por_m": [
+        {
+          "m": 0,
+          "tau3": 9,
+          "cuenta": 31
+        },
+        {
+          "m": 1,
+          "tau3": 9,
+          "cuenta": 160
+        },
+        {
+          "m": 2,
+          "tau3": 8,
+          "cuenta": 352
+        },
+        {
+          "m": 3,
+          "tau3": 7,
+          "cuenta": 480
+        },
+        {
+          "m": 4,
+          "tau3": 7,
+          "cuenta": 480
+        },
+        {
+          "m": 5,
+          "tau3": 7,
+          "cuenta": 352
+        },
+        {
+          "m": 6,
+          "tau3": 7,
+          "cuenta": 160
+        },
+        {
+          "m": 7,
+          "tau3": 7,
+          "cuenta": 32
+        }
+      ]
+    },
+    {
+      "nombre": "E8_tau3_8_cinco",
+      "N": 11,
+      "m_aristas": 16,
+      "tau_3_base": 8,
+      "cubrimientos_optimos": [
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "subconjuntos_probados": 2047,
+      "violaciones": 0,
+      "ejemplos_violacion": [],
+      "distribucion_por_m": [
+        {
+          "m": 0,
+          "tau3": 9,
+          "cuenta": 1
+        },
+        {
+          "m": 1,
+          "tau3": 9,
+          "cuenta": 40
+        },
+        {
+          "m": 2,
+          "tau3": 9,
+          "cuenta": 170
+        },
+        {
+          "m": 3,
+          "tau3": 8,
+          "cuenta": 352
+        },
+        {
+          "m": 4,
+          "tau3": 8,
+          "cuenta": 470
+        },
+        {
+          "m": 5,
+          "tau3": 8,
+          "cuenta": 472
+        },
+        {
+          "m": 6,
+          "tau3": 8,
+          "cuenta": 350
+        },
+        {
+          "m": 7,
+          "tau3": 8,
+          "cuenta": 160
+        },
+        {
+          "m": 8,
+          "tau3": 8,
+          "cuenta": 32
+        }
+      ]
+    },
+    {
+      "nombre": "D3_n14_tau3_6_unico",
+      "N": 14,
+      "m_aristas": 18,
+      "tau_3_base": 6,
+      "cubrimientos_optimos": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "subconjuntos_probados": 16383,
+      "violaciones": 0,
+      "ejemplos_violacion": [],
+      "distribucion_por_m": [
+        {
+          "m": 0,
+          "tau3": 9,
+          "cuenta": 255
+        },
+        {
+          "m": 1,
+          "tau3": 8,
+          "cuenta": 1536
+        },
+        {
+          "m": 2,
+          "tau3": 7,
+          "cuenta": 3840
+        },
+        {
+          "m": 3,
+          "tau3": 6,
+          "cuenta": 5120
+        },
+        {
+          "m": 4,
+          "tau3": 6,
+          "cuenta": 3840
+        },
+        {
+          "m": 5,
+          "tau3": 6,
+          "cuenta": 1536
+        },
+        {
+          "m": 6,
+          "tau3": 6,
+          "cuenta": 256
+        }
+      ]
+    },
+    {
+      "nombre": "D3_n15_tau3_6_unico",
+      "N": 15,
+      "m_aristas": 18,
+      "tau_3_base": 6,
+      "cubrimientos_optimos": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "subconjuntos_probados": 32767,
+      "violaciones": 0,
+      "ejemplos_violacion": [],
+      "distribucion_por_m": [
+        {
+          "m": 0,
+          "tau3": 9,
+          "cuenta": 511
+        },
+        {
+          "m": 1,
+          "tau3": 8,
+          "cuenta": 3072
+        },
+        {
+          "m": 2,
+          "tau3": 7,
+          "cuenta": 7680
+        },
+        {
+          "m": 3,
+          "tau3": 6,
+          "cuenta": 10240
+        },
+        {
+          "m": 4,
+          "tau3": 6,
+          "cuenta": 7680
+        },
+        {
+          "m": 5,
+          "tau3": 6,
+          "cuenta": 3072
+        },
+        {
+          "m": 6,
+          "tau3": 6,
+          "cuenta": 512
+        }
+      ]
+    }
+  ]
+}

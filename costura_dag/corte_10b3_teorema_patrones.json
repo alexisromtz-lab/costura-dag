@@ -1,0 +1,52 @@
+{
+  "N": 7,
+  "A_fallas": {
+    "n": 21,
+    "tipos_ordenados": [
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "por_tipo": [
+      {
+        "patron_ordenado": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "multiplicidad": 21,
+        "m_max": 25,
+        "tau": 3,
+        "tau_3": 5
+      }
+    ],
+    "lectura": "las fallas son permutaciones de (0,0,1,1,1,1,1); A_v max m=25, tau=3, tau_3=5"
+  },
+  "B_fallas": {
+    "n": 567,
+    "dist_tau_tau3_familia_maxima": [
+      {
+        "tau": 3,
+        "tau_3": 5,
+        "cuenta": 567
+      }
+    ],
+    "contraejemplos_tau3_6": 0
+  },
+  "teorema": {
+    "enunciado": "E 4-uniforme n=7, tau(E)=3 y tau_3(E)=6 => tau_3(E^c)=7 (y suma 13)",
+    "prueba": "exhaustion de patrones A/B; |B_fallas| con tau_3(Eall)=5",
+    "valido": true
+  },
+  "capa_tau3_5": "tau(E)=3, tau_3(E)=5 <=> E subset A_v (>=3 en un 5-conjunto); tau_box=5, D=0; tau_3(E^c)=6 observado (conjetura)"
+}

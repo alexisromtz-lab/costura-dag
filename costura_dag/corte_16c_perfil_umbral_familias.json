@@ -1,0 +1,525 @@
+{
+  "definicion": "perfil umbral t -> (tau_t(E), tau_t(Ec), B_t(n,k), delta_t(E))",
+  "ley_familia_minima_n2k": "Para k=2,3,4 y E_k minimo en n=2k (matching, C(6,3,2)=6, SQS(8)): tau_t(E_k)=tau_t(K_{2k}^k)-1 si t=1 mod k, igual si no; delta_t(E_k)=2 si t=1 mod k, 0 si no.",
+  "familias_minimas": {
+    "E2_matching_n4_k2": {
+      "n": 4,
+      "k": 2,
+      "m": 2,
+      "E_igual_a_Ec": true,
+      "tau_t_simetrico": true,
+      "ley": "tau_t(E)=tau_t(K)-1 sii t==1 mod k; delta_t=2 sii t==1 mod k",
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 2,
+          "tau_t_Ec": 2,
+          "tau_t_K": 3,
+          "B_t": 6,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 2,
+          "tau_t_E": 4,
+          "tau_t_Ec": 4,
+          "tau_t_K": 4,
+          "B_t": 8,
+          "delta_t": 0,
+          "residuo_mod_k": 0
+        },
+        {
+          "t": 3,
+          "tau_t_E": 6,
+          "tau_t_Ec": 6,
+          "tau_t_K": 7,
+          "B_t": 14,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 4,
+          "tau_t_E": 8,
+          "tau_t_Ec": 8,
+          "tau_t_K": 8,
+          "B_t": 16,
+          "delta_t": 0,
+          "residuo_mod_k": 0
+        },
+        {
+          "t": 5,
+          "tau_t_E": 10,
+          "tau_t_Ec": 10,
+          "tau_t_K": 11,
+          "B_t": 22,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 6,
+          "tau_t_E": 12,
+          "tau_t_Ec": 12,
+          "tau_t_K": 12,
+          "B_t": 24,
+          "delta_t": 0,
+          "residuo_mod_k": 0
+        },
+        {
+          "t": 7,
+          "tau_t_E": 14,
+          "tau_t_Ec": 14,
+          "tau_t_K": 15,
+          "B_t": 30,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 8,
+          "tau_t_E": 16,
+          "tau_t_Ec": 16,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 0,
+          "residuo_mod_k": 0
+        }
+      ]
+    },
+    "E3_C632_n6_k3": {
+      "n": 6,
+      "k": 3,
+      "m": 6,
+      "E_igual_a_Ec": false,
+      "tau_t_simetrico": true,
+      "ley": "tau_t(E)=tau_t(K)-1 sii t==1 mod k; delta_t=2 sii t==1 mod k",
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 3,
+          "tau_t_Ec": 3,
+          "tau_t_K": 4,
+          "B_t": 8,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 2,
+          "tau_t_E": 5,
+          "tau_t_Ec": 5,
+          "tau_t_K": 5,
+          "B_t": 10,
+          "delta_t": 0,
+          "residuo_mod_k": 2
+        },
+        {
+          "t": 3,
+          "tau_t_E": 6,
+          "tau_t_Ec": 6,
+          "tau_t_K": 6,
+          "B_t": 12,
+          "delta_t": 0,
+          "residuo_mod_k": 0
+        },
+        {
+          "t": 4,
+          "tau_t_E": 9,
+          "tau_t_Ec": 9,
+          "tau_t_K": 10,
+          "B_t": 20,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 5,
+          "tau_t_E": 11,
+          "tau_t_Ec": 11,
+          "tau_t_K": 11,
+          "B_t": 22,
+          "delta_t": 0,
+          "residuo_mod_k": 2
+        },
+        {
+          "t": 6,
+          "tau_t_E": 12,
+          "tau_t_Ec": 12,
+          "tau_t_K": 12,
+          "B_t": 24,
+          "delta_t": 0,
+          "residuo_mod_k": 0
+        },
+        {
+          "t": 7,
+          "tau_t_E": 15,
+          "tau_t_Ec": 15,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 8,
+          "tau_t_E": 17,
+          "tau_t_Ec": 17,
+          "tau_t_K": 17,
+          "B_t": 34,
+          "delta_t": 0,
+          "residuo_mod_k": 2
+        }
+      ]
+    },
+    "E4_SQS8_n8_k4": {
+      "n": 8,
+      "k": 4,
+      "m": 14,
+      "E_igual_a_Ec": true,
+      "tau_t_simetrico": true,
+      "ley": "tau_t(E)=tau_t(K)-1 sii t==1 mod k; delta_t=2 sii t==1 mod k",
+      "perfil": [
+        {
+          "t": 1,
+          "tau_t_E": 4,
+          "tau_t_Ec": 4,
+          "tau_t_K": 5,
+          "B_t": 10,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 2,
+          "tau_t_E": 6,
+          "tau_t_Ec": 6,
+          "tau_t_K": 6,
+          "B_t": 12,
+          "delta_t": 0,
+          "residuo_mod_k": 2
+        },
+        {
+          "t": 3,
+          "tau_t_E": 7,
+          "tau_t_Ec": 7,
+          "tau_t_K": 7,
+          "B_t": 14,
+          "delta_t": 0,
+          "residuo_mod_k": 3
+        },
+        {
+          "t": 4,
+          "tau_t_E": 8,
+          "tau_t_Ec": 8,
+          "tau_t_K": 8,
+          "B_t": 16,
+          "delta_t": 0,
+          "residuo_mod_k": 0
+        },
+        {
+          "t": 5,
+          "tau_t_E": 12,
+          "tau_t_Ec": 12,
+          "tau_t_K": 13,
+          "B_t": 26,
+          "delta_t": 2,
+          "residuo_mod_k": 1
+        },
+        {
+          "t": 6,
+          "tau_t_E": 14,
+          "tau_t_Ec": 14,
+          "tau_t_K": 14,
+          "B_t": 28,
+          "delta_t": 0,
+          "residuo_mod_k": 2
+        },
+        {
+          "t": 7,
+          "tau_t_E": 15,
+          "tau_t_Ec": 15,
+          "tau_t_K": 15,
+          "B_t": 30,
+          "delta_t": 0,
+          "residuo_mod_k": 3
+        },
+        {
+          "t": 8,
+          "tau_t_E": 16,
+          "tau_t_Ec": 16,
+          "tau_t_K": 16,
+          "B_t": 32,
+          "delta_t": 0,
+          "residuo_mod_k": 0
+        }
+      ]
+    }
+  },
+  "K_n_k_saturacion": {
+    "n4_k2": [
+      {
+        "t": 1,
+        "tau_t_K": 3,
+        "tau_t_Kc": 3,
+        "B_t": 6,
+        "delta_t_K": 0
+      },
+      {
+        "t": 2,
+        "tau_t_K": 4,
+        "tau_t_Kc": 4,
+        "B_t": 8,
+        "delta_t_K": 0
+      },
+      {
+        "t": 3,
+        "tau_t_K": 7,
+        "tau_t_Kc": 7,
+        "B_t": 14,
+        "delta_t_K": 0
+      },
+      {
+        "t": 4,
+        "tau_t_K": 8,
+        "tau_t_Kc": 8,
+        "B_t": 16,
+        "delta_t_K": 0
+      },
+      {
+        "t": 5,
+        "tau_t_K": 11,
+        "tau_t_Kc": 11,
+        "B_t": 22,
+        "delta_t_K": 0
+      },
+      {
+        "t": 6,
+        "tau_t_K": 12,
+        "tau_t_Kc": 12,
+        "B_t": 24,
+        "delta_t_K": 0
+      }
+    ],
+    "n6_k3": [
+      {
+        "t": 1,
+        "tau_t_K": 4,
+        "tau_t_Kc": 4,
+        "B_t": 8,
+        "delta_t_K": 0
+      },
+      {
+        "t": 2,
+        "tau_t_K": 5,
+        "tau_t_Kc": 5,
+        "B_t": 10,
+        "delta_t_K": 0
+      },
+      {
+        "t": 3,
+        "tau_t_K": 6,
+        "tau_t_Kc": 6,
+        "B_t": 12,
+        "delta_t_K": 0
+      },
+      {
+        "t": 4,
+        "tau_t_K": 10,
+        "tau_t_Kc": 10,
+        "B_t": 20,
+        "delta_t_K": 0
+      },
+      {
+        "t": 5,
+        "tau_t_K": 11,
+        "tau_t_Kc": 11,
+        "B_t": 22,
+        "delta_t_K": 0
+      },
+      {
+        "t": 6,
+        "tau_t_K": 12,
+        "tau_t_Kc": 12,
+        "B_t": 24,
+        "delta_t_K": 0
+      }
+    ],
+    "n8_k4": [
+      {
+        "t": 1,
+        "tau_t_K": 5,
+        "tau_t_Kc": 5,
+        "B_t": 10,
+        "delta_t_K": 0
+      },
+      {
+        "t": 2,
+        "tau_t_K": 6,
+        "tau_t_Kc": 6,
+        "B_t": 12,
+        "delta_t_K": 0
+      },
+      {
+        "t": 3,
+        "tau_t_K": 7,
+        "tau_t_Kc": 7,
+        "B_t": 14,
+        "delta_t_K": 0
+      },
+      {
+        "t": 4,
+        "tau_t_K": 8,
+        "tau_t_Kc": 8,
+        "B_t": 16,
+        "delta_t_K": 0
+      },
+      {
+        "t": 5,
+        "tau_t_K": 13,
+        "tau_t_Kc": 13,
+        "B_t": 26,
+        "delta_t_K": 0
+      },
+      {
+        "t": 6,
+        "tau_t_K": 14,
+        "tau_t_Kc": 14,
+        "B_t": 28,
+        "delta_t_K": 0
+      }
+    ],
+    "n8_k3": [
+      {
+        "t": 1,
+        "tau_t_K": 6,
+        "tau_t_Kc": 4,
+        "B_t": 10,
+        "delta_t_K": 0
+      },
+      {
+        "t": 2,
+        "tau_t_K": 7,
+        "tau_t_Kc": 5,
+        "B_t": 12,
+        "delta_t_K": 0
+      },
+      {
+        "t": 3,
+        "tau_t_K": 8,
+        "tau_t_Kc": 6,
+        "B_t": 14,
+        "delta_t_K": 0
+      },
+      {
+        "t": 4,
+        "tau_t_K": 14,
+        "tau_t_Kc": 7,
+        "B_t": 21,
+        "delta_t_K": 0
+      },
+      {
+        "t": 5,
+        "tau_t_K": 15,
+        "tau_t_Kc": 8,
+        "B_t": 23,
+        "delta_t_K": 0
+      },
+      {
+        "t": 6,
+        "tau_t_K": 16,
+        "tau_t_Kc": 12,
+        "B_t": 28,
+        "delta_t_K": 0
+      }
+    ],
+    "n7_k4": [
+      {
+        "t": 1,
+        "tau_t_K": 4,
+        "tau_t_Kc": 5,
+        "B_t": 9,
+        "delta_t_K": 0
+      },
+      {
+        "t": 2,
+        "tau_t_K": 5,
+        "tau_t_Kc": 6,
+        "B_t": 11,
+        "delta_t_K": 0
+      },
+      {
+        "t": 3,
+        "tau_t_K": 6,
+        "tau_t_Kc": 7,
+        "B_t": 13,
+        "delta_t_K": 0
+      },
+      {
+        "t": 4,
+        "tau_t_K": 7,
+        "tau_t_Kc": 12,
+        "B_t": 19,
+        "delta_t_K": 0
+      },
+      {
+        "t": 5,
+        "tau_t_K": 11,
+        "tau_t_Kc": 13,
+        "B_t": 24,
+        "delta_t_K": 0
+      },
+      {
+        "t": 6,
+        "tau_t_K": 12,
+        "tau_t_Kc": 14,
+        "B_t": 26,
+        "delta_t_K": 0
+      }
+    ],
+    "n8_k5": [
+      {
+        "t": 1,
+        "tau_t_K": 4,
+        "tau_t_Kc": 6,
+        "B_t": 10,
+        "delta_t_K": 0
+      },
+      {
+        "t": 2,
+        "tau_t_K": 5,
+        "tau_t_Kc": 7,
+        "B_t": 12,
+        "delta_t_K": 0
+      },
+      {
+        "t": 3,
+        "tau_t_K": 6,
+        "tau_t_Kc": 8,
+        "B_t": 14,
+        "delta_t_K": 0
+      },
+      {
+        "t": 4,
+        "tau_t_K": 7,
+        "tau_t_Kc": 14,
+        "B_t": 21,
+        "delta_t_K": 0
+      },
+      {
+        "t": 5,
+        "tau_t_K": 8,
+        "tau_t_Kc": 15,
+        "B_t": 23,
+        "delta_t_K": 0
+      },
+      {
+        "t": 6,
+        "tau_t_K": 12,
+        "tau_t_Kc": 16,
+        "B_t": 28,
+        "delta_t_K": 0
+      }
+    ]
+  },
+  "lecturas": [
+    "El perfil umbral con periodo k aparece como invariante nuevo de la familia minima autodual n=2k: los deficits delta_t solo pueden ser 0 o 2 en los extremales, con residuo 1 mod k.",
+    "Recupera y explica la tabla de 15c en t=3: E2 (k=2) tiene 3=1 mod2 y delta_3=2; E3 (k=3) tiene 0; E4 (k=4) tiene 0.",
+    "E14 y K8^4 comparten tau_3=7 y W_3, pero se separan en el perfil completo: t=1 da 4 vs 5; t=5 da 12 vs 13.",
+    "B_t(n,k)=n+2t en el rango estable (16a): los perfiles permiten proyectar de forma limpia n=9,k=4 con techos 11,13,15,17,19... y comparar familias a distintos umbrales.",
+    "Conjetura abierta: la ley tau_t(E_k)=tau_t(K)-[t=1 mod k] para k>=5 (E5 en n=10) y su prueba estructural via AG/SQS(10) si existe."
+  ]
+}

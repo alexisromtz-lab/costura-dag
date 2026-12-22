@@ -1,0 +1,632 @@
+{
+  "n": 7,
+  "m": 17,
+  "uniformidad": 4,
+  "nota": "espectro de delecion para tau y tau_3; tau_box solo base",
+  "clases": [
+    {
+      "clase": 0,
+      "tamano_orbita_semillas": 2,
+      "semillas": [
+        29,
+        30
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "aut_order": 1,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 3
+        },
+        {
+          "tau": 3,
+          "cuenta": 14
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 1,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        0
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "aut_order": 1,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 3
+        },
+        {
+          "tau": 3,
+          "cuenta": 14
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 2,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        10
+      ],
+      "es_E17": true,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "aut_order": 1,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 3
+        },
+        {
+          "tau": 3,
+          "cuenta": 14
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 3,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        11
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        8,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "aut_order": 4,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 4
+        },
+        {
+          "tau": 3,
+          "cuenta": 13
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 4,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        12
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "aut_order": 2,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 2
+        },
+        {
+          "tau": 3,
+          "cuenta": 15
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 5,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        19
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "aut_order": 1,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 4
+        },
+        {
+          "tau": 3,
+          "cuenta": 13
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 6,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        21
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "aut_order": 1,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 2
+        },
+        {
+          "tau": 3,
+          "cuenta": 15
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 7,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        22
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "aut_order": 1,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 3
+        },
+        {
+          "tau": 3,
+          "cuenta": 14
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 8,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        27
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "aut_order": 1,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 2
+        },
+        {
+          "tau": 3,
+          "cuenta": 15
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    },
+    {
+      "clase": 9,
+      "tamano_orbita_semillas": 1,
+      "semillas": [
+        28
+      ],
+      "es_E17": false,
+      "secuencia_grados": [
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "aut_order": 2,
+      "base_invariantes": [
+        3,
+        6,
+        7,
+        1
+      ],
+      "delecion_tau_hist": [
+        {
+          "tau": 2,
+          "cuenta": 4
+        },
+        {
+          "tau": 3,
+          "cuenta": 13
+        }
+      ],
+      "delecion_tau3_hist": [
+        {
+          "tau_3": 6,
+          "cuenta": 17
+        }
+      ]
+    }
+  ],
+  "familias_por_firma": [
+    {
+      "clases": [
+        0,
+        2,
+        7
+      ],
+      "aut_order": 1,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "delecion_tau": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          14
+        ]
+      ],
+      "delecion_tau3": [
+        [
+          6,
+          17
+        ]
+      ]
+    },
+    {
+      "clases": [
+        6,
+        8
+      ],
+      "aut_order": 1,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "delecion_tau": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          15
+        ]
+      ],
+      "delecion_tau3": [
+        [
+          6,
+          17
+        ]
+      ]
+    },
+    {
+      "clases": [
+        1
+      ],
+      "aut_order": 1,
+      "secuencia_grados": [
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "delecion_tau": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          14
+        ]
+      ],
+      "delecion_tau3": [
+        [
+          6,
+          17
+        ]
+      ]
+    },
+    {
+      "clases": [
+        3
+      ],
+      "aut_order": 4,
+      "secuencia_grados": [
+        8,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "delecion_tau": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "delecion_tau3": [
+        [
+          6,
+          17
+        ]
+      ]
+    },
+    {
+      "clases": [
+        4
+      ],
+      "aut_order": 2,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "delecion_tau": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          15
+        ]
+      ],
+      "delecion_tau3": [
+        [
+          6,
+          17
+        ]
+      ]
+    },
+    {
+      "clases": [
+        5
+      ],
+      "aut_order": 1,
+      "secuencia_grados": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11
+      ],
+      "delecion_tau": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "delecion_tau3": [
+        [
+          6,
+          17
+        ]
+      ]
+    },
+    {
+      "clases": [
+        9
+      ],
+      "aut_order": 2,
+      "secuencia_grados": [
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "delecion_tau": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "delecion_tau3": [
+        [
+          6,
+          17
+        ]
+      ]
+    }
+  ],
+  "numero_familias_por_firma": 7
+}

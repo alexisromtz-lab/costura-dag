@@ -1,0 +1,515 @@
+{
+  "objetos": {
+    "Fano_2_7_3_1": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ]
+    ],
+    "biplano_2_7_4_2": [
+      [
+        0,
+        1,
+        2,
+        5
+      ],
+      [
+        0,
+        1,
+        4,
+        6
+      ],
+      [
+        0,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        5,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        6
+      ],
+      [
+        1,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        5,
+        6
+      ]
+    ],
+    "aut_Fano": 168,
+    "aut_biplano": 168
+  },
+  "leyes": {
+    "Fano": "tau_t(F)=tau_t(K_7^3)-2*[t==1 mod3]",
+    "biplano": "tau_t(B)=tau_t(K_7^4)-1*[t mod4 in {1,2}]",
+    "tau_t_K7_3": "t+4*ceil(t/3)",
+    "tau_t_K7_4": "t+3*ceil(t/4)",
+    "deficit_dual": "delta_t = 2*[t==1 mod3] + [t mod4 in {1,2}]",
+    "periodo": "lcm(3,4)=12",
+    "verificado": "MILP exacto t=1..24"
+  },
+  "perfil_t1_24": [
+    {
+      "t": 1,
+      "tau_t_Fano": 3,
+      "tau_t_Biplano": 3,
+      "gap_Fano": 2,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 5,
+      "tau_t_K7_4": 4,
+      "B_t": 9,
+      "delta_t": 3,
+      "residuo_mod3": 1,
+      "residuo_mod4": 1
+    },
+    {
+      "t": 2,
+      "tau_t_Fano": 6,
+      "tau_t_Biplano": 4,
+      "gap_Fano": 0,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 6,
+      "tau_t_K7_4": 5,
+      "B_t": 11,
+      "delta_t": 1,
+      "residuo_mod3": 2,
+      "residuo_mod4": 2
+    },
+    {
+      "t": 3,
+      "tau_t_Fano": 7,
+      "tau_t_Biplano": 6,
+      "gap_Fano": 0,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 7,
+      "tau_t_K7_4": 6,
+      "B_t": 13,
+      "delta_t": 0,
+      "residuo_mod3": 0,
+      "residuo_mod4": 3
+    },
+    {
+      "t": 4,
+      "tau_t_Fano": 10,
+      "tau_t_Biplano": 7,
+      "gap_Fano": 2,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 12,
+      "tau_t_K7_4": 7,
+      "B_t": 19,
+      "delta_t": 2,
+      "residuo_mod3": 1,
+      "residuo_mod4": 0
+    },
+    {
+      "t": 5,
+      "tau_t_Fano": 13,
+      "tau_t_Biplano": 10,
+      "gap_Fano": 0,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 13,
+      "tau_t_K7_4": 11,
+      "B_t": 24,
+      "delta_t": 1,
+      "residuo_mod3": 2,
+      "residuo_mod4": 1
+    },
+    {
+      "t": 6,
+      "tau_t_Fano": 14,
+      "tau_t_Biplano": 11,
+      "gap_Fano": 0,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 14,
+      "tau_t_K7_4": 12,
+      "B_t": 26,
+      "delta_t": 1,
+      "residuo_mod3": 0,
+      "residuo_mod4": 2
+    },
+    {
+      "t": 7,
+      "tau_t_Fano": 17,
+      "tau_t_Biplano": 13,
+      "gap_Fano": 2,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 19,
+      "tau_t_K7_4": 13,
+      "B_t": 32,
+      "delta_t": 2,
+      "residuo_mod3": 1,
+      "residuo_mod4": 3
+    },
+    {
+      "t": 8,
+      "tau_t_Fano": 20,
+      "tau_t_Biplano": 14,
+      "gap_Fano": 0,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 20,
+      "tau_t_K7_4": 14,
+      "B_t": 34,
+      "delta_t": 0,
+      "residuo_mod3": 2,
+      "residuo_mod4": 0
+    },
+    {
+      "t": 9,
+      "tau_t_Fano": 21,
+      "tau_t_Biplano": 17,
+      "gap_Fano": 0,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 21,
+      "tau_t_K7_4": 18,
+      "B_t": 39,
+      "delta_t": 1,
+      "residuo_mod3": 0,
+      "residuo_mod4": 1
+    },
+    {
+      "t": 10,
+      "tau_t_Fano": 24,
+      "tau_t_Biplano": 18,
+      "gap_Fano": 2,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 26,
+      "tau_t_K7_4": 19,
+      "B_t": 45,
+      "delta_t": 3,
+      "residuo_mod3": 1,
+      "residuo_mod4": 2
+    },
+    {
+      "t": 11,
+      "tau_t_Fano": 27,
+      "tau_t_Biplano": 20,
+      "gap_Fano": 0,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 27,
+      "tau_t_K7_4": 20,
+      "B_t": 47,
+      "delta_t": 0,
+      "residuo_mod3": 2,
+      "residuo_mod4": 3
+    },
+    {
+      "t": 12,
+      "tau_t_Fano": 28,
+      "tau_t_Biplano": 21,
+      "gap_Fano": 0,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 28,
+      "tau_t_K7_4": 21,
+      "B_t": 49,
+      "delta_t": 0,
+      "residuo_mod3": 0,
+      "residuo_mod4": 0
+    },
+    {
+      "t": 13,
+      "tau_t_Fano": 31,
+      "tau_t_Biplano": 24,
+      "gap_Fano": 2,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 33,
+      "tau_t_K7_4": 25,
+      "B_t": 58,
+      "delta_t": 3,
+      "residuo_mod3": 1,
+      "residuo_mod4": 1
+    },
+    {
+      "t": 14,
+      "tau_t_Fano": 34,
+      "tau_t_Biplano": 25,
+      "gap_Fano": 0,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 34,
+      "tau_t_K7_4": 26,
+      "B_t": 60,
+      "delta_t": 1,
+      "residuo_mod3": 2,
+      "residuo_mod4": 2
+    },
+    {
+      "t": 15,
+      "tau_t_Fano": 35,
+      "tau_t_Biplano": 27,
+      "gap_Fano": 0,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 35,
+      "tau_t_K7_4": 27,
+      "B_t": 62,
+      "delta_t": 0,
+      "residuo_mod3": 0,
+      "residuo_mod4": 3
+    },
+    {
+      "t": 16,
+      "tau_t_Fano": 38,
+      "tau_t_Biplano": 28,
+      "gap_Fano": 2,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 40,
+      "tau_t_K7_4": 28,
+      "B_t": 68,
+      "delta_t": 2,
+      "residuo_mod3": 1,
+      "residuo_mod4": 0
+    },
+    {
+      "t": 17,
+      "tau_t_Fano": 41,
+      "tau_t_Biplano": 31,
+      "gap_Fano": 0,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 41,
+      "tau_t_K7_4": 32,
+      "B_t": 73,
+      "delta_t": 1,
+      "residuo_mod3": 2,
+      "residuo_mod4": 1
+    },
+    {
+      "t": 18,
+      "tau_t_Fano": 42,
+      "tau_t_Biplano": 32,
+      "gap_Fano": 0,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 42,
+      "tau_t_K7_4": 33,
+      "B_t": 75,
+      "delta_t": 1,
+      "residuo_mod3": 0,
+      "residuo_mod4": 2
+    },
+    {
+      "t": 19,
+      "tau_t_Fano": 45,
+      "tau_t_Biplano": 34,
+      "gap_Fano": 2,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 47,
+      "tau_t_K7_4": 34,
+      "B_t": 81,
+      "delta_t": 2,
+      "residuo_mod3": 1,
+      "residuo_mod4": 3
+    },
+    {
+      "t": 20,
+      "tau_t_Fano": 48,
+      "tau_t_Biplano": 35,
+      "gap_Fano": 0,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 48,
+      "tau_t_K7_4": 35,
+      "B_t": 83,
+      "delta_t": 0,
+      "residuo_mod3": 2,
+      "residuo_mod4": 0
+    },
+    {
+      "t": 21,
+      "tau_t_Fano": 49,
+      "tau_t_Biplano": 38,
+      "gap_Fano": 0,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 49,
+      "tau_t_K7_4": 39,
+      "B_t": 88,
+      "delta_t": 1,
+      "residuo_mod3": 0,
+      "residuo_mod4": 1
+    },
+    {
+      "t": 22,
+      "tau_t_Fano": 52,
+      "tau_t_Biplano": 39,
+      "gap_Fano": 2,
+      "gap_Biplano": 1,
+      "tau_t_K7_3": 54,
+      "tau_t_K7_4": 40,
+      "B_t": 94,
+      "delta_t": 3,
+      "residuo_mod3": 1,
+      "residuo_mod4": 2
+    },
+    {
+      "t": 23,
+      "tau_t_Fano": 55,
+      "tau_t_Biplano": 41,
+      "gap_Fano": 0,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 55,
+      "tau_t_K7_4": 41,
+      "B_t": 96,
+      "delta_t": 0,
+      "residuo_mod3": 2,
+      "residuo_mod4": 3
+    },
+    {
+      "t": 24,
+      "tau_t_Fano": 56,
+      "tau_t_Biplano": 42,
+      "gap_Fano": 0,
+      "gap_Biplano": 0,
+      "tau_t_K7_3": 56,
+      "tau_t_K7_4": 42,
+      "B_t": 98,
+      "delta_t": 0,
+      "residuo_mod3": 0,
+      "residuo_mod4": 0
+    }
+  ],
+  "resumen_t1_12": [
+    {
+      "t": 1,
+      "F": 3,
+      "Bip": 3,
+      "suma": 6,
+      "B_t": 9,
+      "delta": 3
+    },
+    {
+      "t": 2,
+      "F": 6,
+      "Bip": 4,
+      "suma": 10,
+      "B_t": 11,
+      "delta": 1
+    },
+    {
+      "t": 3,
+      "F": 7,
+      "Bip": 6,
+      "suma": 13,
+      "B_t": 13,
+      "delta": 0
+    },
+    {
+      "t": 4,
+      "F": 10,
+      "Bip": 7,
+      "suma": 17,
+      "B_t": 19,
+      "delta": 2
+    },
+    {
+      "t": 5,
+      "F": 13,
+      "Bip": 10,
+      "suma": 23,
+      "B_t": 24,
+      "delta": 1
+    },
+    {
+      "t": 6,
+      "F": 14,
+      "Bip": 11,
+      "suma": 25,
+      "B_t": 26,
+      "delta": 1
+    },
+    {
+      "t": 7,
+      "F": 17,
+      "Bip": 13,
+      "suma": 30,
+      "B_t": 32,
+      "delta": 2
+    },
+    {
+      "t": 8,
+      "F": 20,
+      "Bip": 14,
+      "suma": 34,
+      "B_t": 34,
+      "delta": 0
+    },
+    {
+      "t": 9,
+      "F": 21,
+      "Bip": 17,
+      "suma": 38,
+      "B_t": 39,
+      "delta": 1
+    },
+    {
+      "t": 10,
+      "F": 24,
+      "Bip": 18,
+      "suma": 42,
+      "B_t": 45,
+      "delta": 3
+    },
+    {
+      "t": 11,
+      "F": 27,
+      "Bip": 20,
+      "suma": 47,
+      "B_t": 47,
+      "delta": 0
+    },
+    {
+      "t": 12,
+      "F": 28,
+      "Bip": 21,
+      "suma": 49,
+      "B_t": 49,
+      "delta": 0
+    }
+  ],
+  "conexion": "F (rectas de Fano) son los 21 ceros del bloque 7x7 de z(8,8;3,3)=42; el biplano B=complemento de F son sus 28 unos (Z'=J-N(Fano)).  El perfil umbral de este bloque codifica la geometria de PG(2,2) en dos relojes modulares (mod3 y mod4).",
+  "proyeccion": "Conjetura: para el plano proyectivo PG(2,q) (v=q^2+q+1, k=q+1) y su diseno complementario, tau_t se desvia de tau_t(K_v^k) por un patron modular de periodo k (y k'=v-k en el complemento), generalizando los residuos 1 mod3 (Fano) y {1,2} mod4 (biplano).",
+  "lecturas": [
+    "Las rectas de Fano tienen perfil tau_t(F)=tau_t(K7^3)-2*[t==1 mod3]; el biplano complementario tau_t(B)=tau_t(K7^4)-[t mod4 in {1,2}]. Verificado t=1..24.",
+    "El deficit dual delta_t de Fano/biplano es suma de dos indicadores modulares (periodos 3 y 4), con valores 0,1,2,3; en t=3 es 0 (ambos lados saturan el techo dual de 16a).",
+    "Fano aporta un ejemplo no trivial de diseno donde el perfil umbral se desvia del completo K_n^k por 1 o 2 en residuos especificos."
+  ]
+}
