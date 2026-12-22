@@ -1,20 +1,23 @@
 cff-version: 1.2.0
-message: "Si usas este corte, cita la release v1.0.0 y el DOI de Zenodo."
-title: "Corte 23: cota exacta de Zarankiewicz para k ≤ 6 y bicliques máximos en planos proyectivos q ≤ 8"
+message: "Si usas este corte, cita la release v1.1.0 y el DOI de Zenodo."
+title: "Corte 23: cota exacta de Zarankiewicz para k ≤ 6, Paley 43 completo y bicliques máximos en planos proyectivos q ≤ 8"
 abstract: >-
-  Cierre exacto de dos bloques de la línea costura_dag y frontera abierta
-  declarada. (1) Zarankiewicz diagonal K_{2k+1}^k hasta k=6: τ_box(K_13^6)=27
-  exacto (z=142), con poda de perfiles 2164→451→32, 32/32 UNSAT en Glucose42
-  con ruptura lexicográfica y testigo w=27 verificado; refuta H32a asintótica y
-  ya en k=6. (2) Bicliques máximos de Z_q = J − A_{PG(2,q)} para
-  q=2,3,4,5,7,8: secuencia exacta 2,3,6,7,13,16; Z_8=16 por testigo K_{16,16} y
-  doble conteo n_0 ≤ 49/3 = 16.333 < 17; en Z_9 Desarguesiano se excluye s=21
-  por Ball–Blokhuis–Mazzocca. (3) Lema de Paley: g_λ=g_k=0 en todo diseño
-  simétrico 2-(v,k,λ) con 0<λ<k, y g_{k-1}=1 en Paley. Abierto: Z_9 con
-  19 ≤ s ≤ 20 (K_{19,19} verificado; s=20 sin decidir) y Paley 2-(43,21,10)
-  con barrido parcial t=1,11,12,17,18,19,22 (τ_22 = τ_1 + 43), sin cerrar el
-  techo max g_t = 2. Nota, testigos, tablas y manifiesto: CC BY 4.0; código,
-  scripts SAT/MILP y verificadores: GPL-3.0-or-later.
+  Actualización v1.1.0 del corte 23 de costura_dag. (1) Zarankiewicz diagonal
+  K_{2k+1}^k hasta k=6: τ_box(K_13^6)=27 exacto (z=142), poda 2164→451→32,
+  32/32 UNSAT en Glucose42 y testigo w=27 verificado; refuta H32a asintótica y
+  ya en k=6. (2) Bicliques máximos de Z_q = J − A_{PG(2,q)} para q=2,3,4,5,7,8:
+  secuencia exacta 2,3,6,7,13,16; Z_8=16 por testigo K_{16,16} y doble conteo
+  n_0 ≤ 49/3 < 17; en Z_9 Desarguesiano se excluye s=21 por
+  Ball–Blokhuis–Mazzocca. (3) Lema de Paley: g_λ=g_k=0 en todo diseño simétrico
+  2-(v,k,λ) con 0<λ<k, y g_{k-1}=1 en Paley. (4) Paley 2-(43,21,10) completo:
+  t=1..21 con τ_t = 4,7,9,11,13,15,17,19,20,21,25,27,29,31,33,35,37,39,41,42,43
+  y g_t = 1,2,2,2,2,2,2,2,1,0,2,2,2,2,2,2,2,2,2,1,0; max g_t=2, ceros en
+  t=λ=10 y t=k=21, τ_22=47=τ_1+43, g_22=g_1=1; optimalidad de t=4..7 probada;
+  H_BINARIO_PALEY se sostiene en t=4..7 y 17..19; H33b no se falsa. (5) Z_9
+  (s=20): 19 ≤ s ≤ 20; K_{19,19} verificado; seis distribuciones posibles:
+  m=3 (A,B) UNSAT; m=5 (F) 21/21 UNSAT; m=4 (C,D,E) con C INFEASIBLE y D,E
+  abiertos. Nota, testigos, tablas y manifiesto: CC BY 4.0; código, scripts
+  SAT/MILP y verificadores: GPL-3.0-or-later.
 authors:
   - family-names: "Román Martínez"
     given-names: "José Alexis"
@@ -34,8 +37,9 @@ keywords:
   - bicliques
   - SAT
   - MILP
+  - CP-SAT
   - exact computation
   - combinatorics
-version: 1.0.0
+version: 1.1.0
 date-released: "2026-12-22"
 doi: "10.5281/zenodo.25538056"

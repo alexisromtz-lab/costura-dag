@@ -1,0 +1,90 @@
+{
+ "corte": "33e-resumen",
+ "q": 9,
+ "s": 20,
+ "m3": {
+  "m": 3,
+  "fijos_L0": [
+   10,
+   1,
+   37
+  ],
+  "sat": false,
+  "time_s": 75.85,
+  "vars": 6352,
+  "clauses": 13306,
+  "rem_lineas_y": 56
+ },
+ "m5": {
+  "casos": 21,
+  "todos_unsat": true,
+  "tiempo_max_s": 128.71
+ },
+ "m4": {
+  "distribuciones": {
+   "C": {
+    "status": "INFEASIBLE",
+    "time_s": 59.9
+   },
+   "D": {
+    "status": "UNKNOWN",
+    "time_s": 600.03
+   },
+   "E": {
+    "status": "UNKNOWN",
+    "time_s": 600.03
+   }
+  }
+ },
+ "distribuciones_posibles": {
+  "A": [
+   21,
+   0,
+   10,
+   60,
+   0,
+   0
+  ],
+  "B": [
+   20,
+   3,
+   7,
+   61,
+   0,
+   0
+  ],
+  "C": [
+   20,
+   2,
+   10,
+   58,
+   1,
+   0
+  ],
+  "D": [
+   20,
+   1,
+   13,
+   55,
+   2,
+   0
+  ],
+  "E": [
+   20,
+   0,
+   16,
+   52,
+   3,
+   0
+  ],
+  "F": [
+   20,
+   0,
+   15,
+   55,
+   0,
+   1
+  ]
+ },
+ "estado": "m3(A,B) UNSAT; m5(F) 21/21 UNSAT; m4 C UNSAT; m4 D,E abiertos (CP-SAT 600s UNKNOWN)"
+}

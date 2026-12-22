@@ -1,0 +1,17 @@
+{
+ "casos": [
+  {
+   "m": 3,
+   "fijos_L0": [
+    10,
+    1,
+    37
+   ],
+   "sat": false,
+   "time_s": 75.85,
+   "vars": 6352,
+   "clauses": 13306,
+   "rem_lineas_y": 56
+  }
+ ]
+}

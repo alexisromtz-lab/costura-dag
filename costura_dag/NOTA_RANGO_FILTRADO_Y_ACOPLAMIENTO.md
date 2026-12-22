@@ -3281,3 +3281,70 @@ el manifiesto se regenera al final. Nuevos archivos: `corte_33a_*`,
 `corte_33d_z8_z9_particion.py`, `corte_33d_Z8_s16_testigo.json`,
 `corte_33d_Z9_s19_testigo.json`, `corte_33d_cierre_z8.py`,
 `corte_33d_cierre.json`.
+
+### 33.6 Cierre del barrido Paley 43 y frontera refinada de `Z_9` (`s=20`)
+
+**Paley `2-(43,21,10)` completo (`t=1..21`).** Con `corte_33f_paley43_completo.py`
+se reunieron testigos verificados para todos los `t` y se calculó
+`g_t = τ_t − ⌈43t/21⌉`:
+
+| `t` | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `τ_t` | 4 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 20 | 21 | 25 | 27 | 29 | 31 | 33 | 35 | 37 | 39 | 41 | 42 | 43 |
+| `g_t` | 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 0 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 0 |
+
+* **`H33b` sobrevive al barrido completo:** `max_{1≤t≤21} g_t = 2`; los ceros
+  son exactamente `t=λ=10` y `t=k=21`, con `g_{λ+1}=g_{11}=2`,
+  `g_{k-1}=g_{20}=1` y `g_1=1`; sin saltos transitorios.
+* **`t=22`:** `τ_22=47=τ_1+43`, `g_22=1=g_1`; primer desplazamiento del
+  periodo `k=21` confirmado.
+* **Optimalidad de `t=4..7`** (`corte_33f_optimalidad_t4_7.*`):
+  `t=4` cerró `OPTIMAL=11` en CP-SAT (51.9 s). Para `t=5,6,7`, HiGHS con la
+  restricción no binaria `x_0≥2` (rotación cíclica) da mínimo `13,15,17`; y
+  CP-SAT binario con `x_0=0` y `Σx≤τ_t−1` es `INFEASIBLE` en `12,14,16`
+  (95.2, 101.9, 98.8 s). Luego los óptimos son `11,13,15,17`.
+* **Complemento binario en `t=5`:** `j=16` (`Ay≤16`) da `α_16=30` y
+  `τ_bin=13`, igual al óptimo entero; `H_BINARIO_PALEY` se sostiene también en
+  `t=4..7` (además de `17,18,19` de §33.3).
+
+**`Z_9`: reducción exacta de `s=20` a dos distribuciones.** Si `|S|=20` y
+`n_0(S)≥20` (necesario para `K_{20,20}`), las ecuaciones de diseño
+`Σn_i=91`, `Σi n_i=200`, `ΣC(i,2)n_i=190` junto con la cota MILP `n_6=...=n_10=0`
+(`n_5≤1`, `n_4≤3`) dejan exactamente seis distribuciones:
+
+| caso | `n_0` | `n_1` | `n_2` | `n_3` | `n_4` | `n_5` |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 21 | 0 | 10 | 60 | 0 | 0 |
+| B | 20 | 3 | 7 | 61 | 0 | 0 |
+| C | 20 | 2 | 10 | 58 | 1 | 0 |
+| D | 20 | 1 | 13 | 55 | 2 | 0 |
+| E | 20 | 0 | 16 | 52 | 3 | 0 |
+| F | 20 | 0 | 15 | 55 | 0 | 1 |
+
+Se atacaron por máxima colinealidad `m=max_L |L∩S|` con `p_1,p_2,p_3`
+colineales en `L_0`, `p_4` exterior y estabilizador trivial:
+
+* **`m=3` (casos A,B):** `corte_33e_z9_s20_sat.py 3`, Glucose42, con `≤3` en
+  toda recta y `Σy=20` rectas disjuntas: **UNSAT en 75.85 s** (6352 vars,
+  13306 cláusulas).
+* **`m=5` (caso F):** `corte_33e_z9_s20_sat.py 5:i`, las `C(7,2)=21` posiciones
+  de los dos puntos restantes en `L_0` (PGL(2,9) es 3-transitivo) y `≤3` en
+  toda recta distinta de `L_0`: **21/21 UNSAT**, tiempo máximo 128.71 s.
+* **`m=4` (casos C,D,E):** CP-SAT con distribución exacta
+  (`corte_33e_z9_s20_cpsat_m4.py`): **C UNSAT/INFEASIBLE en 59.9 s**;
+  **D y E quedan UNKNOWN tras 600 s**; el modelo compacto
+  `corte_33e_z9_s20_u.py` (con `u_l` 4-secante y `z_l` recta disjunta como
+  refuerzo) también agotó 900 s sin decidir (`corte_33e_z9_s20_u_D/E.json`).
+* **Estado:** `K_{19,19}` verificado; `s=20` sólo puede existir en las
+  distribuciones D (`n_4=2`) o E (`n_4=3`), es decir `m=4`. Si D y E son
+  infactibles, `s(Z_9)=19` y la secuencia suma `q=9:19`; hoy
+  `19 ≤ s(Z_9) ≤ 20`. La búsqueda local en C (`anneal_z9.c`) sobre 20 puntos
+  no supera `n_0=18`, consistente con `s=19`, pero no es prueba.
+
+**Archivos nuevos de §33.6:** `corte_33e_z9_s20_sa.py`,
+`anneal_z9.c`, `z9_inc.txt`, `corte_33e_z9_s20_sat.py`,
+`corte_33e_z9_s20_sat.json`, `corte_33e_z9_s20_sat_m5_*.json`,
+`corte_33e_z9_s20_cpsat_m4.py` (+ `corte_33e_z9_s20_cpsat_m4_*.json`),
+`corte_33e_z9_s20_u.py` (+ `corte_33e_z9_s20_u_*.json`),
+`corte_33e_z9_s20_resumen.json`, `corte_33f_paley43_completo.py/json`,
+`corte_33c_paley43_opt.py`, `corte_33f_optimalidad_t4_7.py/json`.
