@@ -3348,3 +3348,96 @@ colineales en `L_0`, `p_4` exterior y estabilizador trivial:
 `corte_33e_z9_s20_u.py` (+ `corte_33e_z9_s20_u_*.json`),
 `corte_33e_z9_s20_resumen.json`, `corte_33f_paley43_completo.py/json`,
 `corte_33c_paley43_opt.py`, `corte_33f_optimalidad_t4_7.py/json`.
+
+## 34. Corte 24: cierre de `Z_9` (`s(Z_9)=19`) y test quirúrgico en Paley 47
+
+### 34.1 `Z_9` (`s=20`): cierre exacto fijando las rectas 4-secantes
+
+La reducción de §33.6 dejaba `s=20` sólo en las distribuciones D
+(`n_4=2`: `[n_0,n_1,n_2,n_3,n_4]=[20,1,13,55,2]`) y E (`n_4=3`:
+`[20,0,16,52,3]`). Se descarta a mano la órbita de tamaño `13` del ciclo de
+Singer en `PG(2,9)`: es un subplano de Baer `PG(2,3)` y sus `13` rectas ya son
+4-secantes, incompatibles con `n_4=2,3`; añadir la órbita de `7` no puede
+caer en D ni en E.
+
+Con `corte_34a_z9_s20_rectas_fijas.py` se fijan explícitamente las 2 o 3
+rectas 4-secantes y se rompe la simetría de `PGL(3,9)`:
+
+* **D (`n_4=2`):** `L_X={x=0}`, `L_Y={y=0}`; dos subcasos por
+  `p=L_X∩L_Y` en `S` o fuera de `S`. El estabilizador residual
+  `AGL(1,9)×AGL(1,9)` fija dos puntos canónicos (`t=0,1`) en cada recta.
+* **E concurrente:** `L_X,L_Y,L_XY={x+y=0}`; `p` en `S` o fuera;
+  se fijan `t=0,0,1` en las tres rectas (residual trivial).
+* **E triángulo:** `L_X,L_Y,L_Z` con vértices
+  `[0:0:1],[0:1:0],[1:0:0]`; `r=0,1,2,3` vértices en `S`; el toro diagonal
+  fija `t=1` en `L_X` y en `L_Y`.
+
+El modelo CP-SAT usa la distribución exacta `w_{L,k}` y, además, las
+identidades locales implicadas para todo punto `P` (dentro o fuera de `S`):
+
+```
+-r_0(P) + r_2(P) + 2 r_3(P) + 3 r_4(P) = 10 + 9 x_P,   r_0(P) ≤ 10(1-x_P)
+```
+
+donde `r_k(P)=#{L∋P : |L∩S|=k}` y `n_i=0` para `i≥5` (consecuencia de que,
+con `n_0≥20` y `n_4∈{2,3}`, las únicas soluciones enteras de las ecuaciones de
+diseño son D y E; verificado por enumeración exacta en `corte_34c`).
+
+| subcaso | `status` | tiempo (s) |
+|---|---:|---:|
+| `D_p_in` | INFEASIBLE | 0.98 |
+| `D_p_out` | INFEASIBLE | 28.95 |
+| `E_conc_in` | INFEASIBLE | 1.09 |
+| `E_conc_out` | INFEASIBLE | 3.75 |
+| `E_tri_r0` | INFEASIBLE | 37.62 |
+| `E_tri_r1` | INFEASIBLE | 15.07 |
+| `E_tri_r2` | INFEASIBLE | 0.79 |
+| `E_tri_r3` | INFEASIBLE | 0.84 |
+
+**Conclusión.** Los ocho subcasos son `INFEASIBLE` (CP-SAT, OR-Tools 9.15,
+`workers=1`, límite 120 s), luego no existe `S` de 20 puntos con `n_0≥20` en
+D ni en E. Como `K_{19,19}` está verificado en §33.4
+(`corte_33d_Z9_s19_testigo.json`), se cierra
+
+```
+s(Z_9)=19,   secuencia q=2,3,4,5,7,8,9:  2, 3, 6, 7, 13, 16, 19.
+```
+
+### 34.2 Paley `2-(47,23,11)`: test quirúrgico de la ley de `g_t`
+
+Para `p=47`, `k=23`, `λ=11`, bloques = traslados de los residuos cuadráticos
+módulo 47. Se midió `τ_t` y `g_t = τ_t − ⌈47t/23⌉` sólo en
+`t ∈ {1,10,11,12,22,23,24}` con MILP entero exacto
+(`scipy.optimize.milp`/HiGHS, `mip_rel_gap=0`, ruptura cíclica `x_0≤x_i`):
+
+| `t` | `τ_t` | `⌈47t/23⌉` | `g_t` | predicción |
+|---:|---:|---:|---:|---:|
+| 1 | 4 | 3 | 1 | 1 |
+| 10 | 22 | 21 | 1 | 1 |
+| 11 | 23 | 23 | 0 | 0 |
+| 12 | 27 | 25 | 2 | 2 |
+| 22 | 46 | 45 | 1 | 1 |
+| 23 | 47 | 47 | 0 | 0 |
+| 24 | 51 | 50 | 1 | 1 |
+
+Los siete valores son óptimos probados (HiGHS estado 0) y coinciden con la ley
+extrapolada de Paley 43: `g_t=0` en `{λ,k}={11,23}`, `g_t=1` en
+`{1,λ−1,k−1,k+1}={1,10,22,24}` y `g_{λ+1}=g_{12}=2`. Además
+`τ_24=51=τ_1+47`, primer desplazamiento del periodo `k=23` observado en
+Paley 47. Esto es evidencia medida en un rango finito (no prueba para todo
+`p≡3 (mod 4)`); `H_BINARIO_PALEY` y la periodicidad general
+`τ_{t+k}=τ_t+v` quedan como corolarios abiertos.
+
+### 34.3 Verificación y archivos nuevos
+
+`corte_34c_verificacion.py` (sólo stdlib, `RC 0`) comprueba: geometría de
+`PG(2,9)`; unicidad de D/E para `n_0≥20`, `n_4∈{2,3}`; la identidad local
+sobre 50 subconjuntos deterministas de 20 puntos; las acciones canónicas
+(`AGL(1,9)` 2-transitiva, grupo concurrente de orden 648, toro del triángulo);
+los recibos JSON de 34a/34b; el testigo `K_{19,19}`; y la periodicidad
+observada `τ_24=τ_1+47`. Deja `corte_34c_verificacion.json` con
+`todas_ok: true`.
+
+**Archivos nuevos de §34:** `corte_34a_z9_s20_rectas_fijas.py`
+(+ `.json`), `corte_34b_paley47_quirurgico.py` (+ `.json`),
+`corte_34c_verificacion.py` (+ `.json`).

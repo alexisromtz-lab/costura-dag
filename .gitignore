@@ -3,3 +3,4 @@ SHA256SUMS_PUBLICACION.txt
 __pycache__/
 *.pyc
 costura_dag-v1.1.0.tar.gz
+costura_dag-v1.2.0.tar.gz

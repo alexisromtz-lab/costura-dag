@@ -1,0 +1,71 @@
+{
+ "geometria_pg29": true,
+ "distribuciones_solo_D_E": true,
+ "distribuciones_detalle": {
+  "soluciones": [
+   [
+    20,
+    0,
+    16,
+    52,
+    3
+   ],
+   [
+    20,
+    1,
+    13,
+    55,
+    2
+   ]
+  ]
+ },
+ "ecuacion_local_50_muestras": true,
+ "simetria_incidencia": true,
+ "agl19_2transitiva": true,
+ "grupo_concurrente_formula": true,
+ "grupo_concurrente_orden": true,
+ "grupo_concurrente_normaliza_triple": true,
+ "toro_triangulo_formula": true,
+ "z9_34a_recibo": true,
+ "z9_testigo_19_19": true,
+ "paley47_recibo": true,
+ "paley47_periodicidad_observada_t24": true,
+ "paley47_tabla": {
+  "1": {
+   "tau": 4,
+   "cota_lp": 3,
+   "g_t": 1
+  },
+  "10": {
+   "tau": 22,
+   "cota_lp": 21,
+   "g_t": 1
+  },
+  "11": {
+   "tau": 23,
+   "cota_lp": 23,
+   "g_t": 0
+  },
+  "12": {
+   "tau": 27,
+   "cota_lp": 25,
+   "g_t": 2
+  },
+  "22": {
+   "tau": 46,
+   "cota_lp": 45,
+   "g_t": 1
+  },
+  "23": {
+   "tau": 47,
+   "cota_lp": 47,
+   "g_t": 0
+  },
+  "24": {
+   "tau": 51,
+   "cota_lp": 50,
+   "g_t": 1
+  }
+ },
+ "todas_ok": true
+}

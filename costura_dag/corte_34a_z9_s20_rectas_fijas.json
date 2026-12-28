@@ -1,0 +1,246 @@
+{
+ "corte": "34a",
+ "q": 9,
+ "s": 20,
+ "diseno": "Z_9 = J - A_{PG(2,9)}",
+ "distribuciones": {
+  "D": [
+   20,
+   1,
+   13,
+   55,
+   2
+  ],
+  "E": [
+   20,
+   0,
+   16,
+   52,
+   3
+  ]
+ },
+ "simetria": {
+  "grupo": "PGL(3,9)",
+  "D": "dos 4-secantes fijadas; p=L1/L2 en S o fuera; AGL(1,9)^2 fija 2+2 puntos",
+  "E_concurrente": "tres 4-secantes concurrentes; p en S o fuera; t=0,0,1 fijados",
+  "E_triangulo": "tres 4-secantes en triangulo; r=0..3 vertices en S; toro fija t=1,1",
+  "baer_descartado": "orbita de tamano 13 en PG(2,9) es subplano de Baer PG(2,3); sus 13 rectas ya son 4-secantes, incompatible con D/E"
+ },
+ "ecuaciones_locales": "-r0+r2+2*r3+3*r4 = 10+9*x_P ; r0 <= 10*(1-x_P)",
+ "workers": 1,
+ "time_limit_s": 120.0,
+ "resultados": {
+  "D_p_in": {
+   "caso": "D_p_in",
+   "dist": "D",
+   "ns": [
+    20,
+    1,
+    13,
+    55,
+    2
+   ],
+   "lineas_4secantes": [
+    10,
+    1
+   ],
+   "fijados_en_S": [
+    0,
+    1,
+    4,
+    10,
+    13
+   ],
+   "fijados_fuera_S": [],
+   "status": "INFEASIBLE",
+   "time_s": 0.98
+  },
+  "D_p_out": {
+   "caso": "D_p_out",
+   "dist": "D",
+   "ns": [
+    20,
+    1,
+    13,
+    55,
+    2
+   ],
+   "lineas_4secantes": [
+    10,
+    1
+   ],
+   "fijados_en_S": [
+    1,
+    4,
+    10,
+    13
+   ],
+   "fijados_fuera_S": [
+    0
+   ],
+   "status": "INFEASIBLE",
+   "time_s": 28.95
+  },
+  "E_conc_in": {
+   "caso": "E_conc_in",
+   "dist": "E",
+   "ns": [
+    20,
+    0,
+    16,
+    52,
+    3
+   ],
+   "lineas_4secantes": [
+    10,
+    1,
+    37
+   ],
+   "fijados_en_S": [
+    0,
+    1,
+    10,
+    67
+   ],
+   "fijados_fuera_S": [],
+   "status": "INFEASIBLE",
+   "time_s": 1.09
+  },
+  "E_conc_out": {
+   "caso": "E_conc_out",
+   "dist": "E",
+   "ns": [
+    20,
+    0,
+    16,
+    52,
+    3
+   ],
+   "lineas_4secantes": [
+    10,
+    1,
+    37
+   ],
+   "fijados_en_S": [
+    1,
+    10,
+    67
+   ],
+   "fijados_fuera_S": [
+    0
+   ],
+   "status": "INFEASIBLE",
+   "time_s": 3.75
+  },
+  "E_tri_r0": {
+   "caso": "E_tri_r0",
+   "dist": "E",
+   "ns": [
+    20,
+    0,
+    16,
+    52,
+    3
+   ],
+   "lineas_4secantes": [
+    10,
+    1,
+    0
+   ],
+   "fijados_en_S": [
+    4,
+    13
+   ],
+   "fijados_fuera_S": [
+    0,
+    1,
+    10
+   ],
+   "status": "INFEASIBLE",
+   "time_s": 37.62
+  },
+  "E_tri_r1": {
+   "caso": "E_tri_r1",
+   "dist": "E",
+   "ns": [
+    20,
+    0,
+    16,
+    52,
+    3
+   ],
+   "lineas_4secantes": [
+    10,
+    1,
+    0
+   ],
+   "fijados_en_S": [
+    4,
+    13,
+    0
+   ],
+   "fijados_fuera_S": [
+    1,
+    10
+   ],
+   "status": "INFEASIBLE",
+   "time_s": 15.07
+  },
+  "E_tri_r2": {
+   "caso": "E_tri_r2",
+   "dist": "E",
+   "ns": [
+    20,
+    0,
+    16,
+    52,
+    3
+   ],
+   "lineas_4secantes": [
+    10,
+    1,
+    0
+   ],
+   "fijados_en_S": [
+    4,
+    13,
+    0,
+    1
+   ],
+   "fijados_fuera_S": [
+    10
+   ],
+   "status": "INFEASIBLE",
+   "time_s": 0.79
+  },
+  "E_tri_r3": {
+   "caso": "E_tri_r3",
+   "dist": "E",
+   "ns": [
+    20,
+    0,
+    16,
+    52,
+    3
+   ],
+   "lineas_4secantes": [
+    10,
+    1,
+    0
+   ],
+   "fijados_en_S": [
+    4,
+    13,
+    0,
+    1,
+    10
+   ],
+   "fijados_fuera_S": [],
+   "status": "INFEASIBLE",
+   "time_s": 0.84
+  }
+ },
+ "completo": true,
+ "todos_infeasible": true,
+ "conclusion": "s(Z_9)=19 (K_{19,19} en corte_33d_Z9_s19_testigo.json)"
+}

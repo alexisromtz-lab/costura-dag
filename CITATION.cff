@@ -1,23 +1,24 @@
 cff-version: 1.2.0
-message: "Si usas este corte, cita la release v1.1.0 y el DOI de Zenodo."
-title: "Corte 23: cota exacta de Zarankiewicz para k ≤ 6, Paley 43 completo y bicliques máximos en planos proyectivos q ≤ 8"
+message: "Si usas este corte, cita la release v1.2.0 del repositorio."
+title: "Corte 24: cierre exacto de Z_9 (s=19), test quirúrgico Paley 47 y bloques previos"
 abstract: >-
-  Actualización v1.1.0 del corte 23 de costura_dag. (1) Zarankiewicz diagonal
-  K_{2k+1}^k hasta k=6: τ_box(K_13^6)=27 exacto (z=142), poda 2164→451→32,
-  32/32 UNSAT en Glucose42 y testigo w=27 verificado; refuta H32a asintótica y
-  ya en k=6. (2) Bicliques máximos de Z_q = J − A_{PG(2,q)} para q=2,3,4,5,7,8:
-  secuencia exacta 2,3,6,7,13,16; Z_8=16 por testigo K_{16,16} y doble conteo
-  n_0 ≤ 49/3 < 17; en Z_9 Desarguesiano se excluye s=21 por
-  Ball–Blokhuis–Mazzocca. (3) Lema de Paley: g_λ=g_k=0 en todo diseño simétrico
-  2-(v,k,λ) con 0<λ<k, y g_{k-1}=1 en Paley. (4) Paley 2-(43,21,10) completo:
-  t=1..21 con τ_t = 4,7,9,11,13,15,17,19,20,21,25,27,29,31,33,35,37,39,41,42,43
-  y g_t = 1,2,2,2,2,2,2,2,1,0,2,2,2,2,2,2,2,2,2,1,0; max g_t=2, ceros en
-  t=λ=10 y t=k=21, τ_22=47=τ_1+43, g_22=g_1=1; optimalidad de t=4..7 probada;
-  H_BINARIO_PALEY se sostiene en t=4..7 y 17..19; H33b no se falsa. (5) Z_9
-  (s=20): 19 ≤ s ≤ 20; K_{19,19} verificado; seis distribuciones posibles:
-  m=3 (A,B) UNSAT; m=5 (F) 21/21 UNSAT; m=4 (C,D,E) con C INFEASIBLE y D,E
-  abiertos. Nota, testigos, tablas y manifiesto: CC BY 4.0; código, scripts
-  SAT/MILP y verificadores: GPL-3.0-or-later.
+  Actualización v1.2.0 del corte 24 de costura_dag. (1) Z_9 (s=20): cierre
+  exacto s(Z_9)=19 fijando las 2 o 3 rectas 4-secantes de las distribuciones
+  D (n_4=2) y E (n_4=3) y partiendo por topología (D p en S/fuera; E
+  concurrente p en S/fuera; E triángulo r=0..3 vértices en S); los 8/8
+  subcasos son INFEASIBLE en CP-SAT con la identidad local
+  -r_0+r_2+2r_3+3r_4=10+9x_P; K_{19,19} verificado; secuencia
+  q=2,3,4,5,7,8,9: 2,3,6,7,13,16,19. La órbita de tamaño 13 del ciclo de
+  Singer es un subplano de Baer PG(2,3) y se descarta a mano. (2) Paley
+  2-(47,23,11): test quirúrgico en t={1,10,11,12,22,23,24} con MILP exacto:
+  tau_t=4,22,23,27,46,47,51; g_t=1,1,0,2,1,0,1; coincide con la ley
+  extrapolada de Paley 43 (g=0 en {lambda,k}, g=1 en {1,lambda-1,k-1,k+1},
+  g_{lambda+1}=2) y tau_24=51=tau_1+47. (3) Bloques previos: Zarankiewicz
+  diagonal K_{2k+1}^k hasta k=6 con tau_box(K_13^6)=27 exacto; bicliques
+  máximos de Z_q para q=2,3,4,5,7,8 con secuencia 2,3,6,7,13,16; lema de
+  Paley g_lambda=g_k=0 y g_{k-1}=1; Paley 2-(43,21,10) completo t=1..21 con
+  max g_t=2 y optimalidad t=4..7. Nota, testigos, tablas y manifiesto:
+  CC BY 4.0; código, scripts SAT/MILP y verificadores: GPL-3.0-or-later.
 authors:
   - family-names: "Román Martínez"
     given-names: "José Alexis"
@@ -40,6 +41,5 @@ keywords:
   - CP-SAT
   - exact computation
   - combinatorics
-version: 1.1.0
+version: 1.2.0
 date-released: "2026-12-22"
-doi: "10.5281/zenodo.25544114"
